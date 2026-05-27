@@ -1,0 +1,7 @@
+=== Page 1 ===
+Hello PDF Parser Skill
+Page one text for extraction.
+
+=== Page 2 ===
+Second page table-like content
+A | B | C

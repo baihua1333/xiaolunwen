@@ -1,0 +1,88 @@
+---
+id: 变压吸附-2021-MTP-aspen-adsorption-simulation-effects-purge
+title: "Aspen adsorption simulation for the effects of purge ﬂow rate and vacuum pressure in vacuum pressure swing adsorption"
+direction: 变压吸附
+source_path: "paper/变压吸附/punpee2022.md"
+source_checksum: 704c9940780d35e8fc9ed7390e423d6254072bf9c6cc50eb304520497245da1a
+
+journal: "Materials Today: Proceedings"
+journal_abbr: "MTP"
+published_date: "2021"
+published_year: 2021
+doi: "10.1016/j.matpr.2021.10.442"
+url: ""
+
+tags_task: []
+tags_method:
+  - "pressure swing adsorption"
+  - "vacuum pressure swing adsorption"
+tags_dataset: []
+tags_domain:
+  - "zeolite"
+  - "carbon adsorbent"
+  - "MOF adsorbent"
+tags_signal: []
+tags_application:
+  - "methane/biogas upgrading"
+tags_metric:
+  - "process performance"
+  - "adsorption equilibrium"
+tags_custom: []
+analysis_types:
+  - "过程模拟类"
+  - "优化调度类"
+  - "材料/吸附剂类"
+  - "实验验证类"
+method_tags:
+  - "Aspen/HYSYS流程模拟"
+  - "实验/突破曲线验证"
+highlight_tags:
+  - "性能指标完整"
+  - "实验或数据验证"
+
+status: "unread"
+reading_priority: "medium"
+updated_at: 2026-05-27T10:49:32
+---
+
+# Aspen adsorption simulation for the effects of purge ﬂow rate and vacuum pressure in vacuum pressure swing adsorption
+
+## Source
+
+- **Journal**: Materials Today: Proceedings (MTP)
+- **Year**: 2021
+- **DOI**: [10.1016/j.matpr.2021.10.442](https://doi.org/10.1016/j.matpr.2021.10.442)
+- **URL**: N/A
+
+## Abstract
+
+Vacuum pressure swing adsorption (VPSA) process has received great attention for gas separation because it is a clean process with relatively low energy consumption and produces no waste. In order to optimize the VPSA process, a number of experiments must be performed to obtain an optimal set of operating parameters. To reduce a number of experiments, process simulation has been widely used to study the effects of the operating parameters. In this study, a mathematical model was constructed, and the simulation was performed using Aspen Adsorption. The model was ﬁrst validated for the separation of carbon dioxide (CO2) from gas mixtures using zeolite 13X and zeolite 5A as the adsorbent material. Then, the model was employed to study the effects of purge ﬂow rates and levels of vacuum pressure on the efﬁciency of the adsorbent regeneration. For both zeolite 13X and 5A, the purge ﬂow rate of 20 SLPM resulted in a greater desorption of CO2 than the purge ﬂow rate of 10 SLPM and 5 SLPM. Similarly, the vacuum pressure of 5 kPa resulted in a greater desorption of CO2 than the vacuum pressure of 10 kPa and 50 kPa. The results also showed that the regeneration of zeolite 5A was more difﬁcult than zeolite 13X, despite the fact that the CO2 adsorption capacity of zeolite 5A was lower than that of zeolite 13X. Copyright  2021 Elsevier Ltd. All rights reserved. Selection and peer-review under responsibility of the scientiﬁc committee of the 2021 Research, Invention, and Innovation Congress: Materials Science.
+
+## Keywords
+
+- CO2 desorption
+- Zeolite 13X
+- Zeolite 5A
+- Regeneration
+- Purge
+
+## Use Type Analysis
+
+- 过程模拟类
+- 优化调度类
+- 材料/吸附剂类
+- 实验验证类
+
+## Method Analysis
+
+- Aspen/HYSYS流程模拟
+- 实验/突破曲线验证
+
+## Acceptance Highlights
+
+- 性能指标完整
+- 实验或数据验证
+
+## User Notes
+
+<!-- User-maintained section. Scripts and workflows must NEVER overwrite this section. -->

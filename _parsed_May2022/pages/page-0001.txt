@@ -1,0 +1,34 @@
+1
+
+Direct helium recovery from natural gas by dual reflux pressure swing
+adsorption cascade
+Roman Weha, Gongkui Xiaoa, Ehsan Sadeghi Pouyaa, Eric F. May*a,b
+a) Fluid Science & Resources Division, The University of Western Australia, 35 Stirling Highway, Perth
+WA 6009, Australia
+b) Future Energy Exports Cooperative Research Centre, 35 Stirling Highway, Perth WA 6009,
+Australia
+*Corresponding author: eric.may@uwa.edu.au
+Highlights:
+-
+Non-cryogenic helium recovery and purification by DR PSA cascade.
+-
+Self-contained system that is flexible for integration to existing facilities.
+-
+Helium upgrade from 0.1 mol% in natural gas to >99 mol% purity product demonstrated.
+-
+Recovery up to 8% higher than other processes with dilute helium feeds.
+Abstract
+Low-cost helium recovery processes optimised for unconventional sources e.g. small-scale natural gas
+(NG) reservoirs, offer a new approach to meeting growing demand. We investigated a two-stage dual
+reflux pressure swing adsorption (DR PSA) cascade for the recovery and purification of dilute helium
+from various natural gas source analogues comprising of CH4 + N2 + He. First, adsorption isotherms of
+a binderless zeolite 13X with high methane and nitrogen uptake were measured at 283 to 323 K and
+pressures up to 10 bar. This material was then used in a laboratory-scale DR PSA apparatus to identify
+key parameters affecting the separation performance, namely feed step time and location, as well as
+heavy product and light reflux flow rate. The experiments agreed well with the results of a non-
+isothermal numerical DR PSA model with an average deviation of 1 mol% between simulated and
+experimental product purities. Then, the model was extended to consider a two-stage DR PSA cascade
+with waste recycle. Axial composition profiles within the beds of each stage were obtained numerically
+and analysed to explain the impact of key process parameters on the separation performance. Tuning
+these parameters accordingly led to a helium-rich product with over 99 mol% He purity, which could
+be produced from various natural gas feeds containing from 0.1 to 1 mol% He at 90 to 98% recovery,

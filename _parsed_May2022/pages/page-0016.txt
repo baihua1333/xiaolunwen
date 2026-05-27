@@ -1,0 +1,16 @@
+16
+
+The methane and helium mole fractions measured for both the heavy (yH (CH4), yH (He)) and light
+products (yL (CH4), yL (He)), were compared with the values predicted using the numerical model and
+the deviations are shown in Figure 5. The deviations between the measured and predicted helium
+recoveries achieved in each run are also shown. Overall, the average absolute deviation was 0.7 mol%
+for the product purities and 0.7% for the helium recovery. The maximum deviation was ±2.0 mol% for
+the methane and helium purities, and ±2.5% for helium recovery. A comparison of simulated and
+experimental transients is shown in the Supplementary Information (Figure S2). This demonstrates
+that the numerical model is capable of reliably predicting the DR PSA cycle performance for ternary
+mixtures containing CH4, N2 and He for various combinations of the process parameters, with no
+adjustments to the simulation required.
+
+Figure 5: Deviations between experimental and model results in terms of heavy product methane
+(yH (CH4)) and helium (yH (He)) purity, light product methane (yL (CH4)) and helium (yL (He)) purity, as
+well as helium recovery (He-rec).

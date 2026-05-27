@@ -1,0 +1,26 @@
+5
+
+containing 4 to 5 mol% He. Recently, Air Products and Chemicals filed a patent using a combination of
+membrane and PSA stages to upgrade dilute helium to 99.0 mol% purity with recoveries of up to 97%.
+Overall, systems only based on adsorption have been demonstrated to be capable of directly
+recovering and purifying helium from natural gas, but at low recovery compared to conventional
+methods [19].
+Limited recovery can be a general problem of PSA-based separations and to overcome this, the DR
+PSA process was developed by Diagne et al. [20] and first suggested for the separation of CO2 from
+air. The DR PSA process is a variation of conventional PSA cycles, where the feed gas is injected into
+an intermediate location of the adsorption column and portions of both the heavy and light product
+streams are refluxed. This leads to an improved enrichment of both the heavy and light components
+and therefore higher product recoveries. Hence, DR PSA achieves a better separation performance
+compared to conventional PSA at the same pressure ratio [20-24] at the cost of higher energy
+requirements and lower productivity. These disadvantages are attributed to the requirement of a
+compressor and the intermediate feed location as well as the heavy reflux, both of which impact the
+maximum allowable feed flow rate, and hence superficial gas velocity, to avoid breakthrough within a
+given step time. A significant number of studies containing numerical modelling and experimental
+results for DR PSA cycles have been reported demonstrating the improved separation performance
+for several gas mixtures, such as air separation [25], CO2 + N2/air [20, 21, 26-28], and CH4 + N2 [29-33].
+In this work, we report a two-stage DR PSA cascade process with waste recycle to recover and purify
+helium directly from a natural gas analogue containing CH4 + N2 + He. Non-isothermal numerical
+simulations of the underlying DR PSA cycle were validated by laboratory experiments using binderfree
+zeolite 13X as adsorbent. The numerical model was used to access axial composition profiles within
+the adsorption beds to analyse the impact of the relevant process parameters and improve both
+helium product purity and recovery. Furthermore, we explore how the methane and helium feed

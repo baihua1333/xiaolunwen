@@ -1,0 +1,70 @@
+10
+
+Table 2: Summary of simulation parameters used in this work for each DR PSA stage.
+Bed parameters
+
+Stage 1
+Stage 2
+Length [m]
+1.80
+0.98
+Internal diameter [m]
+0.065
+0.035
+Wall thickness [m]
+0.0016
+Wall density [kg∙m-3]
+7800
+Wall thermal conductivity [W∙m-1∙K-1]
+16.0
+Wall specific heat capacity [J∙kg-1∙K-1]
+500
+Adsorbent parameters
+Bulk density [kg∙m-3]
+673.65
+Inter-particle void [-]
+0.382
+Intra-particle void [-]
+0.513
+Particle radius [m]
+0.0012
+MTC CH4 [s-1]
+1.00 [38]
+MTC N2 [s-1]
+1.95 [38]
+MTC He [s-1]
+0.05 (default)
+Operational parameters
+
+Stage 1
+Stage 2
+Light reflux to feed ratio [-]
+0.25
+0.25
+Axial feed location [-]
+0.1
+0.1
+Feed flow rate [SLPM]
+18.0
+Feed composition [mol%]
+85 CH4 + 14 N2 + 1 He
+Heavy product flow rate [SLPM]
+17.8
+Recycle flow rate [SLPM]
+2.5
+Feed time [s]
+30
+Pressure equalisation time [s]
+45
+Blowdown/pressurisation time [s]
+65
+Ambient temperature [K]
+293.15
+
+The commercial adsorption software package, Aspen Adsorption [39] was used to implement and
+solve the numerical model of the dual stage DR PSA cascade. Each of the four beds in the system was
+modelled using the so-called multi-bed approach [39] to account for the different bed sizes. A first
+order upwind differencing scheme was employed to discretise the governing partial differential
+equations with 80 nodes per bed, which has proven to be sufficiently accurate [40]. The simulation
+reached cyclic steady state (CSS) when the relative changes of both solid temperature and loading
+across two consecutive cycles were ≤10-7 and the mass balance closure was >99.9 % for each

@@ -1,0 +1,294 @@
+{
+  "dry_run": false,
+  "apply_tags": true,
+  "processed": [
+    {
+      "source": "paper/变压吸附/1-s2.0-S1383586619345654-main.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2020-SPT-experimentally-validated-machine-learning-frameworks.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/1-s2.0-S1383586622014629-main.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2022-SPT-enrichment-low-grade-methane-by.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/1-s2.0-S1383586624046082-main.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2024-SPT-dual-stage-vacuum-pressure-swing.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/1-s2.0-S1383586625025936-main.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2025-SPT-multi-objective-performance-optimization-fuel.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/1-s2.0-S1383586625051688-main.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2025-SPT-integrated-experimental-process-simulation-techno.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/1-s2.0-S1383586626004442-main.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2026-SPT-experimental-simulation-studies-improved-dual.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/1-s2.0-S1383586626017156-main.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2026-SPT-post-combustion-carbon-capture-by.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/An improved dual-reflux pressure swing adsorption process with a novel decoupling strategy for upgrading low-quality natural gas using ETS-4.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2025-SPT-improved-dual-reflux-pressure-swing.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/effective-design-of-a-vacuum-pressure-swing-adsorption-process-to-recover-dilute-helium-from-a-natural-gas-source-in-a.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2026-IECR-e-ective-design-vacuum-pressure.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/energy-efficient-helium-extraction-and-boil-off-gas-recovery-from-liquefied-natural-gas-based-on-low-temperature.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2026-IECR-energy-efficient-helium-extraction-boil.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/golmakani2017.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2016-SPT-investigating-psa-vsa-tsa-methods.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/green-hydrogen-recovery-from-natural-gas-grids-by-vacuum-pressure-swing-adsorption.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2024-IECR-green-hydrogen-recovery-from-natural.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Helium content and helium enrichment conditions.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2024-JNGG-helium-content-helium-enrichment-conditions.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Helium recovery and purification by dual reflux pressure swing adsorption.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2022-SPT-helium-recovery-purification-by-dual.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/helium-recovery-through-inorganic-membranes-incorporated-with-a-nitrogen-rejection-unit.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2018-IECR-helium-recovery-through-inorganic-membranes.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Integration of hybrid membrane-distillation processes to recover helium .md",
+      "canonical": "library/papers/变压吸附/变压吸附-2021-SPT-integration-hybrid-membrane-distillation-processes.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Mastersthesis_Riaz_Zubair.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2021-Thesis-lappeenranta-lahti-university-technology-lut.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Mastersthesis_Riaz_Zubair的全文翻译(1).md",
+      "canonical": "library/papers/变压吸附/变压吸附-2021-UnknownJournal-paper.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/May_et_al._2022_Direct_helium_recovery.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2022-CEJ-direct-helium-recovery-from-natural.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Modelling and simulation of two-bed PSA process for separating H2 from methane steam reforming.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2018-CJChE-chinese-journal-chemical-engineering.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/On the Design of a Dual Reflux Pressure Swing Adsorption Process.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2024-IECR-design-dual-reflux-pressure-swing.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Process synthesis and optimization based on multi-stage membrane .md",
+      "canonical": "library/papers/变压吸附/变压吸附-2025-JMS-process-synthesis-optimization-based-multi.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/punpee2022.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2021-MTP-aspen-adsorption-simulation-effects-purge.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/punpee2022的全文翻译(1).md",
+      "canonical": "library/papers/变压吸附/变压吸附-2021-MTP-paper.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Purification of helium from a cryogenic natural gas nitrogen rejection unit by pressure swing adsorption.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2017-SPT-separation-puri-cation-technology-puri.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Separation of Methane, Nitrogen, and Helium Using a Layered Triple-Reflux Pressure Swing Adsorption.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2024-IECR-separation-methane-nitrogen-helium-using.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/Techno-economic assessment of pressure swing adsorption tail gas decarbonisation for blue hydrogen production-PSA具体参数.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2025-GSE-techno-economic-assessment-pressure-swing.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/weh2020.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2019-SPT-journal-pre-proofs.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/从天然储氢库和天然气中生产高纯度氦气和氢气.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2025-SPT-separation-puri-fi-cation-technology.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/从天然气中回收氦气的传统和新兴工艺技术综述.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2013-UnknownJournal-review-conventional-emerging-process-technologies.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/利用氢气提取技术高效回收天然气中的氦.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2018-CET-chemical-engineering-transactions.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/变压吸附从 HeN 混合物中纯化氦⽓的模拟和实验演⽰.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2024-CEJ-simulation-experimental-demonstration-helium-puri.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/基于Aspen_Adsorption的He_N_2变压吸附过程模拟优化_安杰.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2026-UnknownJournal-paper.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/基于多级膜上部结构的天然气氦气提取工艺合成与优化 .md",
+      "canonical": "library/papers/变压吸附/变压吸附-2025-JMS-process-synthesis-optimization-based-multi-stage-membrane.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/快速变压吸附制氧动态传质系数模拟分析_丁兆阳.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2018-CIESCJournal-paper.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/氦气回收和纯化技术的工业进展综述.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2025-SPT-separation-puri-fi-cation-technology-8d51fa2d.md",
+      "status": "created",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/甲烷蒸汽重整中分离 H2 的两床 PSA ⼯艺的建模与模拟.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2018-CJChE-chinese-journal-chemical-engineering-1e8f5cff.md",
+      "status": "created",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/通过双回流变压吸附级联从天然气中直接回收氦气.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2022-CEJ-direct-helium-recovery-from-natural-gas-by-dual.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/变压吸附/集成混合膜蒸馏工艺，在液化天然气厂中从预处理的天然气中回收氦气.md",
+      "canonical": "library/papers/变压吸附/变压吸附-2021-SPT-separation-puri-fi-cation-technology.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/HYSYS/(往返效率公式)LNG气化发电厂与液态空气储能的高级集成  2020 129.22%.md",
+      "canonical": "library/papers/HYSYS/HYSYS-2020-AppliedEnergy-advanced-integration-lng-regasification-power-plant-with-liquid-b8ca6e90.md",
+      "status": "created",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/HYSYS/c73db73c7306667287fdab437ca06a0c.md",
+      "canonical": "library/papers/HYSYS/HYSYS-2023-RenewableEnergy-energy-exergy-economic-analysis-different.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/HYSYS/ebrahimi2015.md",
+      "canonical": "library/papers/HYSYS/HYSYS-2015-Energy-energetic-exergetic-economic-assessment-oxygen.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/HYSYS/gao2011 (1).md",
+      "canonical": "library/papers/HYSYS/HYSYS-2010-ECM-improved-processes-light-hydrocarbon-separation.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/HYSYS/使用 LNG 冷能的零碳排放 SOFC 基 CCHP 系统.md",
+      "canonical": "library/papers/HYSYS/HYSYS-2024-Energy-thermodynamic-parametric-analyses-zero-carbon.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/HYSYS/地热能发电、氢气和淡水生产的两种新型三代循环的热力学和功经济分析.md",
+      "canonical": "library/papers/HYSYS/HYSYS-2020-ECM-thermodynamic-exergoeconomic-analysis-two-novel.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/HYSYS/基于 OTEC 和 PV或T 的创新型多联供系统，具有 LNG 冷能回收功能，用于氢气和蒸馏水的可持续生产.md",
+      "canonical": "library/papers/HYSYS/HYSYS-2024-IJHE-innovative-otec-pv-t-based.md",
+      "status": "updated",
+      "tag_updates": []
+    },
+    {
+      "source": "paper/HYSYS/基于 燃气余热回收的多联产厂，集成了 LNG 冷能工艺、海水淡化装置和 CO2分离工艺.md",
+      "canonical": "library/papers/HYSYS/HYSYS-2024-Heliyon-fuel-gas-waste-heat-recovery.md",
+      "status": "updated",
+      "tag_updates": []
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "processed": 47,
+    "tag_updates": 0,
+    "errors": 0
+  }
+}

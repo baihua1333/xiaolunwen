@@ -1,0 +1,95 @@
+7
+
+
+Figure 1: Process flow diagram of the DR PSA cascade. Valve shading according to the FE/PU step
+(black: closed, white: open) with the feed entering the high-pressure adsorption column. The
+pressures in both the columns and surge tanks are given for each DR PSA stage.
+The operational cycles of the two stages in the DR PSA cascade are the same, and the cycle
+configuration is shown in Figure 2. The timings of the cycle steps used in each stage were synchronised,
+which facilitates the cyclic operation of the two-stage process and avoids the need for an intermediate
+product storage tank. The cycle consisted of four steps, as described below, and the valve opening and
+closing sequences for each step of the DR PSA cascade is given in the Supplementary Information
+(Table S1).
+1) Feed step (FE): feed gas is injected into the high-pressure column (initially “Bed 1”), where the
+preferentially adsorbing components in the feed are stripped by the adsorbent to produce a
+light product, which is partially refluxed into the low-pressure column (initially “Bed 2”).
+2) Equalisation and blowdown step (EQ+BD): the two columns are connected allowing the
+pressure to equalise via the connection between the bottoms of the beds, with the pressure
+in “Bed 1” decreasing. The pressure swing is then completed using a compressor to transfer
+gas from “Bed 1” to “Bed 2” until the pressures are reversed relative to step 1.
+C_H1
+B2
+
+VF-B1
+
+VB-3
+
+VB-4
+
+VF-B2
+
+VB-R1
+
+VT-3
+
+VT-1
+
+VT-4
+
+VT-2
+T_H1
+T_L1
+
+VB-1
+
+VB-2
+Heavy Product
+B1
+Feed
+MFC
+MFC
+
+VI
+C_H2
+B4
+
+VF-B3
+
+VB-7
+
+VB-8
+
+VF-B4
+
+VB-R2
+
+VT-7
+
+VT-5
+
+VT-8
+
+VT-6
+T_H2
+
+VB-5
+
+VB-6
+Recycle
+B3
+
+VL
+Intermediate Product
+Light Product
+T_L2
+MFC
+MFC
+(>5.1 bar)
+(5.1 bar)
+(1.4 bar)
+(5.1 bar)
+(5.1 bar)
+(1.4 bar)
+(5 bar)
+(5 bar)
+(5.2 bar)

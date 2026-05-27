@@ -1,0 +1,212 @@
+[
+  {
+    "path": "library/papers/变压吸附/变压吸附-2016-SPT-investigating-psa-vsa-tsa-methods.md",
+    "title": "Investigating PSA, VSA, and TSA methods in SMR Unit of Refineries for Hy- drogen Production with Fuel Cell Specification",
+    "year": null,
+    "doi": "10.1016/j.seppur.2016.11.030",
+    "task": [
+      "cycle design",
+      "hydrogen purification"
+    ],
+    "method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption",
+      "temperature swing adsorption"
+    ],
+    "domain": [
+      "zeolite",
+      "carbon adsorbent"
+    ],
+    "application": [],
+    "metric": [
+      "process performance"
+    ],
+    "abstract": "In this paper a robust and reliable process is proposed for purification of hydrogen from syngas to approach to the specification of fuel cell application (H2 purity>99.99, CO impurity <0.2 ppm). Three cyclic adsorption processes; Pressure Swing Adsorption (PSA), Vacuum Swing Adsorption (VSA) and Temperature Swing Adsorption (TSA), were proposed, modeled and optimized, comparatively, for hydrogen purification. The Response Surface Methodology (RSM) was implemented for statistical investigation and optimization of operating conditions. In all cases two-layered adsorption bed of activated carbon and 5A zeolite was considered in cyclic adsorption process. The effect of bed length, purge to fe 1Corresponding Author. Tel.: +98 21 61112229; fax: +98 21 66957784. E-mail address: shfatemi@ut.ac.ir (S. Fatemi). ed ratio, vacuum level (for VSA) and steam temperature (for TSA) were investigated and they were proposed for each process to approach to the maximum H2 purity (>99.99%) and minimum CO content of 0.2 ppm, with appropriate recovery and productivity. Among the studied processes, PSA re-pressurized with feed had limited ability to achieve fuel cell hydrogen specification whereas PSA re-"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2017-SPT-separation-puri-cation-technology-puri.md",
+    "title": "Separation and Puri ﬁ cation Technology Puri ﬁ cation of helium from a cryogenic natural gas nitrogen rejection unit by pressure swing adsorption",
+    "year": null,
+    "doi": "10.1016/j.seppur.2017.11.002",
+    "task": [
+      "air separation"
+    ],
+    "method": [
+      "pressure swing adsorption",
+      "breakthrough/fixed-bed experiment"
+    ],
+    "domain": [
+      "zeolite"
+    ],
+    "application": [],
+    "metric": [
+      "process performance"
+    ],
+    "abstract": "Helium is produced conventionally from cryogenic processes in conjunction with LNG/NRU units. However, cryogenic processes are expensive and energy demanding. Pressure swing adsorption (PSA) was investigated as a potential replacement for the cryogenic processes to enrich dilute He (1 vol%) downstream of the NRU. The feasibility of a PSA process utilizing zeolite 13X was studied by dynamic simulation of 3-bed 3-step, 3-bed 5-step and 4-bed 7-step PSA cycle schedules. The static equilibrium parameters and dynamic mass transfer coeﬃcients were estimated experimentally and the model was validated using dynamic breakthrough curves and PSA cyclic tests. The validated model was used to study the eﬀect of adding equalization steps on the PSA process performance of the 3-bed 3-step cycle. Adding one equalization step (3-bed 5-step) eﬀectively improved both the purity and recovery, while adding two equalization steps (4-bed 7-step) increased the capital costs with only minor improvements in purity and recovery. The best PSA process performance was obtained from the 3-bed 5- step PSA cycle, wherein feeding 1 vol% He resulted in a He purity of 94.3% at 62.1% He recovery and a feed throughput "
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2019-SPT-journal-pre-proofs.md",
+    "title": "Journal Pre-proofs",
+    "year": null,
+    "doi": "10.1016/j.seppur.2019.116215",
+    "task": [
+      "cycle design",
+      "air separation"
+    ],
+    "method": [
+      "pressure swing adsorption",
+      "breakthrough/fixed-bed experiment"
+    ],
+    "domain": [
+      "zeolite",
+      "carbon adsorbent"
+    ],
+    "application": [
+      "methane/biogas upgrading"
+    ],
+    "metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "abstract": "The separation of a natural gas mixture containing 85 mol% CH4 and 15 mol% N2 by dual reflux-pressure swing adsorption (DR PSA) was investigated using dynamic non-isothermal numerical simulations previously benchmarked against experiments. Two different adsorbents were employed: a commercially available activated carbon (AC1) and the recently developed ionic liquidic zeolite (ILZ), which has about twice the selectivity for methane over nitrogen than the activated carbon. Four DR PSA cycle configurations (PL-A, PHA, PL-B and PH-B) were studied and iteratively optimized in terms of separation performance and energy consumption. The dynamic non-isothermal simulations, implemented in the software platform Aspen Adsorption, included a polytropic compressor model with temperature dependent heat capacities for more realistic predictions of the compressor duty. The heavy product to feed ratio, the feed step time and the light reflux ratio were selected as key optimization parameters for all four cycles at fixed bed pressure ratio, feed location and feed flow rate. The simulations showed that A-cycles were superior to B-cycles in terms of their separation performance for both adsorbent mate"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2021-SPT-integration-hybrid-membrane-distillation-processes.md",
+    "title": "Integration of hybrid membrane-distillation processes to recover helium from pre-treated natural gas in liquefied natural gas plants",
+    "year": null,
+    "doi": "10.1016/j.seppur.2021.118355",
+    "task": [
+      "CO2 capture",
+      "air separation"
+    ],
+    "method": [],
+    "domain": [
+      "zeolite"
+    ],
+    "application": [
+      "methane/biogas upgrading"
+    ],
+    "metric": [
+      "process performance"
+    ],
+    "abstract": "We used Aspen HYSYS V.10 simulations and techno-economic analysis to evaluate the potential of four hybrid membrane-cryogenic distillation flowsheets for the direct recovery helium from nitrogen and methane in pre- treated natural gas (i.e., CO2, H2S, and water removed from the gas). The study aims to increase energy efficiency and reduce the cost of helium recovery from natural gas by better integration of the helium recovery unit (HeRU) with the nitrogen rejection unit (NRU) and methane production. Our results demonstrate that a flowsheet (Design # d) with a distillation column that produces a 90 mol% He overhead stream that is further purified in a single-stage membrane unit can produce grade-A helium with better than 99 mol% He purity at a specific helium breakeven price (SHBP) of $67.72/MSCF of He product. This hybrid flowsheet leads to the lowest SHBP because (i) it reduces the separation load in the HeRU column, (ii) provides a high He concentration feed to the membrane unit, and (iii) does not require recompression of the HeRU overhead stream to feed the membrane unit because the pressure of the feed gas is not let down to close to atmospheric pressure as in a conventional "
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2021-SPT-separation-puri-fi-cation-technology.md",
+    "title": "Separation and Puri fi cation Technology Integration of hybrid membrane-distillation processes to recover helium",
+    "year": null,
+    "doi": "10.1016/j.seppur.2021.118355",
+    "task": [
+      "CO2 capture",
+      "air separation"
+    ],
+    "method": [],
+    "domain": [],
+    "application": [
+      "methane/biogas upgrading"
+    ],
+    "metric": [
+      "process performance"
+    ],
+    "abstract": "We used Aspen HYSYS V.10 simulations and techno-economic analysis to evaluate the potential of four hybrid membrane-cryogenic distillation flowsheets for the direct recovery helium from nitrogen and methane in pretreated natural gas (i.e., CO2, H2S, and water removed from the gas). The study aims to increase energy efficiency and reduce the cost of helium recovery from natural gas by better integration of the helium recovery unit (HeRU) with the nitrogen rejection unit (NRU) and methane production. Our results demonstrate that a flowsheet (Design # d) with a distillation column that produces a 90 mol% He overhead stream that is further purified in a single-stage membrane unit can produce grade-A helium with better than 99 mol% He purity at a specific helium breakeven price (SHBP) of $67.72/MSCF of He product. This hybrid flowsheet leads to the lowest SHBP because (i) it reduces the separation load in the HeRU column, (ii) provides a high He concentration feed to the membrane unit, and (iii) does not require recompression of the HeRU overhead stream to feed the membrane unit because the pressure of the feed gas is not let down to close to atmospheric pressure as in a conventional NR"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2022-SPT-helium-recovery-purification-by-dual.md",
+    "title": "Helium recovery and purification by dual reflux pressure swing adsorption",
+    "year": null,
+    "doi": "10.1016/j.seppur.2022.120603",
+    "task": [
+      "air separation"
+    ],
+    "method": [
+      "pressure swing adsorption"
+    ],
+    "domain": [
+      "zeolite"
+    ],
+    "application": [],
+    "metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "abstract": "Global demand for helium has risen over the past few decades driven by a vast range of applications based on its unique properties. Helium is often produced industrially from the vent streams of nitrogen rejection units (NRU) in liquefied natural gas (LNG) plants, where it accumulates because of its low boiling point. Further deep cryogenic processing stages are then required to upgrade its concentration to saleable levels. We report here an experimental and simulation-based investigation of an alternative, non-cryogenic process based on dual reflux pressure swing adsorption (DR PSA) cycles to recover and purify helium from model binaries including a 1 mol% He + 99 mol% N2 mixture representative of NRU vent streams. Binderfree zeolite 13X was used as the adsorbent in an experimental campaign employing a laboratory-scale DR PSA apparatus. The experimental runs validated a non-isothermal numerical model with an average deviation of 1 mol% between the simulated and experimental product compositions. The single-stage DR PSA experiments produced helium product streams with purities ranging from (30 to 99) mol% from feeds with concentrations ranging from (1 to 50) mol% He. Two DR PSA sta"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2024-SPT-dual-stage-vacuum-pressure-swing.md",
+    "title": "Dual-stage vacuum pressure swing adsorption for green hydrogen recovery from natural gas grids",
+    "year": null,
+    "doi": "10.1016/j.seppur.2024.130869",
+    "task": [
+      "hydrogen purification"
+    ],
+    "method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption"
+    ],
+    "domain": [
+      "zeolite",
+      "carbon adsorbent"
+    ],
+    "application": [
+      "methane/biogas upgrading"
+    ],
+    "metric": [
+      "process performance"
+    ],
+    "abstract": "Purification of green hydrogen (GH) from natural gas grids (NGG) can be expensive and challenging through a single-step Pressure Swing Adsorption (PSA) process due to the low H2 concentration in the grid (<20 % v/v). Herein, we report for the first time the design of a dual-stage vacuum pressure swing adsorption process (DS- VPSA) to purify H2 blended in NGG with a synergy action of two types of adsorbents: a Carbon Molecular Sieve 3K-172 (CMS) in stage 1 and zeolite 13X in stage 2. In Stage 1, the CMS kinetically separates H2 from CH4, pre- concentrating H2 from 20 % to over 50–60 % (v/v), followed by Stage 2, where a thermodynamic separation with zeolite 13X achieves a final product with a high H2 purity content (>99 % v/v). A mathematical model is developed in Aspen adsorption, where numerical simulations are performed to establish the best operating conditions of the global DS-VPSA. A parametric study is also conducted to optimize performance parameters such as recovery, purity, productivity, and specific energy. The results indicate that it is possible to achieve a final H2 product with a purity of 99.97 % (fuel cell grade), a recovery of 67 %, and productivity of 1.60x10-2 kg"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-SPT-improved-dual-reflux-pressure-swing.md",
+    "title": "An improved dual-reflux pressure swing adsorption process with a novel decoupling strategy for upgrading low-quality natural gas using ETS-4",
+    "year": null,
+    "doi": "10.1016/j.seppur.2025.135820",
+    "task": [],
+    "method": [
+      "pressure swing adsorption"
+    ],
+    "domain": [],
+    "application": [
+      "methane/biogas upgrading"
+    ],
+    "metric": [
+      "process performance"
+    ],
+    "abstract": "The separation of methane and nitrogen is crucial for upgrading low-quality natural gas. The dual-reflux PSA (DR-PSA) process is regarded as a promising and sustainable separation technologies for small-scale natural gas upgrading. However, its industrial application is constrained by high energy consumption and low productivity, which stem from issues such as gas mixing, complexity, and optimization difficulties caused by the significant coupling effects inherent in DR-PSA. Process intensification offers a more fundamental solution. We introduced a decoupling strategy for the separation of a 15 % N2/85 % CH4 mixture. This design established independent mass-transfer regimes, enabling targeted optimization and synergistic integration of dual-reflux functionalities, minimizing mutual interference and unutilized bed capacity, and eliminating the performance trade-off caused by parameter coupling. Additionally, employing N2-selective adsorbents effectively reduced cycling frequency and energy consumption. To evaluate the overall separation performance of the decoupled DR-PSA system, we conducted adsorption characterization of N2-selective synthesized ETS-4 and used the derived paramet"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-SPT-separation-puri-fi-cation-technology-81b54d15.md",
+    "title": "Separation and Puri fi cation Technology",
+    "year": null,
+    "doi": "10.1016/j.seppur.2025.135136",
+    "task": [],
+    "method": [],
+    "domain": [],
+    "application": [],
+    "metric": [
+      "process performance"
+    ],
+    "abstract": "Helium possesses unique properties that make it highly valuable, priced between 4 and 7 USD/m3. It serves as a vital component in various applications such as superconductor refrigeration, optic fibre manufacturing, and purging of liquid hydrogen systems. The global demand for helium is steadily increasing. However, the helium market is currently facing challenges of supply–demand imbalance, due to the shortage of helium resources, difficulties in recycling, and the fragile supply chain. This review comprehensively evaluates the helium-rich feedstocks production and downstream purification processes from an engineering perspective, and analyzes the principles and advances of cryogenic distillation, membrane and adsorption separation. This review aims to elucidate the optimal technical pathways for gas treatment facilities to maximize helium recovery efficiency for different feedstock components and fully unlock the economic potential of helium. For feedstocks containing < 0.1 mol% helium, the integration of cryogenic process with LNG production, combined with hybrid membrane and adsorption separation, can yield over 95 % helium recovery and product purity of > 99.999 %. Future proc"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-SPT-separation-puri-fi-cation-technology.md",
+    "title": "Separation and Puri fi cation Technology High purity helium and hydrogen production from natural hydrogen",
+    "year": null,
+    "doi": "10.1016/j.seppur.2025.133812",
+    "task": [],
+    "method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption"
+    ],
+    "domain": [
+      "zeolite"
+    ],
+    "application": [
+      "methane/biogas upgrading"
+    ],
+    "metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "abstract": "Gold hydrogen, formed by natural processes and found within the Earth’s crust, is frequently mixed with helium gases. Due to the significant economic value of both hydrogen and helium, the development of efficient recovery and separation technologies is critical. Currently, cryogenic distillation is the only commercially viable method for helium production, but it is highly energy intensive. While the emerging membrane technologies are capable of separating helium from nitrogen or methane, they are sometimes ineffective for the separation of hydrogen from helium due to similar molecular sizes. Hydrogen/helium separation is also challenging for pressure swing adsorption (PSA) technology as adsorbents with helium or hydrogen selectivity are scarce. In this study, we devised a novel PSA technology that employs the metal alloy LaNi5 as an adsorbent to effectively separate hydrogen from helium, achieving an enriched helium purity of 99.82 % with a recovery rate of 95.78 % from a 5 % helium feed gas. Remarkably, the specific energy required for helium production from natural gas using the proposed PSA process is only about 2 % of that required by cryogenic distillation, making it particu"
+  }
+]

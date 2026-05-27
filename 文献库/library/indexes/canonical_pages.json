@@ -1,0 +1,2594 @@
+[
+  {
+    "path": "library/papers/HYSYS/HYSYS-2010-ECM-improved-processes-light-hydrocarbon-separation.md",
+    "id": "HYSYS-2010-ECM-improved-processes-light-hydrocarbon-separation",
+    "title": "Improved processes of light hydrocarbon separation from LNG with its cryogenic energy utilized",
+    "direction": "HYSYS",
+    "journal": "Energy Conversion and Management",
+    "journal_abbr": "ECM",
+    "published_date": "2010",
+    "year": "2010",
+    "doi": "10.1016/j.enconman.2010.12.040",
+    "url": "",
+    "source_path": "paper/HYSYS/gao2011 (1).md",
+    "abstract": "Liqueﬁed natural gas (LNG) often consists of some kinds of light hydrocarbons other than methane, such as ethane, propane and butane, which are of high additional value. By efﬁciently utilization of LNG cryogenic energy, these light hydrocarbons (Cþ 2 ) can be separated from LNG with low power consumption and LNG is gasiﬁed meanwhile. Two novel light hydrocarbon separation processes are proposed in this paper. The ﬁrst process uses a demethanizer working at higher pressure (about 4.5 MPa). The methane-riched natural gas from the demethanizer can be compressed to pipeline pressure with low power consumption. The other one uses a demethanizer working at lower pressure (about 2.4 MPa). By cascade utilization of LNG cryogenic energy, the methane-riched natural gas from the demethanizer is entirely re-liqueﬁed. Then the liquid product is pressurized to pipeline pressure by pumps instead of compressors, reducing the power consumption greatly. By both of the two processes, liqueﬁed ethane and LPG (liqueﬁed petroleum gas, i.e. Cþ 3 ) at atmosphere pressure can be obtained directly, and high ethane recovery rate can be gained. On the basis of one typical feed gas composition, the effects of the ethane content and the ethane price to the economics of the light hydrocarbon separation plants are studied, and the economics are compared for these two processes. The results show that recovering light hydrocarbons from LNG can gain great proﬁts by both of the two processes, and from the view of economics, the low pressure process is better than the high pressure process. \u0002 2011 Elsevier Ltd. All rights reserved.",
+    "keywords": [
+      "Liqueﬁed natural gas (LNG)",
+      "Cryogenic energy utilization",
+      "Light hydrocarbon separation",
+      "Process",
+      "Economic analysis"
+    ],
+    "tags_task": [
+      "air separation"
+    ],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "经济性分析类",
+      "过程模拟类"
+    ],
+    "method_tags": [
+      "技术经济评价",
+      "混合分离流程设计",
+      "Aspen/HYSYS流程模拟"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/HYSYS/HYSYS-2015-Energy-energetic-exergetic-economic-assessment-oxygen.md",
+    "id": "HYSYS-2015-Energy-energetic-exergetic-economic-assessment-oxygen",
+    "title": "Energetic, exergetic and economic assessment of oxygen production from two columns cryogenic air separation unit",
+    "direction": "HYSYS",
+    "journal": "Energy",
+    "journal_abbr": "Energy",
+    "published_date": "2015",
+    "year": "2015",
+    "doi": "10.1016/j.energy.2015.06.083",
+    "url": "",
+    "source_path": "paper/HYSYS/ebrahimi2015.md",
+    "abstract": "Oxygen is one of the important industrial gases indubitably. Industrial operations take advantage of the reactive properties of oxygen in order to manufacture products as efﬁcient and cost-effective as possible. Oxygen is involved in most industrial processes in which combustion or chemical reactions play a role (from steelmaking to water treatment). Distillation of air (air separation) is currently the most commonly used technique for production of pure oxygen and nitrogen on an industrial scale. In this article, energetic, exergetic and economic assessments of two columns cryogenic air separation are considered. For this purpose, a two columns cryogenic air separation unit is simulated. Then using simulation data, energetic and exergetic and economic analyses are performed. Annualized cost of system is chosen as an economic approach. Sensitivity analyses of economic parameters against utility prices and cost of product in the market are investigated. Results of exergy analysis show that the compression and distillation units with 34.48 and 52.89 percent of total exergy destruction are the main exergy destructive components respectively. It also shows that in the current economic condition, the suggested system is economically feasible in the size of 9 kg/sec O2 and more than it. © 2015 Elsevier Ltd. All rights reserved.",
+    "keywords": [
+      "Two columns cryogenic air separation unit",
+      "Energy analysis",
+      "Exergy analysis",
+      "Annualized cost of system"
+    ],
+    "tags_task": [
+      "air separation"
+    ],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "经济性分析类"
+    ],
+    "method_tags": [
+      "参数敏感性分析",
+      "技术经济评价",
+      "混合分离流程设计",
+      "Aspen/HYSYS流程模拟"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "性能指标完整",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/HYSYS/HYSYS-2020-AppliedEnergy-advanced-integration-lng-regasification-power-plant-with-liquid-b8ca6e90.md",
+    "id": "HYSYS-2020-AppliedEnergy-advanced-integration-lng-regasification-power-plant-with-liquid-b8ca6e90",
+    "title": "Advanced integration of LNG regasification power plant with liquid air energy storage: Enhancements in flexibility, safety, and power generation",
+    "direction": "HYSYS",
+    "journal": "Applied Energy",
+    "journal_abbr": "AppliedEnergy",
+    "published_date": "2020",
+    "year": "2020",
+    "doi": "10.1016/j.apenergy.2020.115049",
+    "url": "",
+    "source_path": "paper/HYSYS/(往返效率公式)LNG气化发电厂与液态空气储能的高级集成 2020 129.22%.md",
+    "abstract": "Power plants for regasification of liquefied natural gas (LNG), integrated with liquid air energy storage (LAES), have benefits in terms of power generation flexibility to match the electricity demand profiles and increased operating profits from electricity arbitrage. However, issues with the flexibility and safety of this integration still remain. In addition, further improvements in power generation were identified from the use of high-grade LNG cold energy in LAES. Thus, this paper proposes a novel and advanced integration (denoted as LNG-LAES) for enhancements in flexibility, safety, and power generation. LNG is re-gasified in two different manners: it flows into a parallel two-stage regenerative Rankine cycle for conventional power generation during peak times or transfers high-grade cold energy to LAES for energy storage during off-peak times. Pressures of LNG vaporization and liquid air storage are minimized to 7 and 0.15 MPa to achieve an inherently safer design. The process assessment is performed considering possible demand and marketing scenarios, in which the LNG-LAES process exhibits the best performance in terms of power generation and economic benefits. In the base-case, the specific daily net power output increases up to 94.8 kJ/kgLNG and the electrical round trip efficiency of LAES achieves 129.2%. Moreover, the LNG-LAES process has design flexibility that the amount of LNG cold energy utilized in LAES can be varied at the design stage to maximize the operating profit corresponding to a specific electricity market scenario. The analyzes demonstrate that the proposed LNG-LAES process is both technically feasible and economically preferable for industrial applications.",
+    "keywords": [
+      "Liquefied natural gas (LNG) regasification",
+      "LNG cold energy",
+      "Liquid air energy storage (LAES)",
+      "Flexible power generation",
+      "Safety"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [],
+    "tags_custom": [],
+    "analysis_types": [
+      "系统集成类",
+      "经济性分析类",
+      "过程模拟类"
+    ],
+    "method_tags": [
+      "混合分离流程设计",
+      "Aspen/HYSYS流程模拟"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/HYSYS/HYSYS-2020-ECM-thermodynamic-exergoeconomic-analysis-two-novel.md",
+    "id": "HYSYS-2020-ECM-thermodynamic-exergoeconomic-analysis-two-novel",
+    "title": "Thermodynamic and exergoeconomic analysis of two novel tri-generation cycles for power, hydrogen and freshwater production from geothermal energy",
+    "direction": "HYSYS",
+    "journal": "Energy Conversion and Management",
+    "journal_abbr": "ECM",
+    "published_date": "2020",
+    "year": "2020",
+    "doi": "10.1016/j.enconman.2020.113544",
+    "url": "",
+    "source_path": "paper/HYSYS/地热能发电、氢气和淡水生产的两种新型三代循环的热力学和功经济分析.md",
+    "abstract": "Thermodynamic and exergoeconomic analysis of two novel tri-generation systems based on single and double flash are reported to generate power and produce hydrogen and freshwater from geothermal energy. Both proposed cycles use the organic Rankine cycle to generate power, proton exchange membrane electrolyzer to produce hydrogen and reverse osmosis desalination to produce freshwater. The proposed cycles are assessed based on the thermodynamic and exergoeconomic approaches. Different single-objective optimizations are done to maximize produced power and thermal and exergy efficiencies as well as minimize power production cost. Multi-objective optimization is also performed based on weight coefficients. Moreover, the thermodynamic and exergoeconomic parameters of the proposed systems in different conditions are investigated through a comprehensive parametric study. The results showed that the tri-generation system based on the double flash (system 2) has better performance from the exergy and exergoeconomic viewpoints compared to the single flash- based one (system 1) so that the optimum values of 8613 kW, 2.308 kg/hr, 9.502 kg/s, 12.96%, 53.79%, and 5.845 $/GJ are obtained for net power output, hydrogen production rate, desalinated water rate, energy and exergy efficiencies, and power specific cost of this system at the geofluid temperature of 200 ℃.",
+    "keywords": [
+      "Tri-generation",
+      "Exergy",
+      "Exergoeconomics",
+      "Organic Rankine cycle",
+      "Hydrogen production",
+      "Desalination"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [],
+    "tags_custom": [],
+    "analysis_types": [
+      "系统集成类",
+      "优化调度类",
+      "经济性分析类",
+      "过程模拟类"
+    ],
+    "method_tags": [
+      "参数敏感性分析",
+      "多目标/算法优化",
+      "技术经济评价",
+      "混合分离流程设计",
+      "Aspen/HYSYS流程模拟"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/HYSYS/HYSYS-2023-RenewableEnergy-energy-exergy-economic-analysis-different.md",
+    "id": "HYSYS-2023-RenewableEnergy-energy-exergy-economic-analysis-different",
+    "title": "Energy, exergy and economic analysis of different integrated systems for power generation using LNG cold energy and geothermal energy",
+    "direction": "HYSYS",
+    "journal": "Renewable Energy",
+    "journal_abbr": "RenewableEnergy",
+    "published_date": "2023",
+    "year": "2023",
+    "doi": "10.1016/j.renene.2022.12.021",
+    "url": "",
+    "source_path": "paper/HYSYS/c73db73c7306667287fdab437ca06a0c.md",
+    "abstract": "This paper constructs four integrated power generation systems using liquefied natural gas (LNG) cold energy and geothermal energy. These systems contain a geothermal single flash cycle, LNG expansion process and organic Rankine cycle (ORC). Different mathematical models are established to simulate the systems under steady-state conditions respectively. The influences of key working parameters on energy efficiency, exergy efficiency and levelized cost of energy (LCOE) are analyzed, and the comprehensive performances are estimated. The results show that increasing separator pressure, LNG turbine and Rankine turbine inlet pressures could increase the energy and exergy efficiencies. Also, a higher LNG turbine outlet pressure leads to a higher LCOE. To achieve the best system performance, single- and multi-objective genetic algorithm (GA) based optimizations are performed respectively. By single-objective optimization, GSF-TSORC and GSF-TPORC can reach the highest energy and exergy efficiencies of 34.80% and 52.61% respectively, and GSFC has the lowest total cost rate of 0.326 M$.year-1. After using multi-objective optimization, the energy and exergy efficiencies of GSF-TPORC are 29.56% and 51.29% respectively, which are superior to the other three systems, from the thermodynamic point of view. From an economic perspective, GSF-ORC has the lowest LCOE of 0.028 $.kWh-1, implying that it is the best system.",
+    "keywords": [
+      "Geothermal single flash cycle",
+      "LNG cold energy",
+      "ORC",
+      "Thermodynamic analysis",
+      "Economic analysis"
+    ],
+    "tags_task": [
+      "power generation",
+      "process integration"
+    ],
+    "tags_method": [
+      "energy analysis",
+      "exergy analysis",
+      "economic analysis",
+      "genetic algorithm optimization"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "LNG cold energy",
+      "geothermal energy",
+      "ORC",
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "energy efficiency",
+      "exergy efficiency",
+      "LCOE"
+    ],
+    "tags_custom": [
+      "needs OCR"
+    ],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "经济性分析类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "多目标/算法优化",
+      "技术经济评价",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/HYSYS/HYSYS-2024-Energy-thermodynamic-parametric-analyses-zero-carbon.md",
+    "id": "HYSYS-2024-Energy-thermodynamic-parametric-analyses-zero-carbon",
+    "title": "Thermodynamic and parametric analyses of a zero-carbon emission SOFC-based CCHP system using LNG cold energy",
+    "direction": "HYSYS",
+    "journal": "Energy",
+    "journal_abbr": "Energy",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1016/j.energy.2024.132748",
+    "url": "",
+    "source_path": "paper/HYSYS/使用 LNG 冷能的零碳排放 SOFC 基 CCHP 系统.md",
+    "abstract": "A novel zero-carbon emission combined cooling, heating and power (CCHP) system is currently proposed. The thermal energy of the solid oxide fuel cell (SOFC) exhaust is recovered in a transcritical CO2 (T- CO2) power cycle. Relying on the efficient utilization of liquefied natural gas (LNG) cold energy, CO2 capture has been achieved at low energy consumption. The thermodynamic performance is evaluated by using energy and exergy analysis methods for this hybrid process. The electrical, exergy, and CCHP efficiencies are obtained as 60.37 %, 62.83 %, and 79.09 %, respectively. The CO2 condenser, with the largest exergy destruction ratio (18.60 %) and a low exergy efficiency (37.16 %), is regarded as the weakest point in terms of thermodynamic perfectibility. In addition, the influences of the current density, stack temperature and pressure, and fuel utilization rate have also been studied from different aspects of system performance. The current density, stack temperature, stack pressure, and fuel utilization rate are recommended as 0.3 A/cm2~0.4 A/cm2, 900 ◦C, 5 bar, and 85 %, respectively. This research provides practical reference and pragmatic guidance for the integration, analysis, and optimization of SOFC-based CCHP systems.",
+    "keywords": [
+      "Combined cooling heating and power",
+      "CO2 capture",
+      "Solid oxide fuel cell",
+      "LNG cold energy utilization",
+      "Transcritical CO2 power cycle"
+    ],
+    "tags_task": [
+      "CO2 capture"
+    ],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "系统集成类",
+      "优化调度类",
+      "过程模拟类"
+    ],
+    "method_tags": [
+      "多目标/算法优化",
+      "混合分离流程设计",
+      "Aspen/HYSYS流程模拟"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/HYSYS/HYSYS-2024-Heliyon-fuel-gas-waste-heat-recovery.md",
+    "id": "HYSYS-2024-Heliyon-fuel-gas-waste-heat-recovery",
+    "title": "A fuel gas waste heat recovery-based multigeneration plant integrated with a LNG cold energy process, a water desalination unit, and a CO2 separation process",
+    "direction": "HYSYS",
+    "journal": "Heliyon",
+    "journal_abbr": "Heliyon",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1016/j.heliyon.2024.e26692",
+    "url": "",
+    "source_path": "paper/HYSYS/基于 燃气余热回收的多联产厂，集成了 LNG 冷能工艺、海水淡化装置和 CO2分离工艺.md",
+    "abstract": "Development of the multigeneration plants based on the simultaneous production of water and energy can solve many of the current problems of these two major fields. In addition, the integration of fossil power plants with waste heat recovery processes in order to prevent the release of pollutants in the environment can simultaneously cover the environmental and thermodynamic improvements. Besides, the addition of a carbon dioxide (CO2) capturing cycles with such plants is a key issue towards a sustainable environment. Accordingly, a novel waste heat recovery-based multigeneration plant integrated with a carbon dioxide separation/liquefaction cycle is proposed and investigated under multi-variable assessments (energy/exergy, financial, and environmental). The offered multigeneration system is able to generate various beneficial outputs (electricity, liquefied CO2 (L-CO2), natural gas (NG), and freshwater). In the offered system, the liquified natural gas (LNG) cold energy is used to carry out condensation processes, which is a relatively new idea. Based on the results, the outputs rates of net power, NG, L-CO2, and water were determined to be approximately 42.72 MW and 18.01E+03, 612 and 3.56E+03 kmol/h, respectively. Moreover, the multigeneration plant was efficient about 32.08% and 87.72%, respectively, in terms of energy and exergy. Economic estimates indicated that the unit product costs of electricity and liquefied carbon dioxide production, respectively, were around 0.0466 USD per kWh and 0.0728 USD per kg-CO2. Finally, the total released CO2 was about 0.034 kg per kWh. According to a comprehensive comparison, the offered multigeneration plant can provide superior environmental, thermodynamic, and economic performances compared to similar plants. Moreover, there was no need to purchase electricity from the grid. * Corresponding author. E-mail address: m.marefati@iaugermi.ac.ir (M. Marefati). Contents lists available at ScienceDirect Heliyon journal homepage: www.cell.com/heliyon",
+    "keywords": [
+      "Fuel gas",
+      "Waste heat recovery",
+      "Multigeneration plant",
+      "LNG cold energy",
+      "Desalinated water",
+      "CO2 separation/liquefaction"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "系统集成类",
+      "经济性分析类",
+      "过程模拟类"
+    ],
+    "method_tags": [
+      "混合分离流程设计",
+      "Aspen/HYSYS流程模拟"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/HYSYS/HYSYS-2024-IJHE-innovative-otec-pv-t-based.md",
+    "id": "HYSYS-2024-IJHE-innovative-otec-pv-t-based",
+    "title": "An innovative OTEC and PV/T-based multi-generation system with LNG cold energy recovery for sustainable production of hydrogen and distilled water",
+    "direction": "HYSYS",
+    "journal": "International Journal of Hydrogen Energy",
+    "journal_abbr": "IJHE",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1016/j.ijhydene.2024.04.022",
+    "url": "",
+    "source_path": "paper/HYSYS/基于 OTEC 和 PV或T 的创新型多联供系统，具有 LNG 冷能回收功能，用于氢气和蒸馏水的可持续生产.md",
+    "abstract": "In the current research, an ocean thermal energy conversion (OTEC) assisted multi-generation process with a transcritical Rankine cycle (tRC) working with carbon dioxide is proposed for green hydrogen, oxygen, and distilled water production. The suggested utilizes thermal energy from the ocean to drive tRC, where the liquefied natural gas (LNG) subsystem acts as the heat sink. The process also comprises an LNG turbine to take advantage of LNG cold energy, a proton exchange membrane electrolyzer (PEM-El) unit for hydrogen and oxygen production, photovoltaic/thermal (PV/T) collectors, and reverse osmosis (RO) desalination unit with a recovery turbine. For the thermodynamic evaluation, a numerical model is engineered for the system, and the evaluation of the system’s performance in terms of energy and exergy is conducted. According to the analysis, the total net power obtained from the hybrid system is calculated as 1734 kW, while the overall energy efficiency of the system is found to be 26.3%. In addition, the total exergy destruction is determined as 4859 kW with an exergy efficiency of 35.5%. Furthermore, H2 and distilled water production rates are estimated as 1.349 kg/h and 10.31 m3/h, respectively.",
+    "keywords": [
+      "Ocean thermal energy conversion",
+      "Liquefied natural gas",
+      "tRC",
+      "PEM electrolyzer",
+      "Energy",
+      "Exergy"
+    ],
+    "tags_task": [
+      "air separation"
+    ],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类"
+    ],
+    "method_tags": [
+      "混合分离流程设计",
+      "Aspen/HYSYS流程模拟"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2013-UnknownJournal-review-conventional-emerging-process-technologies.md",
+    "id": "变压吸附-2013-UnknownJournal-review-conventional-emerging-process-technologies",
+    "title": "A Review of Conventional and Emerging Process Technologies for the Recovery of Helium from Natural Gas Thomas E. Ru ff ord 1 , 2 , K. Ida Chan 3 , Stanley H. Huang 3 and Eric F. May 1 , * ( 1 ) Centre for",
+    "direction": "变压吸附",
+    "journal": "UnknownJournal",
+    "journal_abbr": "UnknownJournal",
+    "published_date": "2013",
+    "year": "2013",
+    "doi": "",
+    "url": "",
+    "source_path": "paper/变压吸附/从天然气中回收氦气的传统和新兴工艺技术综述.md",
+    "abstract": "Helium is a unique gas with a wide range of important medical, scientific and industrial applications based on helium’s extremely low boiling temperature, inert and non-flammable nature and small molecular size. The only practical sources of helium are from certain natural gas (NG) fields. As world demand for helium rapidly increases, the value of NG fields that contain it even in very small amounts is likely to rise significantly if the helium can be recovered efficiently. However, recovering the helium from the NG using conventional cryogenic distillation processes is expensive and energy intensive. We review the scope for improving the efficiency of the conventional helium recovery and upgrade processes, and evaluate the potential of emerging technologies based on adsorption or membrane separations for helium upgrade and purification. Helium recovery and purification processes are comparable in many ways with systems designed for hydrogen purification and thus, many of recent technological advances for H2 separation from CH4, N2 and CO2 may be applicable to a helium recovery process. Furthermore, some recent patents and pilot plant studies indicate there exist several opportunities for the development of advanced materials, such as helium-selective adsorbents, and optimized process operations for the recovery of helium from NG.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [
+      "hydrogen purification"
+    ],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "优化调度类",
+      "经济性分析类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2016-SPT-investigating-psa-vsa-tsa-methods.md",
+    "id": "变压吸附-2016-SPT-investigating-psa-vsa-tsa-methods",
+    "title": "Investigating PSA, VSA, and TSA methods in SMR Unit of Refineries for Hy- drogen Production with Fuel Cell Specification",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2016",
+    "year": "2016",
+    "doi": "10.1016/j.seppur.2016.11.030",
+    "url": "",
+    "source_path": "paper/变压吸附/golmakani2017.md",
+    "abstract": "In this paper a robust and reliable process is proposed for purification of hydrogen from syngas to approach to the specification of fuel cell application (H2 purity>99.99, CO impurity <0.2 ppm). Three cyclic adsorption processes; Pressure Swing Adsorption (PSA), Vacuum Swing Adsorption (VSA) and Temperature Swing Adsorption (TSA), were proposed, modeled and optimized, comparatively, for hydrogen purification. The Response Surface Methodology (RSM) was implemented for statistical investigation and optimization of operating conditions. In all cases two-layered adsorption bed of activated carbon and 5A zeolite was considered in cyclic adsorption process. The effect of bed length, purge to fe 1Corresponding Author. Tel.: +98 21 61112229; fax: +98 21 66957784. E-mail address: shfatemi@ut.ac.ir (S. Fatemi). ed ratio, vacuum level (for VSA) and steam temperature (for TSA) were investigated and they were proposed for each process to approach to the maximum H2 purity (>99.99%) and minimum CO content of 0.2 ppm, with appropriate recovery and productivity. Among the studied processes, PSA re-pressurized with feed had limited ability to achieve fuel cell hydrogen specification whereas PSA re-pressurized with product could achieve these specifications; however the low recovery of the process made it unreliable from economical point of view. Considering high H2 purity and acceptable recovery, TSA would be the appropriate process, but its low productivity is a great imperfection. Considering the purity of hydrogen, energy consumption and capital cost, VSA would be the most superior process compared with the other cyclic processes. At the optimal point of view, for a feed with 75mol% H2, VSA has resulted productivity of 148 mol H2/(kgads.day) with 940 kJ/kgH2product electrical energy consumption whereas TSA has resulted only 86 mol H2/(kgads.day) productivity, with 420 kJ/kgH2product ,electrical energy and 45.2 MJ/kgH2product heating energy consumption.",
+    "keywords": [
+      "hydrogen purification",
+      "cyclic adsorption processes",
+      "fuel cell specification",
+      "PSA",
+      "VSA",
+      "TSA",
+      "optimization"
+    ],
+    "tags_task": [
+      "cycle design",
+      "hydrogen purification"
+    ],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption",
+      "temperature swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite",
+      "carbon adsorbent"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "优化调度类",
+      "经济性分析类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "参数敏感性分析",
+      "多目标/算法优化",
+      "技术经济评价"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2017-SPT-separation-puri-cation-technology-puri.md",
+    "id": "变压吸附-2017-SPT-separation-puri-cation-technology-puri",
+    "title": "Separation and Puri ﬁ cation Technology Puri ﬁ cation of helium from a cryogenic natural gas nitrogen rejection unit by pressure swing adsorption",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2017",
+    "year": "2017",
+    "doi": "10.1016/j.seppur.2017.11.002",
+    "url": "",
+    "source_path": "paper/变压吸附/Purification of helium from a cryogenic natural gas nitrogen rejection unit by pressure swing adsorption.md",
+    "abstract": "Helium is produced conventionally from cryogenic processes in conjunction with LNG/NRU units. However, cryogenic processes are expensive and energy demanding. Pressure swing adsorption (PSA) was investigated as a potential replacement for the cryogenic processes to enrich dilute He (1 vol%) downstream of the NRU. The feasibility of a PSA process utilizing zeolite 13X was studied by dynamic simulation of 3-bed 3-step, 3-bed 5-step and 4-bed 7-step PSA cycle schedules. The static equilibrium parameters and dynamic mass transfer coeﬃcients were estimated experimentally and the model was validated using dynamic breakthrough curves and PSA cyclic tests. The validated model was used to study the eﬀect of adding equalization steps on the PSA process performance of the 3-bed 3-step cycle. Adding one equalization step (3-bed 5-step) eﬀectively improved both the purity and recovery, while adding two equalization steps (4-bed 7-step) increased the capital costs with only minor improvements in purity and recovery. The best PSA process performance was obtained from the 3-bed 5- step PSA cycle, wherein feeding 1 vol% He resulted in a He purity of 94.3% at 62.1% He recovery and a feed throughput of 746.4 L(STP)/(h kg).",
+    "keywords": [
+      "Helium puriﬁcation",
+      "Nitrogen Rejection Unit (NRU)",
+      "Pressure Swing Adsorption (PSA)",
+      "Simulation",
+      "Breakthrough"
+    ],
+    "tags_task": [
+      "air separation"
+    ],
+    "tags_method": [
+      "pressure swing adsorption",
+      "breakthrough/fixed-bed experiment"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "经济性分析类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "性能指标完整",
+      "实验或数据验证"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2018-CET-chemical-engineering-transactions.md",
+    "id": "变压吸附-2018-CET-chemical-engineering-transactions",
+    "title": "CHEMICAL ENGINEERING TRANSACTIONS",
+    "direction": "变压吸附",
+    "journal": "Chemical Engineering Transactions",
+    "journal_abbr": "CET",
+    "published_date": "2018",
+    "year": "2018",
+    "doi": "10.3303/CET1870145",
+    "url": "",
+    "source_path": "paper/变压吸附/利用氢气提取技术高效回收天然气中的氦.md",
+    "abstract": "Abstract not available.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "经济性分析类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "参数敏感性分析",
+      "技术经济评价",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2018-CIESCJournal-paper.md",
+    "id": "变压吸附-2018-CIESCJournal-paper",
+    "title": "快速变压吸附制氧动态传质系数模拟分析",
+    "direction": "变压吸附",
+    "journal": "CIESC Journal",
+    "journal_abbr": "CIESCJournal",
+    "published_date": "2018",
+    "year": "2018",
+    "doi": "10.11949/j.issn.0438-1157.20171269",
+    "url": "",
+    "source_path": "paper/变压吸附/快速变压吸附制氧动态传质系数模拟分析_丁兆阳.md",
+    "abstract": "研究快速变压吸附制氧过程中的传质过程，结合实验数据对全局动态传质系数与常数传质系数进行对比模 拟分析，并考察各传质阻力对传质效果的影响。结果表明：基于轴向、膜扩散和孔扩散估算的动态传质系数是有 效的。膜阻力是主要阻力，其次是轴向扩散阻力，大孔扩散阻力较小，微孔扩散阻力可忽略。在快速变压吸附中， 由于气速和温度变化较快，传质系数也会有较大变化，总体趋势是传质系数随着温度和气速的升高而升高。采用 恒定传质系数无法准确描述吸附塔内各个时间点、空间点上的传质行为，根据各节点状态计算出的动态估算传质 系数能够与吸附塔内的行为有较好的吻合度，模型具有较高的可信性。",
+    "keywords": [
+      "Analysis of dynamic effective mass transfer coefficients of rapid pressure swing",
+      "adsorption process for oxygen production",
+      "DING Zhaoyang",
+      "HAN Zhiyang",
+      "SHI Wenrong",
+      "SHEN Yuanhui"
+    ],
+    "tags_task": [
+      "air separation"
+    ],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "参数敏感性分析",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "对比基准充分"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2018-CJChE-chinese-journal-chemical-engineering-1e8f5cff.md",
+    "id": "变压吸附-2018-CJChE-chinese-journal-chemical-engineering-1e8f5cff",
+    "title": "Chinese Journal of Chemical Engineering",
+    "direction": "变压吸附",
+    "journal": "Chinese Journal of Chemical Engineering",
+    "journal_abbr": "CJChE",
+    "published_date": "2018",
+    "year": "2018",
+    "doi": "10.1016/j.cjche.2018.11.022",
+    "url": "",
+    "source_path": "paper/变压吸附/甲烷蒸汽重整中分离 H2 的两床 PSA ⼯艺的建模与模拟.md",
+    "abstract": "Methane steam reforming is the main hydrogen production method in the industry. The product of methane steam reforming contains H2, CH4, CO and CO2 and is then purified by pressure swing adsorption (PSA) technology. In this study, a layered two-bed PSA process was designed theoretically to purify H2 from methane steam reforming off gas. The effects of adsorption pressure, adsorption time and purgeto-feed ratio (P/F ratio) on process performance were investigated to design a PSA process with more than 99.95% purity and 80% recovery. Since the feed composition of the PSA process changes with the upstream process, the effect of the feed composition on the process performance was discussed as well. The result showed that the increase of CH4 concentration, which was the weakest adsorbate, would have a negative impact on product purity. Ó 2018 The Chemical Industry and Engineering Society of China, and Chemical Industry Press Co., Ltd. All rights reserved.",
+    "keywords": [
+      "Hydrogen",
+      "Adsorption",
+      "Purity",
+      "Recovery",
+      "Feed composition"
+    ],
+    "tags_task": [
+      "hydrogen purification",
+      "air separation"
+    ],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类"
+    ],
+    "method_tags": [
+      "参数敏感性分析"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "性能指标完整"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2018-CJChE-chinese-journal-chemical-engineering.md",
+    "id": "变压吸附-2018-CJChE-chinese-journal-chemical-engineering",
+    "title": "Chinese Journal of Chemical Engineering",
+    "direction": "变压吸附",
+    "journal": "Chinese Journal of Chemical Engineering",
+    "journal_abbr": "CJChE",
+    "published_date": "2018",
+    "year": "2018",
+    "doi": "10.1016/j.cjche.2018.11.022",
+    "url": "",
+    "source_path": "paper/变压吸附/Modelling and simulation of two-bed PSA process for separating H2 from methane steam reforming.md",
+    "abstract": "Methane steam reforming is the main hydrogen production method in the industry. The product of methane steam reforming contains H2, CH4, CO and CO2 and is then puriﬁed by pressure swing adsorption (PSA) technology. In this study, a layered two-bed PSA process was designed theoretically to purify H2 from methane steam reforming off gas. The effects of adsorption pressure, adsorption time and purgeto-feed ratio (P/F ratio) on process performance were investigated to design a PSA process with more than 99.95% purity and 80% recovery. Since the feed composition of the PSA process changes with the upstream process, the effect of the feed composition on the process performance was discussed as well. The result showed that the increase of CH4 concentration, which was the weakest adsorbate, would have a negative impact on product purity. \u0001 2018 The Chemical Industry and Engineering Society of China, and Chemical Industry Press Co., Ltd. All rights reserved.",
+    "keywords": [
+      "Hydrogen",
+      "Adsorption",
+      "Purity",
+      "Recovery",
+      "Feed composition"
+    ],
+    "tags_task": [
+      "air separation"
+    ],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类"
+    ],
+    "method_tags": [
+      "参数敏感性分析"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "性能指标完整"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2018-IECR-helium-recovery-through-inorganic-membranes.md",
+    "id": "变压吸附-2018-IECR-helium-recovery-through-inorganic-membranes",
+    "title": "Helium Recovery through Inorganic Membranes Incorporated with a Nitrogen Rejection Unit",
+    "direction": "变压吸附",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "journal_abbr": "IECR",
+    "published_date": "2018",
+    "year": "2018",
+    "doi": "10.1021/acs.iecr.8b00314",
+    "url": "",
+    "source_path": "paper/变压吸附/helium-recovery-through-inorganic-membranes-incorporated-with-a-nitrogen-rejection-unit.md",
+    "abstract": "Helium recovery and puriﬁcation from a natural gas process is increasingly being investigated globally to address rising market demand, as traditional helium sources become depleted. Here, process simulations of two types of inorganic membranes were undertaken in Aspen HYSYS to investigate the possibility of recovering and purifying helium from the Nitrogen Rejection Unit (NRU) oﬀgas close to the NRU’s operating temperature. The two membranes were a cobalt-silica membrane that has He/N2 selectivity through molecular sieving and a zeolite membrane that has N2/He selectivity at low temperatures, because of surface diﬀusion. Both membranes were able to achieve the desired He recovery and puriﬁcation through a three-membrane-stage process, and for a feed of 4% He, the cobalt-silica membrane could achieve the same separation performance through a two-membrane-stage process above 340 K, because of increasing selectivity with temperature. In contrast, the zeolite membrane could not operate above 220 K, because of the loss of the surface diﬀusion mechanism. The diﬀerence in permeance of the two membranes signiﬁcantly aﬀected the membrane area, with the cobalt-silica membrane requiring three orders of magnitude more area than the zeolite membrane to recover and purify the same amount of helium. However, the zeolite membrane’s selectivity for N2 meant that the vast majority of the NRU oﬀgas passed through the membrane into the permeate streams. Hence, to ensure a high helium recovery, the permeate streams from the second and third membrane stages must be recycled, resulting in permeate gas throughputs that are orders of magnitude higher than the cobalt-silica membrane process. This placed signiﬁcant recompression duty on the zeolite membrane process, compared to the cobalt-silica process, and, as such, the zeolite membrane’s power duty for helium separation was at least ﬁve times greater than that of the cobalt-silica membrane. Hence, there is a tradeoﬀbetween the two inorganic membranes for helium recovery and puriﬁcation, based on required membrane area and power demand.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [
+      "air separation"
+    ],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2019-SPT-journal-pre-proofs.md",
+    "id": "变压吸附-2019-SPT-journal-pre-proofs",
+    "title": "Journal Pre-proofs",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2019",
+    "year": "2019",
+    "doi": "10.1016/j.seppur.2019.116215",
+    "url": "",
+    "source_path": "paper/变压吸附/weh2020.md",
+    "abstract": "The separation of a natural gas mixture containing 85 mol% CH4 and 15 mol% N2 by dual reflux-pressure swing adsorption (DR PSA) was investigated using dynamic non-isothermal numerical simulations previously benchmarked against experiments. Two different adsorbents were employed: a commercially available activated carbon (AC1) and the recently developed ionic liquidic zeolite (ILZ), which has about twice the selectivity for methane over nitrogen than the activated carbon. Four DR PSA cycle configurations (PL-A, PHA, PL-B and PH-B) were studied and iteratively optimized in terms of separation performance and energy consumption. The dynamic non-isothermal simulations, implemented in the software platform Aspen Adsorption, included a polytropic compressor model with temperature dependent heat capacities for more realistic predictions of the compressor duty. The heavy product to feed ratio, the feed step time and the light reflux ratio were selected as key optimization parameters for all four cycles at fixed bed pressure ratio, feed location and feed flow rate. The simulations showed that A-cycles were superior to B-cycles in terms of their separation performance for both adsorbent materials. Overall, the separation performance achieved by AC1 was lower than that by ILZ. At optimized conditions for AC1, PL-A and PH-A cycles achieved approximately 92 mol% CH4 in the heavy product and 4.5 mol% CH4 in the light product with corresponding energy requirement at 9.9 kJ mol-1 (feed) and 8.7 kJ mol-1 (feed), while using the ILZ adsorbent, both PL-A and PH-A cycles were able to deliver 0.9 mol% CH4 in the light product and 93.5 mol% CH4 in the heavy product. The cycle work of the PL-A and PH-A configuration using ILZ was 8.8 and 7.7 kJ mol-1 (feed), respectively. These simulation results show that DR PSA processes using Ionic Liquidic Zeolites can meet strict natural gas separation requirements and that such processes can efficiently upgrade sub-quality natural gas.",
+    "keywords": [
+      "Nitrogen Rejection",
+      "Sub-quality Natural Gas",
+      "DR PSA",
+      "Methane Upgrading",
+      "Ionic Liquidic Zeolite",
+      "2"
+    ],
+    "tags_task": [
+      "cycle design",
+      "air separation"
+    ],
+    "tags_method": [
+      "pressure swing adsorption",
+      "breakthrough/fixed-bed experiment"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite",
+      "carbon adsorbent"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "优化调度类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "动态非等温模型",
+      "多目标/算法优化",
+      "实验/突破曲线验证"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2020-SPT-experimentally-validated-machine-learning-frameworks.md",
+    "id": "变压吸附-2020-SPT-experimentally-validated-machine-learning-frameworks",
+    "title": "Experimentally validated machine learning frameworks for accelerated prediction of cyclic steady state and optimization of pressure swing adsorption processes",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2020",
+    "year": "2020",
+    "doi": "10.1016/j.seppur.2020.116651",
+    "url": "",
+    "source_path": "paper/变压吸附/1-s2.0-S1383586619345654-main.md",
+    "abstract": "Machine learning-based surrogate models are presented to accelerate the optimization of pressure swing adsorption processes. Various supervised machine learning algorithms, such as decision trees, random forests, support vector machines, Gaussian process regression, and artificial neural networks, are tested for their ability to predict key performance indicators for a given set of operating conditions. Among the algorithms studied, Gaussian process regression-based surrogate models were found to be the best at predicting process outputs, with minimal training effort. The adjusted coefficient of determination for predictions using the surrogate model is greater than 0.98 using a sampled training set of 400 operating conditions. A surrogate model based on artificial neural networks is also presented to predict the bed profiles of the intensive variables at cyclic steady state. The surrogate models show very good agreement with the detailed model simulations. Experiments performed on a lab-scale two-column rig, for the concentration of CO2 from a mixture of CO2+N2 on Zeolite-13X, confirm performance indicators such as purity, recovery and axial profiles predicted by the surrogate models. Two new optimization frameworks are presented: Surrogate optimization in which the trained surrogate model is used to provide the process performance; and cyclic steady state optimization in which the predicted cyclic steady state profiles are provided as an initial condition for detailed model in order to accelerate convergence. Both techniques are shown to accurately predict Pareto fronts of Purity-Recovery and Energy-Productivity calculated from optimization that uses a detailed process model. The Surrogate optimization and the cyclic steady state accelerated Detailed optimization show × 23 and × 6 reduction in computational load, respectively, when compared to the traditional optimization using detailed models.",
+    "keywords": [
+      "Machine learning",
+      "Neural networks",
+      "Surrogate modelling and optimization",
+      "Multi-objective optimization",
+      "Vacuum swing adsorption",
+      "Post combustion carbon capture"
+    ],
+    "tags_task": [
+      "CO2 capture"
+    ],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "优化调度类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "参数敏感性分析",
+      "多目标/算法优化",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "新流程结构",
+      "性能指标完整",
+      "实验或数据验证"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:31"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2021-MTP-aspen-adsorption-simulation-effects-purge.md",
+    "id": "变压吸附-2021-MTP-aspen-adsorption-simulation-effects-purge",
+    "title": "Aspen adsorption simulation for the effects of purge ﬂow rate and vacuum pressure in vacuum pressure swing adsorption",
+    "direction": "变压吸附",
+    "journal": "Materials Today: Proceedings",
+    "journal_abbr": "MTP",
+    "published_date": "2021",
+    "year": "2021",
+    "doi": "10.1016/j.matpr.2021.10.442",
+    "url": "",
+    "source_path": "paper/变压吸附/punpee2022.md",
+    "abstract": "Vacuum pressure swing adsorption (VPSA) process has received great attention for gas separation because it is a clean process with relatively low energy consumption and produces no waste. In order to optimize the VPSA process, a number of experiments must be performed to obtain an optimal set of operating parameters. To reduce a number of experiments, process simulation has been widely used to study the effects of the operating parameters. In this study, a mathematical model was constructed, and the simulation was performed using Aspen Adsorption. The model was ﬁrst validated for the separation of carbon dioxide (CO2) from gas mixtures using zeolite 13X and zeolite 5A as the adsorbent material. Then, the model was employed to study the effects of purge ﬂow rates and levels of vacuum pressure on the efﬁciency of the adsorbent regeneration. For both zeolite 13X and 5A, the purge ﬂow rate of 20 SLPM resulted in a greater desorption of CO2 than the purge ﬂow rate of 10 SLPM and 5 SLPM. Similarly, the vacuum pressure of 5 kPa resulted in a greater desorption of CO2 than the vacuum pressure of 10 kPa and 50 kPa. The results also showed that the regeneration of zeolite 5A was more difﬁcult than zeolite 13X, despite the fact that the CO2 adsorption capacity of zeolite 5A was lower than that of zeolite 13X. Copyright \u0001 2021 Elsevier Ltd. All rights reserved. Selection and peer-review under responsibility of the scientiﬁc committee of the 2021 Research, Invention, and Innovation Congress: Materials Science.",
+    "keywords": [
+      "CO2 desorption",
+      "Zeolite 13X",
+      "Zeolite 5A",
+      "Regeneration",
+      "Purge"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite",
+      "carbon adsorbent",
+      "MOF adsorbent"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "优化调度类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "实验/突破曲线验证"
+    ],
+    "highlight_tags": [
+      "性能指标完整",
+      "实验或数据验证"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2021-MTP-paper.md",
+    "id": "变压吸附-2021-MTP-paper",
+    "title": "对真空变压吸附中吹扫流量和真空压力的影响进行了模拟",
+    "direction": "变压吸附",
+    "journal": "Materials Today: Proceedings",
+    "journal_abbr": "MTP",
+    "published_date": "2021",
+    "year": "2021",
+    "doi": "10.1016/j.matpr.2021.10.442",
+    "url": "",
+    "source_path": "paper/变压吸附/punpee2022的全文翻译(1).md",
+    "abstract": "Abstract not available.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "vacuum pressure swing adsorption",
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite",
+      "carbon adsorbent",
+      "MOF adsorbent"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "材料/吸附剂类"
+    ],
+    "method_tags": [],
+    "highlight_tags": [],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2021-SPT-integration-hybrid-membrane-distillation-processes.md",
+    "id": "变压吸附-2021-SPT-integration-hybrid-membrane-distillation-processes",
+    "title": "Integration of hybrid membrane-distillation processes to recover helium from pre-treated natural gas in liquefied natural gas plants",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2021",
+    "year": "2021",
+    "doi": "10.1016/j.seppur.2021.118355",
+    "url": "",
+    "source_path": "paper/变压吸附/Integration of hybrid membrane-distillation processes to recover helium .md",
+    "abstract": "We used Aspen HYSYS V.10 simulations and techno-economic analysis to evaluate the potential of four hybrid membrane-cryogenic distillation flowsheets for the direct recovery helium from nitrogen and methane in pre- treated natural gas (i.e., CO2, H2S, and water removed from the gas). The study aims to increase energy efficiency and reduce the cost of helium recovery from natural gas by better integration of the helium recovery unit (HeRU) with the nitrogen rejection unit (NRU) and methane production. Our results demonstrate that a flowsheet (Design # d) with a distillation column that produces a 90 mol% He overhead stream that is further purified in a single-stage membrane unit can produce grade-A helium with better than 99 mol% He purity at a specific helium breakeven price (SHBP) of $67.72/MSCF of He product. This hybrid flowsheet leads to the lowest SHBP because (i) it reduces the separation load in the HeRU column, (ii) provides a high He concentration feed to the membrane unit, and (iii) does not require recompression of the HeRU overhead stream to feed the membrane unit because the pressure of the feed gas is not let down to close to atmospheric pressure as in a conventional NRU-HeRU flowsheet. This type of hybrid distillation-membrane process may also be of interest in other gas separations that currently only use cryogenic distillation such as oxygen and argon production from air, CO2 capture, and olefin/paraffin separation.",
+    "keywords": [
+      "Hybrid process",
+      "Helium separation and purification",
+      "Natural gas",
+      "Membrane process",
+      "Simulation",
+      "Techno-economic analysis"
+    ],
+    "tags_task": [
+      "CO2 capture",
+      "air separation"
+    ],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "经济性分析类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "技术经济评价",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2021-SPT-separation-puri-fi-cation-technology.md",
+    "id": "变压吸附-2021-SPT-separation-puri-fi-cation-technology",
+    "title": "Separation and Puri fi cation Technology Integration of hybrid membrane-distillation processes to recover helium",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2021",
+    "year": "2021",
+    "doi": "10.1016/j.seppur.2021.118355",
+    "url": "",
+    "source_path": "paper/变压吸附/集成混合膜蒸馏工艺，在液化天然气厂中从预处理的天然气中回收氦气.md",
+    "abstract": "We used Aspen HYSYS V.10 simulations and techno-economic analysis to evaluate the potential of four hybrid membrane-cryogenic distillation flowsheets for the direct recovery helium from nitrogen and methane in pretreated natural gas (i.e., CO2, H2S, and water removed from the gas). The study aims to increase energy efficiency and reduce the cost of helium recovery from natural gas by better integration of the helium recovery unit (HeRU) with the nitrogen rejection unit (NRU) and methane production. Our results demonstrate that a flowsheet (Design # d) with a distillation column that produces a 90 mol% He overhead stream that is further purified in a single-stage membrane unit can produce grade-A helium with better than 99 mol% He purity at a specific helium breakeven price (SHBP) of $67.72/MSCF of He product. This hybrid flowsheet leads to the lowest SHBP because (i) it reduces the separation load in the HeRU column, (ii) provides a high He concentration feed to the membrane unit, and (iii) does not require recompression of the HeRU overhead stream to feed the membrane unit because the pressure of the feed gas is not let down to close to atmospheric pressure as in a conventional NRU-HeRU flowsheet. This type of hybrid distillation-membrane process may also be of interest in other gas separations that currently only use cryogenic distillation such as oxygen and argon production from air, CO2 capture, and olefin/paraffin separation.",
+    "keywords": [
+      "Hybrid process",
+      "Helium separation and purification",
+      "Natural gas",
+      "Membrane process",
+      "Simulation",
+      "Techno-economic analysis"
+    ],
+    "tags_task": [
+      "CO2 capture",
+      "air separation"
+    ],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "经济性分析类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "技术经济评价",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2021-Thesis-lappeenranta-lahti-university-technology-lut.md",
+    "id": "变压吸附-2021-Thesis-lappeenranta-lahti-university-technology-lut",
+    "title": "Lappeenranta- Lahti University of Technology LUT School of Engineering Science Degree Program of Chemical Engineering Master’s Thesis",
+    "direction": "变压吸附",
+    "journal": "master s thesis",
+    "journal_abbr": "Thesis",
+    "published_date": "2021",
+    "year": "2021",
+    "doi": "",
+    "url": "",
+    "source_path": "paper/变压吸附/Mastersthesis_Riaz_Zubair.md",
+    "abstract": "Lappeenranta- Lahti University of Technology LUT School of Engineering Science Degree Program of Chemical Engineering Zubair Riaz Modelling of gas separations using Aspen Adsorption ®software Master’s Thesis 2021 74 pages, 44 figures, 26 tables, 01 appendix Examiners: Docent Arto Laari Professor Tuomas Koiranen Supervisors: Docent Arto Laari M.Sc. Pavel Maksimov",
+    "keywords": [
+      "Gas separations",
+      "Aspen Adsorption",
+      "simulation",
+      "modelling",
+      "CO2 capture and",
+      "utilization",
+      "Gas separation is an important and extensively studied topic in chemical and process",
+      "complete process. Capture and removal of some gases",
+      "such as carbon dioxide",
+      "and water",
+      "is",
+      "important when CO2 emissions are reduced"
+    ],
+    "tags_task": [
+      "CO2 capture"
+    ],
+    "tags_method": [
+      "temperature swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "经济性分析类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "技术经济评价"
+    ],
+    "highlight_tags": [
+      "性能指标完整",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2021-UnknownJournal-paper.md",
+    "id": "变压吸附-2021-UnknownJournal-paper",
+    "title": "拉彭兰塔 - 拉赫蒂理工大学工程科学学院化学工程学位",
+    "direction": "变压吸附",
+    "journal": "UnknownJournal",
+    "journal_abbr": "UnknownJournal",
+    "published_date": "2021",
+    "year": "2021",
+    "doi": "",
+    "url": "",
+    "source_path": "paper/变压吸附/Mastersthesis_Riaz_Zubair的全文翻译(1).md",
+    "abstract": "拉彭兰塔-拉赫蒂理工大学LUT工程科学 学院化学工程学位课程 Zubair Riaz 利用Aspen吸附对气体分离进行建模®software 硕士论文2021 74页，44图，26表，01附录 主考人:讲解员Arto Laari thomas Koiranen教授 导师: 讲解员Arto Laari 帕维尔·马克西莫夫硕士",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "MOF adsorbent",
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "材料/吸附剂类"
+    ],
+    "method_tags": [],
+    "highlight_tags": [],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2022-CEJ-direct-helium-recovery-from-natural-gas-by-dual.md",
+    "id": "变压吸附-2022-CEJ-direct-helium-recovery-from-natural-gas-by-dual",
+    "title": "Direct helium recovery from natural gas by dual re fl ux pressure swing adsorption cascade",
+    "direction": "变压吸附",
+    "journal": "Chemical Engineering Journal",
+    "journal_abbr": "CEJ",
+    "published_date": "2022",
+    "year": "2022",
+    "doi": "10.1016/j.cej.2022.137894",
+    "url": "",
+    "source_path": "paper/变压吸附/通过双回流变压吸附级联从天然气中直接回收氦气.md",
+    "abstract": "Low-cost helium recovery processes optimised for unconventional sources e.g. small-scale natural gas (NG) reservoirs, offer a new approach to meeting growing demand. We investigated a two-stage dual reflux pressure swing adsorption (DR PSA) cascade for the recovery and purification of dilute helium from various natural gas source analogues comprising of CH4 + N2 + He. First, adsorption isotherms of a binderless zeolite 13X with high methane and nitrogen uptake were measured at 283 to 323 K and pressures up to 10 bar. This material was then used in a laboratory-scale DR PSA apparatus to identify key parameters affecting the separation performance, namely feed step time and location, as well as heavy product and light reflux flow rate. The experiments agreed well with the results of a non-isothermal numerical DR PSA model with an average deviation of 1 mol% between simulated and experimental product purities. Then, the model was extended to consider a two-stage DR PSA cascade with waste recycle. Axial composition profiles within the beds of each stage were obtained numerically and analysed to explain the impact of key process parameters on the separation performance. Tuning these parameters accordingly led to a helium-rich product with over 99 mol% He purity, which could be produced from various natural gas feeds containing from 0.1 to 1 mol% He at 90 to 98% recovery, respectively. The separation performance was compared to other helium recovery processes based on cryogenic distillation, membranes, pressure swing adsorption, and combinations thereof. Compared to these other systems, the DR PSA cascade process delivered a 99 mol% purity product from a 0.1 mol% helium in natural gas feed with 8% higher helium recovery.",
+    "keywords": [
+      "Helium upgrading",
+      "Zeolite 13X",
+      "DR PSA",
+      "Pressure swing adsorption",
+      "Cascade"
+    ],
+    "tags_task": [
+      "cycle design"
+    ],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "优化调度类",
+      "经济性分析类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "技术经济评价",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2022-CEJ-direct-helium-recovery-from-natural.md",
+    "id": "变压吸附-2022-CEJ-direct-helium-recovery-from-natural",
+    "title": "Direct helium recovery from natural gas by dual reflux pressure swing adsorption cascade",
+    "direction": "变压吸附",
+    "journal": "Chemical Engineering Journal",
+    "journal_abbr": "CEJ",
+    "published_date": "2022",
+    "year": "2022",
+    "doi": "10.1016/j.cej.2022.137894",
+    "url": "",
+    "source_path": "paper/变压吸附/May_et_al._2022_Direct_helium_recovery.md",
+    "abstract": "Low-cost helium recovery processes optimised for unconventional sources e.g. small-scale natural gas (NG) reservoirs, offer a new approach to meeting growing demand. We investigated a two-stage dual reflux pressure swing adsorption (DR PSA) cascade for the recovery and purification of dilute helium from various natural gas source analogues comprising of CH4 + N2 + He. First, adsorption isotherms of a binderless zeolite 13X with high methane and nitrogen uptake were measured at 283 to 323 K and pressures up to 10 bar. This material was then used in a laboratory-scale DR PSA apparatus to identify key parameters affecting the separation performance, namely feed step time and location, as well as heavy product and light reflux flow rate. The experiments agreed well with the results of a nonisothermal numerical DR PSA model with an average deviation of 1 mol% between simulated and experimental product purities. Then, the model was extended to consider a two-stage DR PSA cascade with waste recycle. Axial composition profiles within the beds of each stage were obtained numerically and analysed to explain the impact of key process parameters on the separation performance. Tuning these parameters accordingly led to a helium-rich product with over 99 mol% He purity, which could be produced from various natural gas feeds containing from 0.1 to 1 mol% He at 90 to 98% recovery, 2 respectively. The separation performance was compared to other helium recovery processes based on cryogenic distillation, membranes, pressure swing adsorption, and combinations thereof. Compared to these other systems, the DR PSA cascade process delivered a 99 mol% purity product from a 0.1 mol% helium in natural gas feed with 8% higher helium recovery.",
+    "keywords": [
+      "helium upgrading",
+      "zeolite 13X",
+      "DR PSA",
+      "pressure swing adsorption",
+      "cascade",
+      "3"
+    ],
+    "tags_task": [
+      "cycle design"
+    ],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "经济性分析类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "技术经济评价",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2022-SPT-enrichment-low-grade-methane-by.md",
+    "id": "变压吸附-2022-SPT-enrichment-low-grade-methane-by",
+    "title": "Enrichment of low-grade methane by dual reflux vacuum swing adsorption",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2022",
+    "year": "2022",
+    "doi": "10.1016/j.seppur.2022.121907",
+    "url": "",
+    "source_path": "paper/变压吸附/1-s2.0-S1383586622014629-main.md",
+    "abstract": "Methane (CH4) has been recognized as a clean energy resource and crucial chemical feedstock. However, low- grade CH4 gases (<30%) such as coal mining gas are often released directly to the atmosphere due to limited economic values and technical challenges in enrichment, transportation and utilization, resulting in significant greenhouse gas (GHG) emissions and energy waste. In this work, a non-isothermal model of the dual reflux vacuum swing adsorption (DR-VSA) was developed on the Aspen Adsorption platform to numerically study the enrichment of low-grade CH4 from N2 gas by activated carbon (AC) and ionic liquidic zeolites (ILZ). Since the low-grade methane source was often at atmospheric pressure, feed gas was introduced to a high-pressure column (1 bar) and evacuation was operated in a low-pressure column (0.2 bar) by a vacuum pump, avoiding the utilization of compressors. Two cycle configurations with pressure reversal at the heavy end (type A) and light end (type B) were demonstrated and investigated. The parametric study of DR-VSA cycles was achieved by varying the operating variables such as the light reflux flow rate, theoretical heavy product purity and step duration. A new optimization approach was proposed and demonstrated using a dual convergence algorithm to iteratively vary operating conditions and a multiplicative score function to evaluate separation performances. Results indicated that the A-type cycle achieved better separation performance than the B-type cycle, and ILZ showed a significant superiority to the AC. In the case of 20% CH4 feed gas, the A-type process using ILZ adsorbents achieved a CH4 purity, recovery, and energy consumption of 80.2 mol.%, 95.5%, and 180.8 kJ/(mol CH4 captured), respectively. The enrichment of low-grade CH4 via the DR-VSA cycle is energy-sustainable and can generate high-quality fuel gas and GHG mitigation benefits.",
+    "keywords": [
+      "Methane enrichment",
+      "Adsorption",
+      "Activated carbon",
+      "Ionic liquidic zeolites",
+      "Low-grade methane"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "vacuum pressure swing adsorption",
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite",
+      "carbon adsorbent"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "优化调度类",
+      "经济性分析类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "动态非等温模型",
+      "参数敏感性分析",
+      "多目标/算法优化"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:31"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2022-SPT-helium-recovery-purification-by-dual.md",
+    "id": "变压吸附-2022-SPT-helium-recovery-purification-by-dual",
+    "title": "Helium recovery and purification by dual reflux pressure swing adsorption",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2022",
+    "year": "2022",
+    "doi": "10.1016/j.seppur.2022.120603",
+    "url": "",
+    "source_path": "paper/变压吸附/Helium recovery and purification by dual reflux pressure swing adsorption.md",
+    "abstract": "Global demand for helium has risen over the past few decades driven by a vast range of applications based on its unique properties. Helium is often produced industrially from the vent streams of nitrogen rejection units (NRU) in liquefied natural gas (LNG) plants, where it accumulates because of its low boiling point. Further deep cryogenic processing stages are then required to upgrade its concentration to saleable levels. We report here an experimental and simulation-based investigation of an alternative, non-cryogenic process based on dual reflux pressure swing adsorption (DR PSA) cycles to recover and purify helium from model binaries including a 1 mol% He + 99 mol% N2 mixture representative of NRU vent streams. Binderfree zeolite 13X was used as the adsorbent in an experimental campaign employing a laboratory-scale DR PSA apparatus. The experimental runs validated a non-isothermal numerical model with an average deviation of 1 mol% between the simulated and experimental product compositions. The single-stage DR PSA experiments produced helium product streams with purities ranging from (30 to 99) mol% from feeds with concentrations ranging from (1 to 50) mol% He. Two DR PSA stages were required to upgrade mixtures containing 1 mol% He to a target product purity of > 99 mol%. A cascade arrangement of two DR PSA systems with a waste recycle enabled a 99.999 mol% He purity product at 95 % recovery, which is competitive with conventional cryogenic systems. This cascade DR PSA process used either two or three compressors depending on the feed gas pressure, with associated duty costs of 1.5 MJ•(mol He produced)–1. This is lower than several membrane processes described in the literature and could be more cost-effective for smaller-scale applications than cryogenic processes with similar levels of separation performance.",
+    "keywords": [
+      "Helium recovery",
+      "Helium purification",
+      "zeolite 13X",
+      "DR PSA",
+      "Recycle",
+      "Adsorption"
+    ],
+    "tags_task": [
+      "air separation"
+    ],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "经济性分析类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "技术经济评价",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2024-CEJ-simulation-experimental-demonstration-helium-puri.md",
+    "id": "变压吸附-2024-CEJ-simulation-experimental-demonstration-helium-puri",
+    "title": "Simulation and experimental demonstration of helium puri fi cation from",
+    "direction": "变压吸附",
+    "journal": "Chemical Engineering Journal",
+    "journal_abbr": "CEJ",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1016/j.cej.2024.155929",
+    "url": "",
+    "source_path": "paper/变压吸附/变压吸附从 HeN 混合物中纯化氦⽓的模拟和实验演⽰.md",
+    "abstract": "Terrestrial helium is an indispensable non-renewable resource used in medicine, space, electronics, and nuclear research. This paper reports a high-pressure five-step pressure swing adsorption (PSA) cycle using Zeolite 5A for purification of He from dilute He/N2 mixtures. A Dual-Site Langmuir (DSL) model fitted both the lowpressure N2 and high-pressure N2 isotherm data. Dynamic column breakthrough (DCB) experiments were used to confirm volumetric equilibrium loadings. The DCB model predicted the experimental breakthrough curves for a wide range of feed compositions (100% N2, 74.5% N2, and 51.5% N2) and feed pressures (1 bar and 11.2 bar). A large experimental campaign studied the impact of various operating conditions on the He purity and recovery achievable from the PSA process. The study showed that a single-stage PSA experiment could enrich He up to 13% purity with greater than 90% recovery from a feed containing 1% He. Helium purity of 95% and a recovery of 90% can be achieved from a feed containing 10% He. All trends were predicted well by numerical simulations. A multi-objective optimization was performed to maximize helium purity and recovery for various He feed compositions. The study also showed that points from the Pareto curve can be realized experimentally.",
+    "keywords": [
+      "Helium",
+      "Dynamic column breakthrough",
+      "Zeolite 5A",
+      "Pressure swing adsorption"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption",
+      "breakthrough/fixed-bed experiment"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "优化调度类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "参数敏感性分析",
+      "多目标/算法优化",
+      "实验/突破曲线验证"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2024-IECR-design-dual-reflux-pressure-swing.md",
+    "id": "变压吸附-2024-IECR-design-dual-reflux-pressure-swing",
+    "title": "On the Design of a Dual Reflux Pressure Swing Adsorption Process",
+    "direction": "变压吸附",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "journal_abbr": "IECR",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1021/acs.iecr.4c01397",
+    "url": "",
+    "source_path": "paper/变压吸附/On the Design of a Dual Reflux Pressure Swing Adsorption Process.md",
+    "abstract": "Due to the complex interaction among the process operating parameters originated by the two refluxes in dual reflux pressure swing adsorption, to foresee the influence of changes in the main operating parameters is not trivial. On one hand, the reliable rules of thumb effective to design such a process are not available. On the other hand, multi-objective optimization (MOO) algorithms coupled with detailed modeling of the process are also not viable to be used as a daily design tool since the aforementioned complexity can result in huge CPU time demand to achieve cyclic steady-state conditions. In this work, a design tool based on MOO using a properly simplified model of the unit was used to identify suitable relationships between selected target parameters (typically, product purity and energy demand) and the main operating parameters, as suggested by the equilibrium theory. These relationships allowed building a Master plot summarizing the effect of changing such operating parameters on separation performance as well as quickly identifying a small enough operating window where both the target parameters achieve the desired values. The whole procedure has been investigated and validated with reference to the separation of the binary mixture CO2−N2 as a case study.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "参数敏感性分析",
+      "多目标/算法优化",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "实验或数据验证"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2024-IECR-green-hydrogen-recovery-from-natural.md",
+    "id": "变压吸附-2024-IECR-green-hydrogen-recovery-from-natural",
+    "title": "Green Hydrogen Recovery from Natural Gas Grids by Vacuum Pressure Swing Adsorption",
+    "direction": "变压吸附",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "journal_abbr": "IECR",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1021/acs.iecr.3c04532",
+    "url": "",
+    "source_path": "paper/变压吸附/green-hydrogen-recovery-from-natural-gas-grids-by-vacuum-pressure-swing-adsorption.md",
+    "abstract": "This study focuses on the development of a conceptual vacuum pressure swing adsorption process (VPSA) for green hydrogen (GH) recovery from natural gas grids (NGGs). Accordingly, the kinetics-based separation of H2 from NGG was achieved by using a commercial carbon molecular sieve (CMS-3K- 172) adsorbent. To develop the VPSA cycle, the CMS-3K-172 was characterized, single- and multicomponent breakthrough curves for H2 and CH4 were performed, and adsorption isotherms were collected between 195 and 273 K and pressures up to 18 bar. To separate H2 (20%) from CH4 (80%), three different VPSA cycle configurations were designed and simulated by using Aspen Adsorption. The operational variables, such as step times, intermediate-to-high-pressure ratio, purge-to-feed ratio, and H2 initial concentration, were evaluated for maximum values of purity, recovery, and adsorbent productivity. The results show that the VPSA processes can enrich H2 in the product stream by up to 68% with a recovery of 92%.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [
+      "hydrogen purification",
+      "cycle design"
+    ],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption",
+      "breakthrough/fixed-bed experiment"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "carbon adsorbent",
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "经济性分析类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "技术经济评价",
+      "实验/突破曲线验证"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2024-IECR-separation-methane-nitrogen-helium-using.md",
+    "id": "变压吸附-2024-IECR-separation-methane-nitrogen-helium-using",
+    "title": "Separation of Methane, Nitrogen, and Helium Using a Layered Triple Reflux Pressure Swing Adsorption",
+    "direction": "变压吸附",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "journal_abbr": "IECR",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1021/acs.iecr.4c02843",
+    "url": "",
+    "source_path": "paper/变压吸附/Separation of Methane, Nitrogen, and Helium Using a Layered Triple-Reflux Pressure Swing Adsorption.md",
+    "abstract": "The industrial gas separation poses significant challenges to achieve the simultaneous recovery of multiple valuable product gases via a one-stage separation process. To address this issue, we previously introduced the concept of a triple-reflux pressure swing adsorption (TR-PSA) process consisting of three reflux and product streams, which was demonstrated to separate ternary methane (CH4), nitrogen (N2), and helium (He) gaseous mixtures using activated carbon. In this work, we have modified the adsorption column packing method from a single uniform adsorbent layer to two distinct layers of adsorbents, aiming to optimize the separation performance of each column section, i.e., the CH4 enrichment and He purification sections. The adsorbents packed within each bed section are particularly suitable to improve the selectivity and efficiency of each separation section and thus enhance the purity and recovery of three product gases. A nonisothermal dynamic model was built to conduct the parametric studies and to complete the optimization of separation performance by varying the filling height of different adsorbent species in the beds. Results show that the feed gas containing 10% helium, 20% methane, and 70% nitrogen can be enriched to 93.22%, 79.92%, and 96.13%, respectively, via a single-stage layered TR-PSA process. This work provides an effective approach for crude helium purification and methane enrichment from raw natural gas and boil-off gas in the LNG industry.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "carbon adsorbent",
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "优化调度类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "多目标/算法优化"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2024-JNGG-helium-content-helium-enrichment-conditions.md",
+    "id": "变压吸附-2024-JNGG-helium-content-helium-enrichment-conditions",
+    "title": "Helium content and helium enrichment conditions of coalbed methane and shale gas",
+    "direction": "变压吸附",
+    "journal": "Journal of Natural Gas Geoscience",
+    "journal_abbr": "JNGG",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1016/j.jnggs.2024.07.001",
+    "url": "",
+    "source_path": "paper/变压吸附/Helium content and helium enrichment conditions.md",
+    "abstract": "Aiming to address whether coal-bed methane and shale gas can form helium-rich gas reservoirs, this paper employs geochemical research methods to analyze the content of uranium (U) and thorium (Th) in coal and shale, as well as the helium content in coal-bed and shale gas reservoirs. An objective evaluation of the helium-generating potential and helium-bearing properties of coal and shale is provided. It is observed that although the content of U and Th in coal and shale is signiﬁcantly higher than in other rocks, resulting in relatively more helium production from radioactive decay, the large amount of natural gas generated by coal and shale exerts a serious dilution effect on helium, making it difﬁcult for coal beds and shale to enrich helium. The organic carbon content of coal is much higher than that of shale, leading to a greater generation of natural gas from coal beds compared to shale. Consequently, the helium content of coal-bed gas is much lower than that of shale gas. The helium rich shale gas and coal bed gas found in a few areas are attributed to the helium supply from other rocks in the gas reservoir, which is mostly distributed on or near the old granite masses, or in the tectonic active zones. In addition to capturing some of the helium produced by the coal beds and shales themselves, helium from other rocks, particularly from ancient basement rocks, is also captured, though this is not common. © 2024 Northwest Institute of Eco-Environment and Resources, Chinese Academy of Sciences AND Research Institute of Petroleum Exploration and Development, PetroChina. Publishing services by Elsevier B.V. on behalf of KEAI Communications Co. Ltd. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+    "keywords": [
+      "Coalbed methane",
+      "Shale gas",
+      "Helium",
+      "Enrichment",
+      "Necessary conditions"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [],
+    "tags_custom": [],
+    "analysis_types": [],
+    "method_tags": [],
+    "highlight_tags": [
+      "工业场景明确"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2024-SPT-dual-stage-vacuum-pressure-swing.md",
+    "id": "变压吸附-2024-SPT-dual-stage-vacuum-pressure-swing",
+    "title": "Dual-stage vacuum pressure swing adsorption for green hydrogen recovery from natural gas grids",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2024",
+    "year": "2024",
+    "doi": "10.1016/j.seppur.2024.130869",
+    "url": "",
+    "source_path": "paper/变压吸附/1-s2.0-S1383586624046082-main.md",
+    "abstract": "Purification of green hydrogen (GH) from natural gas grids (NGG) can be expensive and challenging through a single-step Pressure Swing Adsorption (PSA) process due to the low H2 concentration in the grid (<20 % v/v). Herein, we report for the first time the design of a dual-stage vacuum pressure swing adsorption process (DS- VPSA) to purify H2 blended in NGG with a synergy action of two types of adsorbents: a Carbon Molecular Sieve 3K-172 (CMS) in stage 1 and zeolite 13X in stage 2. In Stage 1, the CMS kinetically separates H2 from CH4, pre- concentrating H2 from 20 % to over 50–60 % (v/v), followed by Stage 2, where a thermodynamic separation with zeolite 13X achieves a final product with a high H2 purity content (>99 % v/v). A mathematical model is developed in Aspen adsorption, where numerical simulations are performed to establish the best operating conditions of the global DS-VPSA. A parametric study is also conducted to optimize performance parameters such as recovery, purity, productivity, and specific energy. The results indicate that it is possible to achieve a final H2 product with a purity of 99.97 % (fuel cell grade), a recovery of 67 %, and productivity of 1.60x10-2 kgH2/kgads/ hr, and a total specific energy consumption of 10.06 MJ/kgH2, which is a significant achievement reported so far.",
+    "keywords": [
+      "Dual-stage vacuum pressure swing adsorption",
+      "Green hydrogen",
+      "Hydrogen separation",
+      "Hydrogen recovery",
+      "Natural gas pipelines",
+      "Fuel cell grade hydrogen",
+      "Aspen adsorption"
+    ],
+    "tags_task": [
+      "hydrogen purification"
+    ],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite",
+      "carbon adsorbent"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "Aspen/HYSYS流程模拟",
+      "参数敏感性分析"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:31"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-GSE-techno-economic-assessment-pressure-swing.md",
+    "id": "变压吸附-2025-GSE-techno-economic-assessment-pressure-swing",
+    "title": "Techno-economic assessment of pressure swing adsorption tail gas decarbonisation for blue hydrogen production",
+    "direction": "变压吸附",
+    "journal": "Gas Science and Engineering",
+    "journal_abbr": "GSE",
+    "published_date": "2025",
+    "year": "2025",
+    "doi": "10.1016/j.jgsce.2025.205683",
+    "url": "",
+    "source_path": "paper/变压吸附/Techno-economic assessment of pressure swing adsorption tail gas decarbonisation for blue hydrogen production-PSA具体参数.md",
+    "abstract": "Steam methane reforming (SMR) is a leading technology for hydrogen production. However, this technology is still carbon-intensive since, in current SMR units, the PSA tail gas containing H2, CO, and CH4 is burned at the reformer with air and exits the stack at a CO2 purity of less than 5 %, which is not feasible to capture. In this paper, we aim to either harness the energy content of this gas to generate power in a solid oxide fuel cell (SOFC) or burn it via chemical looping combustion (CLC) or oxy-combustion process to produce off-gas with high CO2 purity ready to storage. Therefore, an industrial-scale PSA with 72,000 Nm3/h feed capacity was modelled to obtain the tail gas flow rate and composition. Then, CLC, SOFC, and oxy-combustion were modelled to use tail gas. Finally, a techno-economic analysis was conducted to calculate each technology’s levelised cost of hydrogen (LCOH). It was observed that CO2 purity for CLC meets the criteria for storage (>95 %) without further purification. On the other hand, from the economic point of view, all three technologies show a promising performance with an LCOH of 1.9 €/kg.",
+    "keywords": [
+      "Blue hydrogen",
+      "PSA tail gas",
+      "SOFC",
+      "CLC",
+      "Oxy-combustion"
+    ],
+    "tags_task": [
+      "hydrogen purification"
+    ],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "经济性分析类"
+    ],
+    "method_tags": [
+      "技术经济评价"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "性能指标完整",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-JMS-process-synthesis-optimization-based-multi-stage-membrane.md",
+    "id": "变压吸附-2025-JMS-process-synthesis-optimization-based-multi-stage-membrane",
+    "title": "Process synthesis and optimization based on multi-stage membrane",
+    "direction": "变压吸附",
+    "journal": "Journal of Membrane Science",
+    "journal_abbr": "JMS",
+    "published_date": "2025",
+    "year": "2025",
+    "doi": "10.1016/j.memsci.2025.124701",
+    "url": "",
+    "source_path": "paper/变压吸附/基于多级膜上部结构的天然气氦气提取工艺合成与优化 .md",
+    "abstract": "In the traditional design method based on the experience of a hybrid multi-stage membrane process in helium extraction from natural gas, it is difficult to ensure synchronous optimization of processes and parameters owing to complex configurations and interdependent parameter relationships. In this study, a novel superstructure is proposed for the optimal synthesis of a multi-stage membrane process. A comprehensive mixed-integer nonlinear programming (MINLP) mathematical model was developed. More feasible process structures were included in this model, and both process parameters and structures could be optimized simultaneously. The particle swarm optimization algorithm was employed to minimize the separation cost and systematically identify the optimal number of membrane stages, membrane areas, interstage pressures, and recirculation stream locations. To enhance the simulation accuracy and simplify the model complexity, Python interfacing with UniSim Design via ActiveX was employed to facilitate the acquisition of calculation data and process condition configuration. First, the ability to obtain optimal process configurations was validated through comparison with a reference case in this field. Subsequently, the model was applied to helium extraction in a natural gas plant. The optimal process configurations and operating variables were determined for the different recovery rates and purities. Additionally, the optimal process configurations and operating variables were also solved for different helium feed concentrations (700–9000 ppm). The model validation results show that the applied model solution reduces the separation cost by 18.2 %, which proves that the application of this model can enhance the economic efficiency of membrane separation technology for helium extraction from natural gas.",
+    "keywords": [
+      "Helium separation",
+      "Membrane separation",
+      "Superstructure",
+      "Process optimization",
+      "Natural gas"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "经济性分析类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "多目标/算法优化",
+      "技术经济评价",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-JMS-process-synthesis-optimization-based-multi.md",
+    "id": "变压吸附-2025-JMS-process-synthesis-optimization-based-multi",
+    "title": "Process synthesis and optimization based on multi-stage membrane superstructure for helium extraction from natural gas",
+    "direction": "变压吸附",
+    "journal": "Journal of Membrane Science",
+    "journal_abbr": "JMS",
+    "published_date": "2025",
+    "year": "2025",
+    "doi": "10.1016/j.memsci.2025.124701",
+    "url": "",
+    "source_path": "paper/变压吸附/Process synthesis and optimization based on multi-stage membrane .md",
+    "abstract": "In the traditional design method based on the experience of a hybrid multi-stage membrane process in helium extraction from natural gas, it is difficult to ensure synchronous optimization of processes and parameters owing to complex configurations and interdependent parameter relationships. In this study, a novel superstructure is proposed for the optimal synthesis of a multi-stage membrane process. A comprehensive mixed-integer nonlinear programming (MINLP) mathematical model was developed. More feasible process structures were included in this model, and both process parameters and structures could be optimized simultaneously. The particle swarm optimization algorithm was employed to minimize the separation cost and systematically identify the optimal number of membrane stages, membrane areas, interstage pressures, and recirculation stream locations. To enhance the simulation accuracy and simplify the model complexity, Python interfacing with UniSim Design via ActiveX was employed to facilitate the acquisition of calculation data and process condition configuration. First, the ability to obtain optimal process configurations was validated through comparison with a reference case in this field. Subsequently, the model was applied to helium extraction in a natural gas plant. The optimal process configurations and operating variables were determined for the different recovery rates and purities. Additionally, the optimal process configurations and operating variables were also solved for different helium feed concentrations (700–9000 ppm). The model validation results show that the applied model solution reduces the separation cost by 18.2 %, which proves that the application of this model can enhance the economic efficiency of membrane separation technology for helium extraction from natural gas.",
+    "keywords": [
+      "Helium separation",
+      "Membrane separation",
+      "Superstructure",
+      "Process optimization",
+      "Natural gas"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "经济性分析类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "多目标/算法优化",
+      "技术经济评价",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-SPT-improved-dual-reflux-pressure-swing.md",
+    "id": "变压吸附-2025-SPT-improved-dual-reflux-pressure-swing",
+    "title": "An improved dual reflux pressure swing adsorption process with a novel decoupling strategy for upgrading low quality natural gas using ETS 4",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2025",
+    "year": "2025",
+    "doi": "10.1016/j.seppur.2025.135820",
+    "url": "",
+    "source_path": "paper/变压吸附/An improved dual-reflux pressure swing adsorption process with a novel decoupling strategy for upgrading low-quality natural gas using ETS-4.md",
+    "abstract": "The separation of methane and nitrogen is crucial for upgrading low-quality natural gas. The dual-reflux PSA (DR-PSA) process is regarded as a promising and sustainable separation technologies for small-scale natural gas upgrading. However, its industrial application is constrained by high energy consumption and low productivity, which stem from issues such as gas mixing, complexity, and optimization difficulties caused by the significant coupling effects inherent in DR-PSA. Process intensification offers a more fundamental solution. We introduced a decoupling strategy for the separation of a 15 % N2/85 % CH4 mixture. This design established independent mass-transfer regimes, enabling targeted optimization and synergistic integration of dual-reflux functionalities, minimizing mutual interference and unutilized bed capacity, and eliminating the performance trade-off caused by parameter coupling. Additionally, employing N2-selective adsorbents effectively reduced cycling frequency and energy consumption. To evaluate the overall separation performance of the decoupled DR-PSA system, we conducted adsorption characterization of N2-selective synthesized ETS-4 and used the derived parameters to inform process simulations. Furthermore, a parametric analysis was performed via numerical simulations to assess the effects of key operational variables on separation efficiency. This strategy achieves a sixfold increase in throughput and a 75 % reduction in specific energy consumption (0.3 vs 1.2 kW h/m3 CH4) versus conventional DR-PSA, while simultaneously maintaining high CH4 purity (>99 %) and elevating recovery to 98.7 % (from 93.1 %), thereby minimizing methane loss.",
+    "keywords": [
+      "Natural gas upgrading",
+      "N2/CH4 separation",
+      "ETS-4",
+      "Decoupling strategy",
+      "Dual-reflux pressure swing adsorption"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "多目标/算法优化"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:31"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-SPT-integrated-experimental-process-simulation-techno.md",
+    "id": "变压吸附-2025-SPT-integrated-experimental-process-simulation-techno",
+    "title": "Integrated experimental, process simulation, and techno-economic assessment of biogas upgrading via pressure/vacuum swing adsorption",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2025",
+    "year": "2025",
+    "doi": "10.1016/j.seppur.2025.136571",
+    "url": "",
+    "source_path": "paper/变压吸附/1-s2.0-S1383586625051688-main.md",
+    "abstract": "This study presents an integrated approach in biogas upgrading technology through the development and optimization of a shaped MIL-160(Al)-based pressure/vacuum swing adsorption (PSA/VPSA) system. Combining detailed experimental investigations with comprehensive process modeling and techno-economic analysis, we demonstrate a complete pathway from fundamental dynamic adsorption to industrial implementation. Breakthrough tests reveal notable CO2/CH2 separation performance with shaped MIL-160(Al), while 23 cyclic PSA experiments achieved over 90 % methane purity. Advanced process modeling, validated with less than 5 % deviation from experimental data, enables successful scale-up to industrial VPSA configurations, where 38 distinct cases were evaluated to identify an optimal system producing 99.81 % pipeline-quality biomethane with 92.6 % recovery. Our holistic techno-economic assessment reveals the system’s acceptable economic viability, with the total capital expenditure (CapEx) of $14.33 million. Accordingly, this work provides clear methodological insights that strengthen the understanding of MIL-160(Al)-based PSA/VPSA process and support its potential application for biogas upgrading.",
+    "keywords": [
+      "Adsorption",
+      "Sustainability",
+      "TEA",
+      "Biogas upgrading"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption",
+      "breakthrough/fixed-bed experiment"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "经济性分析类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "多目标/算法优化",
+      "技术经济评价",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:31"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-SPT-multi-objective-performance-optimization-fuel.md",
+    "id": "变压吸附-2025-SPT-multi-objective-performance-optimization-fuel",
+    "title": "Multi-objective performance optimization of fuel cell grade hydrogen purification by multi-layered pressure swing adsorption systems with novel combination of adsorbents ☆",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2025",
+    "year": "2025",
+    "doi": "10.1016/j.seppur.2025.133996",
+    "url": "",
+    "source_path": "paper/变压吸附/1-s2.0-S1383586625025936-main.md",
+    "abstract": "Pressure swing adsorption (PSA) technology is extensively utilized for hydrogen purification. Due to the varying selectivities of different adsorbents for specific adsorbates, a combination of activated carbon and zeolite is commonly employed in commercial hydrogen purification applications. However, a key question remains: Can hydrogen purification performance be further enhanced by exploring novel adsorbent combinations and optimizing multi-layered adsorption bed configurations? This study investigates a range of adsorbent combinations, including activated carbon KACi, zeolite LiX, CuBTC and MIL-125(Ti)_NH2, to construct multi-layered adsorption beds for hydrogen purification from steam methane reforming off-gases (H2/CO2/CH4/CO = 73/16/8/3 mol%). The findings demonstrate that utilizing a multi-layered bed can significantly improve hydrogen purification performance, with the sequence of adsorbents playing a crucial role in determining hydrogen purity and recovery. Among various configurations, the optimal novel layered bed adsorbent sequence is identified as CuBTC/ KACi/LiX, demonstrating the highest hydrogen purification. To achieve hydrogen purity in accordance with fuel cell standards (hydrogen purity ≥99.97 %, CO concentration < 0.2 ppm), a multi-objective optimization framework combining deep neural networks (DNN) and the non-dominated sorting genetic algorithm II (NSGA- II) is developed. The DNN model exhibits exceptional accuracy in predicting hydrogen purity and recovery (R2 > 0.98). Combined with NSGA-II optimization, it effectively satisfies the hydrogen purity requirement while maximizing recovery (hydrogen recovery > 50 %). The optimal operating conditions, determined via Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) analysis, are a CuBTC bed length of 6.3 cm, a feed flow rate of 5.09 LSTP/min, and an adsorption pressure of 19.96 bar. Under these conditions, hydrogen purity of 99.97 %, recovery of 56.85 % and CO concentration below 0.2 ppm are achieved, fully meeting fuel cell grade hydrogen specifications. Abbreviations: ANN, artificial neural network; CSS, cyclic steady state; DNN, deep neural network; DSL, dual-site Langmuir; DPE, depressurizing pressure equalization; FP, feed pressurization; LSTP, liter at standard temperature and pressure; LDF, linear driving force; NSGA-II, non-dominated sorting genetic algorithm II; PSA, pressure swing adsorption; PPE, pressurizing pressure equalization; SMR, steam methane reforming; SHAP, shapley additive exPlanations; MOF, metal- organic frameworks; MSE, mean squared error; MSOP, mean squared over prediction; TOPSIS, technique for order preference by similarity to ideal solution. ☆This article is part of a special issue entitled: ‘ISPT 2024’ published in Separation and Purification Technology. * Corresponding author. E-mail address: tqyang@whut.edu.cn (T. Yang). Contents lists available at ScienceDirect Separation and Purification Technology journal homepage: www.elsevier.com/locate/seppur",
+    "keywords": [
+      "Hydrogen purification",
+      "Pressure swing adsorption",
+      "Multi-layered bed",
+      "Deep neural network",
+      "NSGA-II",
+      "Fuel cell grade hydrogen"
+    ],
+    "tags_task": [
+      "hydrogen purification"
+    ],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite",
+      "carbon adsorbent",
+      "MOF adsorbent"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "优化调度类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "参数敏感性分析",
+      "多目标/算法优化"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:31"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-SPT-separation-puri-fi-cation-technology-8d51fa2d.md",
+    "id": "变压吸附-2025-SPT-separation-puri-fi-cation-technology-8d51fa2d",
+    "title": "Separation and Puri fi cation Technology",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2025",
+    "year": "2025",
+    "doi": "10.1016/j.seppur.2025.135136",
+    "url": "",
+    "source_path": "paper/变压吸附/氦气回收和纯化技术的工业进展综述.md",
+    "abstract": "Helium possesses unique properties that make it highly valuable, priced between 4 and 7 USD/m3. It serves as a vital component in various applications such as superconductor refrigeration, optic fibre manufacturing, and purging of liquid hydrogen systems. The global demand for helium is steadily increasing. However, the helium market is currently facing challenges of supply–demand imbalance, due to the shortage of helium resources, difficulties in recycling, and the fragile supply chain. This review comprehensively evaluates the helium-rich feedstocks production and downstream purification processes from an engineering perspective, and analyzes the principles and advances of cryogenic distillation, membrane and adsorption separation. This review aims to elucidate the optimal technical pathways for gas treatment facilities to maximize helium recovery efficiency for different feedstock components and fully unlock the economic potential of helium. For feedstocks containing < 0.1 mol% helium, the integration of cryogenic process with LNG production, combined with hybrid membrane and adsorption separation, can yield over 95 % helium recovery and product purity of > 99.999 %. Future processes need to focus on enhancing recovery rates and economic viability, particularly in the recovery of lowconcentration helium from diverse sources.",
+    "keywords": [
+      "Helium recovery",
+      "Cryogenic separation",
+      "Membrane separation",
+      "Adsorption separation"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "系统集成类",
+      "经济性分析类"
+    ],
+    "method_tags": [
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2025-SPT-separation-puri-fi-cation-technology.md",
+    "id": "变压吸附-2025-SPT-separation-puri-fi-cation-technology",
+    "title": "Separation and Puri fi cation Technology High purity helium and hydrogen production from natural hydrogen",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2025",
+    "year": "2025",
+    "doi": "10.1016/j.seppur.2025.133812",
+    "url": "",
+    "source_path": "paper/变压吸附/从天然储氢库和天然气中生产高纯度氦气和氢气.md",
+    "abstract": "Gold hydrogen, formed by natural processes and found within the Earth’s crust, is frequently mixed with helium gases. Due to the significant economic value of both hydrogen and helium, the development of efficient recovery and separation technologies is critical. Currently, cryogenic distillation is the only commercially viable method for helium production, but it is highly energy intensive. While the emerging membrane technologies are capable of separating helium from nitrogen or methane, they are sometimes ineffective for the separation of hydrogen from helium due to similar molecular sizes. Hydrogen/helium separation is also challenging for pressure swing adsorption (PSA) technology as adsorbents with helium or hydrogen selectivity are scarce. In this study, we devised a novel PSA technology that employs the metal alloy LaNi5 as an adsorbent to effectively separate hydrogen from helium, achieving an enriched helium purity of 99.82 % with a recovery rate of 95.78 % from a 5 % helium feed gas. Remarkably, the specific energy required for helium production from natural gas using the proposed PSA process is only about 2 % of that required by cryogenic distillation, making it particularly suitable for small to medium scale applications. Furthermore, we extended this method to a double-stage PSA system with LiLSX zeolite and metal alloy as adsorbents respectively, which shows great potential for hydrogen and helium recovery from natural gas. This innovative approach offers a more energy-efficient and cost-effective approach for the extraction and purification of these valuable resources.",
+    "keywords": [
+      "H2/He separation",
+      "Natural gas separation",
+      "VPSA simulation",
+      "Metal hydride"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "经济性分析类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "技术经济评价",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2026-IECR-e-ective-design-vacuum-pressure.md",
+    "id": "变压吸附-2026-IECR-e-ective-design-vacuum-pressure",
+    "title": "E ﬀ ective Design of a Vacuum Pressure Swing Adsorption Process To Recover Dilute Helium from a Natural Gas Source in a Methane-Rich Mixture with Nitrogen",
+    "direction": "变压吸附",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "journal_abbr": "IECR",
+    "published_date": "2026",
+    "year": "2026",
+    "doi": "10.1021/acs.iecr.8b00798",
+    "url": "",
+    "source_path": "paper/变压吸附/effective-design-of-a-vacuum-pressure-swing-adsorption-process-to-recover-dilute-helium-from-a-natural-gas-source-in-a.md",
+    "abstract": "The conventional method of helium production is a cryogenic process, which is installed downstream of a liqueﬁed natural gas (LNG) plant, where a helium extraction unit (HeXU) would be usually developed as the byproduct unit, due to the high cost of the process. In this study, pressure swing adsorption method accompanied by a relative vacuum condition for the bed regeneration (PVSA) was investigated as an alternative method for recovery of helium from natural gas source. The PVSA design was studied for a continuous product, utilizing zeolite 13X as the adsorbent, through a formerly validated model, for a dilute feed of 1.5 vol % He, mainly comprised of methane in 82.5 vol % accompanied by nitrogen. The impacts of repressurizing medium and equalization steps of the design conditions on the He purity and recovery were investigated. It was revealed that, generally, the bed repressurizing step should be performed by the feed as compared to the product. However, at high space velocities, a combination of the feed and product would be preferable to achieve higher He purity. Adding an equalization step is not advantageous to the process design at medium to high space velocities, but can be exploited only for recovery improvement when the purity is in an acceptable high range at low space velocities. Feasibility of the adsorption method and its performance was then analyzed in a basic 4bed-4step PVSA cycle design for diﬀerent eﬀective parameters including dimensionless space velocity (SV), bed pressure in adsorption step, and vacuum pressure in regeneration step and their interactions. However, due to the complex trends of the eﬀective parameters and their interactions, response surface methodology (RSM) was implemented for optimization of the cycle performance. At the optimal design point with a feed pressure of 5.75 (bara), regeneration pressure of 0.05 (bara), and (SV) of 2.25, a helium purity of 99.9% and a recovery of 70% with productivity of 0.335 (mol/kg-adsorbent·h) would be achieved.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [
+      "cycle design"
+    ],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "优化调度类",
+      "经济性分析类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "多目标/算法优化",
+      "技术经济评价",
+      "实验/突破曲线验证",
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "性能指标完整",
+      "对比基准充分",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2026-IECR-energy-efficient-helium-extraction-boil.md",
+    "id": "变压吸附-2026-IECR-energy-efficient-helium-extraction-boil",
+    "title": "Energy-Efficient Helium Extraction and Boil-off Gas Recovery from Liquefied Natural Gas Based on Low-Temperature Pressure Swing Adsorption",
+    "direction": "变压吸附",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "journal_abbr": "IECR",
+    "published_date": "2026",
+    "year": "2026",
+    "doi": "10.1021/acs.iecr.5c03057",
+    "url": "",
+    "source_path": "paper/变压吸附/energy-efficient-helium-extraction-and-boil-off-gas-recovery-from-liquefied-natural-gas-based-on-low-temperature.md",
+    "abstract": "Helium is widely used in industry, but extraction of it from natural gas remains complex and energy-intensive. This work proposes an energy-saving helium extraction and boil-off gas (BOG) recovery process based on low-temperature pressure swing adsorption (PSA). The integrated scheme combines BOG recovery and compression, crude helium separation, catalytic dehydrogenation and drying, and low-temperature PSA purification using LNG cold energy. BOG is primarily adsorbed and recovered in the first-stage PSA, while helium is enriched and purified through a two-stage low-temperature PSA system, achieving crude helium separation with a helium content above 2.71% and final helium purity up to 99.99%. Numerical energy and exergy analyses show a unit energy consumption of 6.54 kWh/m3, 21.7% lower than a conventional liquefaction-based process, with cold energy utilization efficiency improved by 21.6%.",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [
+      "process performance"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "系统集成类",
+      "经济性分析类"
+    ],
+    "method_tags": [
+      "混合分离流程设计"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2026-SPT-experimental-simulation-studies-improved-dual.md",
+    "id": "变压吸附-2026-SPT-experimental-simulation-studies-improved-dual",
+    "title": "Experimental and simulation studies of improved dual-reflux vacuum pressure swing adsorption for methane enrichment from low-concentration coal mine methane",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2026",
+    "year": "2026",
+    "doi": "10.1016/j.seppur.2026.137178",
+    "url": "",
+    "source_path": "paper/变压吸附/1-s2.0-S1383586626004442-main.md",
+    "abstract": "Coal mine methane (CMM) is a clean energy source with abundant reserves and wide distribution. However, due to its low methane content and the technical hurdles in CH4/N2 separation, much of low-concentration coal mine methane (LC-CMM) is released into the atmosphere without effective utilization, leading to serious resource waste and negative environmental impacts. To address this challenge, the study applied two improved dual- reflux vacuum pressure swing adsorption (DR-VPSA) processes—DR-I and DR-II—for the enrichment of LC- CMM with a composition of 5% CH4, 86% N2, and 9% O2. Based on cost considerations, activated carbon (AC) was selected as the adsorbent. Equilibrium adsorption and dynamic breakthrough experiments demonstrated its favorable CH4 adsorption capacity and dynamic selectivity. This study focused on investigating the influence of key operating parameters on the enrichment performance of the DR-II process to identify suitable operating conditions. The performance of the two processes was compared under identical conditions such as recovery, adsorption bed size, and feed flow rate. The results showed that the DR-I process achieved a CH4 product purity of 37.47% with a recovery of 80.84%, a specific energy consumption of 9.81 MJ/kgCH4, and a productivity of 0.56 molCH4/kgads/h. In contrast, the DR-II process increased product purity to 48.80% with a recovery of 82.80%, a specific energy consumption of 10.55 MJ/kgCH4, and a productivity of 0.57 molCH4/kgads/ h. Safety analysis confirms that the process exhibits inherent safety throughout the entire cycle. This study provides a technically feasible and promising process solution for the efficient and economical utilization of LC- CMM.",
+    "keywords": [
+      "Low-concentration coal mine methane",
+      "Methane enrichment",
+      "Improved dual-reflux vacuum pressure swing",
+      "adsorption",
+      "Activated carbon"
+    ],
+    "tags_task": [],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption",
+      "breakthrough/fixed-bed experiment"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [
+      "carbon adsorbent",
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "过程模拟类",
+      "经济性分析类",
+      "材料/吸附剂类",
+      "实验验证类"
+    ],
+    "method_tags": [
+      "动态非等温模型",
+      "参数敏感性分析",
+      "技术经济评价",
+      "实验/突破曲线验证"
+    ],
+    "highlight_tags": [
+      "性能指标完整",
+      "实验或数据验证",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:31"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2026-SPT-post-combustion-carbon-capture-by.md",
+    "id": "变压吸附-2026-SPT-post-combustion-carbon-capture-by",
+    "title": "Post-combustion carbon capture by vacuum pressure swing adsorption for liquefied natural gas cold energy utilization",
+    "direction": "变压吸附",
+    "journal": "Separation and Purification Technology",
+    "journal_abbr": "SPT",
+    "published_date": "2026",
+    "year": "2026",
+    "doi": "10.1016/j.seppur.2026.138449",
+    "url": "",
+    "source_path": "paper/变压吸附/1-s2.0-S1383586626017156-main.md",
+    "abstract": "Vacuum pressure swing adsorption (VPSA) is a promising carbon capture technology, but high regeneration energy consumption remains a key bottleneck to its overall performance. Current studies focus on improving the regeneration performance while often neglecting adsorption stage. This work proposes a six-bed VPSA carbon capture system for liquefied natural gas (LNG) cold energy utilization. A low temperature cold source is adopted for performance enhancement during adsorption stage. By matching the temperature level of LNG cold energy (−30 to −2 ◦C) with the adsorption process, it improves system performance without additional high-grade energy input such as steam/electricity by improving CO2 adsorption capacity. Under the optimal adsorption conditions at 268 K, VPSA system could achieve a CO2 purity of 90.5%, a recovery rate of 93.6%, a production rate of 2.41 mol⋅kg−1⋅h−1, and a specific energy consumption of 1.36 MJ⋅kg−1. When compared to the baseline operating conditions without utilizing cold energy, electricity consumption is reduced by approximately 12.8%. LNG supply reaches 11.9–33.6 MW, and the cold energy utilization efficiency decreases from 1.48% to 0.53%, which can be negligible on the overall system efficiency, but can replace part of power consumption of compressors and vacuum pumps in VPSA system. A techno-economic analysis conducted for a plant with an annual processing capacity of 100,000 tons indicates that CO2 capture costs can be as low as 36.4 $⋅ton−1 CO2. This provides a promising and economically viable strategy for achieving efficient industrial CO2 capture.",
+    "keywords": [
+      "CO2 capture",
+      "VPSA",
+      "LNG cold energy",
+      "Adsorption"
+    ],
+    "tags_task": [
+      "CO2 capture"
+    ],
+    "tags_method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption"
+    ],
+    "tags_dataset": [],
+    "tags_domain": [],
+    "tags_signal": [],
+    "tags_application": [
+      "methane/biogas upgrading"
+    ],
+    "tags_metric": [
+      "process performance",
+      "adsorption equilibrium"
+    ],
+    "tags_custom": [],
+    "analysis_types": [
+      "系统集成类",
+      "经济性分析类",
+      "材料/吸附剂类"
+    ],
+    "method_tags": [
+      "参数敏感性分析",
+      "技术经济评价"
+    ],
+    "highlight_tags": [
+      "工业场景明确",
+      "新流程结构",
+      "性能指标完整",
+      "对比基准充分",
+      "工程经济可行性"
+    ],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:31"
+  },
+  {
+    "path": "library/papers/变压吸附/变压吸附-2026-UnknownJournal-paper.md",
+    "id": "变压吸附-2026-UnknownJournal-paper",
+    "title": "基于 ＡｓｐｅｎＡｄｓｏｒｐｔｉｏｎ 的 Ｈｅ/ Ｎ ２ 变压吸附过程模拟优化",
+    "direction": "变压吸附",
+    "journal": "UnknownJournal",
+    "journal_abbr": "UnknownJournal",
+    "published_date": "2026",
+    "year": "2026",
+    "doi": "",
+    "url": "",
+    "source_path": "paper/变压吸附/基于Aspen_Adsorption的He_N_2变压吸附过程模拟优化_安杰.md",
+    "abstract": "针对液化天然气蒸发气(ＢＯＧ)中氦气精制的技术难题,基于ＡｓｐｅｎＡｄｓｏｒｐｔｉｏｎ软件,建立了包含质量、能量和动量守 恒方程的多尺度耦合模型的新型变压吸附(ＰＳＡ)氦气精制工艺。系统地对吸附剂进行对比筛选,继而考察了操作参数对分离 性能的影响。在工艺设计方面,拓展性地提出了双塔ＰＳＡ工艺方案,引入均压和真空解吸步骤。结果表明,ＣＭＳ－５０００－Ａ型碳 分子筛的孔径范围及适用条件均符合Ｎ２/ Ｈｅ分离条件,表现出优异的分离性能,其对Ｎ２/ Ｈｅ的选择性吸附比达到８７. ５∶１。当 吸附压力控制在０. ３~ ０. ４ＭＰａ时,氦气回收率可提高１５％以上;吸附床高度在１. ０~ １. １ｍ范围内时,既能保证产品纯度 >９９. ９９％,又能使能耗维持在较低水平。使氦气回收率从单塔系统的８４. ７％提升至８９. ８％。结合贝叶斯算法优化方法,新工艺 能耗较传统深冷法降低５２％~６８％。该工艺具有启动时间短、操作弹性大等优势,为工业级氦气提纯提供了可靠的技术方案。",
+    "keywords": [
+      "<!-- Keywords not extracted -->"
+    ],
+    "tags_task": [],
+    "tags_method": [],
+    "tags_dataset": [],
+    "tags_domain": [
+      "zeolite"
+    ],
+    "tags_signal": [],
+    "tags_application": [],
+    "tags_metric": [],
+    "tags_custom": [],
+    "analysis_types": [],
+    "method_tags": [],
+    "highlight_tags": [],
+    "status": "unread",
+    "reading_priority": "medium",
+    "updated_at": "2026-05-27T10:49:32"
+  }
+]

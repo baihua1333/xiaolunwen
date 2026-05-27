@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-05-26",
+  "direction_filter": "变压吸附",
+  "source_count": 33,
+  "canonical_count": 0,
+  "canonical_coverage_pct": 0.0,
+  "by_direction": {
+    "变压吸附": 33
+  },
+  "canonical_by_direction": {},
+  "top_journals": {
+    "SPT": 10,
+    "UnknownJournal": 10,
+    "IECR": 5,
+    "CEJ": 4,
+    "JMS": 2,
+    "JNGG": 1,
+    "IAECR": 1
+  },
+  "tag_coverage": {
+    "tags_task": {
+      "tagged": 0,
+      "total": 0,
+      "pct": 0.0
+    },
+    "tags_method": {
+      "tagged": 0,
+      "total": 0,
+      "pct": 0.0
+    },
+    "tags_dataset": {
+      "tagged": 0,
+      "total": 0,
+      "pct": 0.0
+    },
+    "tags_domain": {
+      "tagged": 0,
+      "total": 0,
+      "pct": 0.0
+    },
+    "tags_signal": {
+      "tagged": 0,
+      "total": 0,
+      "pct": 0.0
+    },
+    "tags_application": {
+      "tagged": 0,
+      "total": 0,
+      "pct": 0.0
+    },
+    "tags_metric": {
+      "tagged": 0,
+      "total": 0,
+      "pct": 0.0
+    },
+    "tags_custom": {
+      "tagged": 0,
+      "total": 0,
+      "pct": 0.0
+    }
+  },
+  "recent_activity": {
+    "web_search": [],
+    "report_generation": []
+  },
+  "template_registry": {
+    "count": 0,
+    "domains": {}
+  }
+}

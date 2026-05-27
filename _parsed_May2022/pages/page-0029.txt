@@ -1,0 +1,18 @@
+29
+
+[38]
+G. Xiao, Z. Li, T. L. Saleman, and E. F. May, “Adsorption equilibria and kinetics of CH4 and N2
+on commercial zeolites and carbons,” Adsorption, vol. 23, no. 1, pp. 131-147, 2017.
+[39]
+Aspentech, "Aspen Adsorption V12.1," 2022.
+[40]
+R. Weh, G. Xiao, M. A. Islam, and E. F. May, “Nitrogen rejection by dual reflux pressure swing
+adsorption using Engelhard Titanosilicate Type 4,” Industrial & Engineering Chemistry
+Research, vol. 59, no. 52, pp. 22573-22581, 2020.
+[41]
+J. A. McIntyre, A. D. Ebner, and J. A. Ritter, “Experimental study of a dual reflux enriching
+pressure swing adsorption process for concentrating dilute feed streams,” Industrial &
+Engineering Chemistry Research, vol. 49, no. 4, pp. 1848-1858, 2010.
+[42]
+C. E. Sanderson, J. M. Ploeger, J. Cao, R. D. Whitley, and S. J. Bhadra, Separation process and
+apparatus for light noble gas, USA US10843121B2, 2020.

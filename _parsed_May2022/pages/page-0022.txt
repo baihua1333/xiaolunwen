@@ -1,0 +1,9 @@
+22
+
+
+
+
+Figure 7: Axial composition profiles of 2nd DR PSA stage from bottom (0) to top (1) of Bed B3 for (a)
+CH4, (b) N2 and (c) He. The profiles were taken at the end of each step. Process parameters for this
+cascade were F = 18 SLPM, H/F = 0.9902, Ψ = 2.5 SLPM; with the parameters of this stage being
+RL/F = 0.25, tF = 30 s, zF = 0.1.

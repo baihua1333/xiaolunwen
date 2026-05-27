@@ -1,0 +1,27 @@
+19
+
+et al. [31], with the goal of reaching >99 mol% He product purity and maximising recovery. Axial
+composition profiles within the beds, accessible through the numerical model, were obtained to
+analyse the impact of the above process parameters on the concentrations of each gas within the
+columns as a function of time and, hence, on the achievable purity and recovery of helium.
+Figure 6(a) to (c) show the axial CH4, N2 and He composition profiles at the end of each step of the 1st
+DR PSA stage for Bed B1 in Figure 1. The combined feed + recycle stream from the 2nd stage were
+injected into the 1st stage at an axial location of zF = 0.1 (where 0 corresponds to the bottom and 1
+corresponds to the top end of the bed). This feed location was chosen to increase the residence time,
+allowing the gas to adsorb on the zeolite before leaving the bed as light product. Additionally, this zF
+allowed the feed gas to be injected into a location in the bed where the composition profile was
+similar, reducing disturbances associated with mixing which have been identified previously as
+detrimental for separation performance [22, 30, 41]. Figure 6(a) shows that, at steady state, the gas
+phase methane concentration was relatively uniform throughout the bottom 80 % of the bed during
+all four cycle steps. However in the uppermost 20 % of the bed, the methane fraction decreased from
+0.75, particularly during PU and EQ+PR as the light reflux enters the bed from the top and remains
+there during these steps. During EQ+PR step, where heavy gas is injected via the bottom end, the light
+components (nitrogen and helium) are pushed towards the top leading to a further reduction of the
+methane concentration. As a consequence, nitrogen accumulated in the bed at an axial location of
+z > 0.9 during the EQ+PR step, as shown in Figure 6(b), whereas all the helium, that was injected during
+the PU step as light reflux, was concentrated at the very top end (z > 0.98), which can be seen in Figure
+6(c).
+Figure 6(c) also shows that the magnitude of the RL used in this cycle caused some helium to propagate
+down to an axial location of 0.4 but not appreciably further. This avoided helium loss into the heavy
+product and hence assisted with achieving a high helium recovery. The accumulation of helium at the
+top end was then expelled during the FE step to deliver a light product with a helium purity of 9 mol%.

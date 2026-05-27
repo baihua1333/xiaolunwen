@@ -1,0 +1,27 @@
+15
+
+5.2.
+DR PSA Experiments and Comparison with Simulations
+The numerical model of the DR PSA apparatus has been validated for CH4 + N2 and N2 + He binary
+mixtures previously [31, 33, 34, 36]. In this work, we further validated the model with 10 experimental
+DR PSA runs using CH4 + N2 + He ternary mixtures. The operating parameters and results are
+summarised in Table 4. For these experiments, the feed flow rate (F), location (zF), step time (tF), as
+well as the feed composition yF were varied. Further, the effects of the heavy product to feed flow
+ratio (H/F) and the light reflux flow rate (RL) on the product purities and the helium recovery were
+studied. The adsorption pressure (pH) was kept constant, whilst the desorption pressure (pL) was
+manipulated by varying RL. The averaged absolute mass balance error of the experimental runs was
+1.0% and the CH4, N2 and He component balances each had errors lower than 3%.
+Key parameters in terms of experimental uncertainty are the helium feed concentration, purity and
+recovery. Product purities were directly measured, as described in Section 4.2, with an uncertainty of
+0.4 mol% after calibration within the relevant composition range. The uncertainty of the three mass
+flow controllers, used to set the feed concentration yF, is especially important for the runs with helium
+concentrations as low as 1 mol%. The uncertainty of the helium feed concentration was estimated
+using the approach shown in the Supplementary Information (Table S4, Eqns. S1 to S4). The results of
+this uncertainty analysis are reported in Table 4 together with the experimental results. For the lowest
+helium feed concentrations of 1 mol%, the light product flow rate was small and could not be
+accurately monitored by the mass flow meter, which impacts the measurement of the helium
+recovery. In those cases, the feed flow was increased to approximately 3 SLPM, which effectively
+reduced experimental uncertainty. Even though the product purity and the flow rates were accurately
+measured (0.4 mol% He purity and 0.005 SLPM flow rate), the combination of these led to confidence
+intervals ranging from 1 to 10% for the helium recovery (i.e., where runs with lower helium feed
+concentrations being more strongly affected even with the increased feed flow rate).

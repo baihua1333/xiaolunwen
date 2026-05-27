@@ -1,0 +1,26 @@
+12
+
+0.88). Mass flow controllers “MFC” were used to set the feed flow of CH4, N2 and He and therefore
+the feed composition, as well as to control the heavy product and light reflux flow rates. The pressure
+in the high-pressure bed was controlled by a back-pressure regulator “BPR”, whilst the pressure in the
+low-pressure column was a result of the suction capacity of the compressor “C” and the light reflux
+flow rate injected into the low-pressure bed. During all experiments, the high-pressure was set to
+5.0 bar and the low-pressure varied between 1.6 and 1.9 bar. Two hold-up vessels “VL” and “VH”
+located at the top and bottom reflux/product lines accounted for fluctuations in both pressure and
+composition. Mass flow meters “MFM” were employed to record the flow rates of the light product
+and the heavy reflux. Both heavy “H” and light “L” product compositions were measured by two QMS-
+100 series mass spectrometers from Stanford Research Systems (USA), which were calibrated showing
+a root mean square deviation (RMSD) between the reference and measured compositions of
+0.4 mol%. Temperature sensors “T” were used to measure the temperature of the feed gas, the bed
+temperature at various locations, and the outlet temperature of the compressor. The columns were
+not insulated, which meant that the temperature at their exterior fluctuated with the room
+temperature of 295 ± 3 K over several months, which had a negligible impact based on previous
+observations [35].
+The beds were initialised with nitrogen at pressures corresponding to those of the feed step (see Table
+2) to assist with the start-up of the very first experiment. Subsequent experiments used the final state
+of the previous run as a starting point. The experiments took approximately 300 to 500 cycles (18 to
+39 hours) to reach cyclic steady state, which was deemed achieved when the product compositions
+reached a constant plateau (within 0.01 mol%) over the last five consecutive cycles. An example of the
+transient composition is provided in the Supplementary Information (Figure S1). Product
+compositions, flow rates and bed pressures were averaged over the final five consecutive cycles at
+CSS for comparisons with predictions of the numerical model.

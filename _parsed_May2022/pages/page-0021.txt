@@ -1,0 +1,22 @@
+21
+
+The axial CH4, N2 and He composition profiles at the end of each step in the 2nd DR PSA stage for Bed
+B3 are shown in Figure 7(a) to (c). For methane, the composition front decreased gradually from the
+bottom to the top end of the bed during all steps, revealing why the methane concentration in the
+light product approached zero. As for the 1st DR PSA stage, the feed location was chosen in the lower
+section of the bed (zF = 0.10) to improve separation performance; only small mixing disturbances can
+be observed for each component during the FE step. With methane occupying the bottom section of
+the bed, nitrogen accumulated in the axial range from 0.6 to 0.9, as shown in Figure 7(b). A sharp
+nitrogen front can be observed at the end of the FE step, indicating that the chosen feed step time tF
+avoided its breakthrough into the light product. The nitrogen front was then pushed back during the
+regeneration steps before restarting the cycle. Helium accumulated in the top section of the bed as
+the lightest of the components and was enriched from approximately 9 mol% to over 99 mol% during
+the FE step, as shown in Figure 7(c). During the EQ+BD step, the sharp helium front became slightly
+dispersed as the flow direction changed towards the bottom of the column. This effect occurred even
+more strongly during the PU step as to the helium-rich light reflux flow promoted the desorption of
+both nitrogen and methane. The resulting heavy product produced by the 2nd DR PSA stage contained
+a significant amount of helium (3 mol%) making its recycle to the 1st DR PSA stage essential if the
+overall separation performance was to reach a helium recovery of 98%. In the subsequent (increasing)
+EQ+PR step, the pressurisation with heavy gas through the bottom end of the bed produced an
+accumulation of helium in the top section (z > 0.8) leading to the formation of a sharp mass transfer
+front prior to the re-start of the cycle, which assisted with the separation performance achieved.

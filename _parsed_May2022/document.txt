@@ -1,0 +1,1134 @@
+=== Page 1 ===
+1
+
+Direct helium recovery from natural gas by dual reflux pressure swing
+adsorption cascade
+Roman Weha, Gongkui Xiaoa, Ehsan Sadeghi Pouyaa, Eric F. May*a,b
+a) Fluid Science & Resources Division, The University of Western Australia, 35 Stirling Highway, Perth
+WA 6009, Australia
+b) Future Energy Exports Cooperative Research Centre, 35 Stirling Highway, Perth WA 6009,
+Australia
+*Corresponding author: eric.may@uwa.edu.au
+Highlights:
+-
+Non-cryogenic helium recovery and purification by DR PSA cascade.
+-
+Self-contained system that is flexible for integration to existing facilities.
+-
+Helium upgrade from 0.1 mol% in natural gas to >99 mol% purity product demonstrated.
+-
+Recovery up to 8% higher than other processes with dilute helium feeds.
+Abstract
+Low-cost helium recovery processes optimised for unconventional sources e.g. small-scale natural gas
+(NG) reservoirs, offer a new approach to meeting growing demand. We investigated a two-stage dual
+reflux pressure swing adsorption (DR PSA) cascade for the recovery and purification of dilute helium
+from various natural gas source analogues comprising of CH4 + N2 + He. First, adsorption isotherms of
+a binderless zeolite 13X with high methane and nitrogen uptake were measured at 283 to 323 K and
+pressures up to 10 bar. This material was then used in a laboratory-scale DR PSA apparatus to identify
+key parameters affecting the separation performance, namely feed step time and location, as well as
+heavy product and light reflux flow rate. The experiments agreed well with the results of a non-
+isothermal numerical DR PSA model with an average deviation of 1 mol% between simulated and
+experimental product purities. Then, the model was extended to consider a two-stage DR PSA cascade
+with waste recycle. Axial composition profiles within the beds of each stage were obtained numerically
+and analysed to explain the impact of key process parameters on the separation performance. Tuning
+these parameters accordingly led to a helium-rich product with over 99 mol% He purity, which could
+be produced from various natural gas feeds containing from 0.1 to 1 mol% He at 90 to 98% recovery,
+
+=== Page 2 ===
+2
+
+respectively. The separation performance was compared to other helium recovery processes based
+on cryogenic distillation, membranes, pressure swing adsorption, and combinations thereof.
+Compared to these other systems, the DR PSA cascade process delivered a 99 mol% purity product
+from a 0.1 mol% helium in natural gas feed with 8% higher helium recovery.
+Keywords: helium upgrading, zeolite 13X, DR PSA, pressure swing adsorption, cascade
+
+=== Page 3 ===
+3
+
+1. Introduction
+Helium is required for a wide range of applications due to its unique properties, such as low boiling
+point, high thermal conductivity or inertness [1]. However, its production is challenging due to its
+scarcity and the only commercially viable helium source are certain natural gas fields, where it still
+occurs in very low concentrations. For example, the Australian helium plant in Darwin processes
+natural gas containing 0.1 mol% He from the Bayu-Undan accumulation in the Bonaparte Basin [2].
+Other examples are the North Field gas in Qatar and the Hugoton gas field in Kansas (USA) containing
+0.049 and 0.6 mol% He, respectively [3].
+Helium is conventionally recovered from the off-gas of nitrogen rejection units (NRU) in large-scale
+LNG plants. Conventional NRUs use cryogenic methods to remove the nitrogen from the LNG,
+producing an off-gas containing mainly N2 with 1 to 3 mol% He depending on the amount of helium in
+the natural gas feed [4]. The helium can then be recovered and purified to specification by further
+processing steps including cryogenic fractioning, catalytic oxidation, and pressure swing adsorption
+(PSA) [4, 5]. Cryogenic methods require sophisticated process integration and are dependent on the
+economies of large-scale production. Alternative technologies for (i) retrofitting existing plants
+without a helium recovery stage and (ii) direct helium recovery from small-scale natural gas reservoirs
+[4, 6] would be desirable.
+Membrane systems have been proposed as the basis of potentially cost-effective helium recovery
+processes due to the high permeability of helium compared to other species, with various examples
+of membrane processes described in the open literature. Alders et al. [7] evaluated a range of
+processes to upgrade helium from natural gas, showing that membrane processes are economically
+competitive with cryogenic methods even at low concentrations. Scholes [8] compared two types of
+inorganic membranes for helium recovery and purification from NRU off-gas at low temperatures. A
+three-stage membrane process was needed to upgrade a 4 mol% He feed gas to 95 mol% purity at
+99% recovery. Quader et al. [9] reported a three-stage membrane cascade process using commercial
+
+=== Page 4 ===
+4
+
+glassy membranes producing either a 99 or 90 mol% He purity product at 82 and 95% recovery,
+respectively, from NRU off-gas. Hamedi et al. [10] reported a novel membrane process that improved
+both membrane selectivity and permeance by using sweep gas and compression heat. This allowed
+for the elimination of costly interstage compression for the recovery of a 2 to 5 mol% He NG feed
+source achieving 90 mol% He purity and 90% recovery. The same authors [11] tested the integration
+of cryogenic separation and membrane technology for a range of conditions, and found it to be
+attractive in certain scenarios. This survey suggests that membrane processes show great potential
+for the bulk separation of helium from N2 and/or CH4 but achieving both high recovery and high purity
+appears elusive.
+Pressure swing adsorption is a cyclic process that exploits the different interactions of fluid
+components with the surface of a solid adsorbent [12]. The process is well-established and has been
+widely applied for industrial separation processes, such as air separation, drying, and hydrogen
+purification. Progress in terms of material development and cycle design have led to major
+improvements as well as new applications, such as the upgrading of biogas and natural gas [13]. The
+PSA process is commonly used as the final purification step in a helium recovery plant to produce
+ultrahigh grade (>99.995 mol%) purity and has been suggested for bulk gas separations to recover
+helium [14-18]. The advantages of PSA include (i) operation at mild conditions, (ii) no requirement for
+intensive process integration, and (iii) economically viable at small-scale.
+Das et al. [19] demonstrated the recovery and purification of a 0.06 mol% He feed gas to a 99.0 mol%
+product at 61% recovery in a four-stage PSA pilot plant. Three adsorption beds were required for each
+stage packed with either silica gel, activated carbon or zeolite 13X. Jahromi et al. [16] reported a
+slightly higher helium recovery of 70% at 99.9 mol% purity from a 1.5 mol% He feed source by a
+pressure vacuum swing adsorption (PVSA) process. In addition to that, several helium recovery and
+upgrading processes based on PVSA cascading can be found in the patent literature [14, 15, 18]
+achieving up to 99.999 mol% He purity at recoveries ranging from 90 to 95% for feed sources
+
+=== Page 5 ===
+5
+
+containing 4 to 5 mol% He. Recently, Air Products and Chemicals filed a patent using a combination of
+membrane and PSA stages to upgrade dilute helium to 99.0 mol% purity with recoveries of up to 97%.
+Overall, systems only based on adsorption have been demonstrated to be capable of directly
+recovering and purifying helium from natural gas, but at low recovery compared to conventional
+methods [19].
+Limited recovery can be a general problem of PSA-based separations and to overcome this, the DR
+PSA process was developed by Diagne et al. [20] and first suggested for the separation of CO2 from
+air. The DR PSA process is a variation of conventional PSA cycles, where the feed gas is injected into
+an intermediate location of the adsorption column and portions of both the heavy and light product
+streams are refluxed. This leads to an improved enrichment of both the heavy and light components
+and therefore higher product recoveries. Hence, DR PSA achieves a better separation performance
+compared to conventional PSA at the same pressure ratio [20-24] at the cost of higher energy
+requirements and lower productivity. These disadvantages are attributed to the requirement of a
+compressor and the intermediate feed location as well as the heavy reflux, both of which impact the
+maximum allowable feed flow rate, and hence superficial gas velocity, to avoid breakthrough within a
+given step time. A significant number of studies containing numerical modelling and experimental
+results for DR PSA cycles have been reported demonstrating the improved separation performance
+for several gas mixtures, such as air separation [25], CO2 + N2/air [20, 21, 26-28], and CH4 + N2 [29-33].
+In this work, we report a two-stage DR PSA cascade process with waste recycle to recover and purify
+helium directly from a natural gas analogue containing CH4 + N2 + He. Non-isothermal numerical
+simulations of the underlying DR PSA cycle were validated by laboratory experiments using binderfree
+zeolite 13X as adsorbent. The numerical model was used to access axial composition profiles within
+the adsorption beds to analyse the impact of the relevant process parameters and improve both
+helium product purity and recovery. Furthermore, we explore how the methane and helium feed
+
+=== Page 6 ===
+6
+
+concentrations influence the separation performance and compare the results of the DR PSA cascade
+with other helium-recovery processes detailed in the literature.
+2. Process Description
+The DR PSA cascade is an integrated configuration of two DR PSA stages [34] and its schematic
+illustration is shown in Figure 1. The two-stage DR PSA system allows a high-purity helium product to
+be produced from a very dilute source with high recovery, which could not be achieved by a single-
+stage process. The 1st stage rejects the more strongly adsorbed methane and nitrogen via the “Heavy
+Product” stream and recovers and concentrates the non-adsorbing helium in the “Intermediate
+Product” that is fed into the 2nd stage. The 2nd stage produces high-purity helium as the “Light Product”
+and recycles the other product stream of the 2nd stage to the inlet of the 1st stage. In both stages, the
+feed gas was injected into the high-pressure adsorption bed and heavy gas was used to swing the bed
+pressures from low to high (“PH-A” configuration). The 1st stage operates at a slightly higher (feed)
+pressure than the 2nd stage, so that no compression is required to use the “Intermediate Product”
+stream as the feed to the 2nd stage. Meanwhile, the “Recycle” stream from the 2nd stage does not
+require additional compression, given that it is taken from the compressor “C_H2” that provides that
+stage’s heavy refluxy. Detailed pressure specifications of the process are displayed on Figure 1.
+Product buffer vessels (“T_H1”, “T_H2”, “T_L1” and “T_L2”) are used to smooth out the fluctuation in
+composition and pressure, and to serve as hold-up vessels to provide gas for reflux and recycle. The
+heavy product of the 1st stage, light reflux of the 1st and 2nd stage, as well as the waste recycle flow
+rate are specified by mass flow controllers “MFC”. The dimensions of the 2nd stage are the same as
+the experimental DR PSA rig developed by May and co-workers [31, 35] and the 1st stage was scaled
+up relative to the 2nd stage based on the flow ratios needed to achieve a high purity helium product.
+Details of the column dimensions used for the two stages are listed in Table 2.
+
+=== Page 7 ===
+7
+
+
+Figure 1: Process flow diagram of the DR PSA cascade. Valve shading according to the FE/PU step
+(black: closed, white: open) with the feed entering the high-pressure adsorption column. The
+pressures in both the columns and surge tanks are given for each DR PSA stage.
+The operational cycles of the two stages in the DR PSA cascade are the same, and the cycle
+configuration is shown in Figure 2. The timings of the cycle steps used in each stage were synchronised,
+which facilitates the cyclic operation of the two-stage process and avoids the need for an intermediate
+product storage tank. The cycle consisted of four steps, as described below, and the valve opening and
+closing sequences for each step of the DR PSA cascade is given in the Supplementary Information
+(Table S1).
+1) Feed step (FE): feed gas is injected into the high-pressure column (initially “Bed 1”), where the
+preferentially adsorbing components in the feed are stripped by the adsorbent to produce a
+light product, which is partially refluxed into the low-pressure column (initially “Bed 2”).
+2) Equalisation and blowdown step (EQ+BD): the two columns are connected allowing the
+pressure to equalise via the connection between the bottoms of the beds, with the pressure
+in “Bed 1” decreasing. The pressure swing is then completed using a compressor to transfer
+gas from “Bed 1” to “Bed 2” until the pressures are reversed relative to step 1.
+C_H1
+B2
+
+VF-B1
+
+VB-3
+
+VB-4
+
+VF-B2
+
+VB-R1
+
+VT-3
+
+VT-1
+
+VT-4
+
+VT-2
+T_H1
+T_L1
+
+VB-1
+
+VB-2
+Heavy Product
+B1
+Feed
+MFC
+MFC
+
+VI
+C_H2
+B4
+
+VF-B3
+
+VB-7
+
+VB-8
+
+VF-B4
+
+VB-R2
+
+VT-7
+
+VT-5
+
+VT-8
+
+VT-6
+T_H2
+
+VB-5
+
+VB-6
+Recycle
+B3
+
+VL
+Intermediate Product
+Light Product
+T_L2
+MFC
+MFC
+(>5.1 bar)
+(5.1 bar)
+(1.4 bar)
+(5.1 bar)
+(5.1 bar)
+(1.4 bar)
+(5 bar)
+(5 bar)
+(5.2 bar)
+
+=== Page 8 ===
+8
+
+3) Purge step (PU): The low-pressure column (initially “Bed 2”) receives light reflux which serves
+as a purge gas to desorb the heavy component from the adsorbent, producing a heavy product
+enriched with the highly adsorbed components.
+4) Equalisation and pressurisation step (EQ+PR): both columns are again connected allowing the
+pressure to equalise via the bottom outlets of the beds, with the pressure in “Bed 1”
+increasing. The compressor then transfers additional gas from “Bed 2” to “Bed 1” so that the
+cycle can restart.
+Bed 1
+Bed 2
+Feed
+Light Product
+Heavy Product
+FE/PU
+EQ+PR/BD
+Bed 1
+Bed 2
+pH
+pL
+pL
+pH
+
+
+Figure 2: Half-cycle of the DR PSA process using “PH-A” configuration (feed gas to high-pressure bed,
+pressure reversal with heavy gas). FE/PU denotes the feed/purge step, EQ+PR/BD denotes the
+equalisation and pressurisation/blowdown step. High- and low-pressure are denoted as pH and pL,
+respectively.
+3. Numerical Model
+A fully integrated non-isothermal numerical model was constructed for the DR PSA cascade, and the
+pressure-flow network used in the simulation is shown in Figure 1. The specifications of boundary
+streams “Feed”, “Heavy Product” and “Light Product” are summarized in Table 1.
+Table 1: Details of boundary streams of the dual stage DR PSA cascade.
+Boundary
+Temperature [K]
+Pressure [bar]
+Flow calculation
+Feed
+293.15
+5.50
+Specified constant molar flow
+Heavy Product
+293.15
+1.01
+Specified constant molar flow
+Light Product
+293.15
+1.01
+Calculated (linear valve coefficient)
+
+=== Page 9 ===
+9
+
+The model assumptions for the non-isothermal simulations are summarized below. Further details
+and governing equations can be found in the work of Zhang et al. [36].
+•
+Momentum and material balance: convection in gas phase assuming plug flow, with gas phase
+accumulation in the inter-particle void space and flux between the gas and adsorbed phases;
+ideal gas law; pressure drop described by Ergun equation.
+•
+Kinetics: linear driving force model using constant mass transfer coefficients (MTC).
+•
+Energy balance: gas-phase and solid-phase convection with rigorous wall model.
+•
+Extended Langmuir isotherms to account for competitive adsorption.
+Table 2 shows a summary of the parameters used for the numerical simulations for each DR PSA stage,
+where the adsorption isotherm parameters were experimentally determined and are listed in Table 4,
+while the adsorption of helium was assumed to be zero, which is a reasonable assumption at the
+simulated conditions [37]. The MTC of helium was needed to run the simulation but is arbitrary and
+hence was left at the simulator’s default value, as it does not impact the results.
+
+=== Page 10 ===
+10
+
+Table 2: Summary of simulation parameters used in this work for each DR PSA stage.
+Bed parameters
+
+Stage 1
+Stage 2
+Length [m]
+1.80
+0.98
+Internal diameter [m]
+0.065
+0.035
+Wall thickness [m]
+0.0016
+Wall density [kg∙m-3]
+7800
+Wall thermal conductivity [W∙m-1∙K-1]
+16.0
+Wall specific heat capacity [J∙kg-1∙K-1]
+500
+Adsorbent parameters
+Bulk density [kg∙m-3]
+673.65
+Inter-particle void [-]
+0.382
+Intra-particle void [-]
+0.513
+Particle radius [m]
+0.0012
+MTC CH4 [s-1]
+1.00 [38]
+MTC N2 [s-1]
+1.95 [38]
+MTC He [s-1]
+0.05 (default)
+Operational parameters
+
+Stage 1
+Stage 2
+Light reflux to feed ratio [-]
+0.25
+0.25
+Axial feed location [-]
+0.1
+0.1
+Feed flow rate [SLPM]
+18.0
+Feed composition [mol%]
+85 CH4 + 14 N2 + 1 He
+Heavy product flow rate [SLPM]
+17.8
+Recycle flow rate [SLPM]
+2.5
+Feed time [s]
+30
+Pressure equalisation time [s]
+45
+Blowdown/pressurisation time [s]
+65
+Ambient temperature [K]
+293.15
+
+The commercial adsorption software package, Aspen Adsorption [39] was used to implement and
+solve the numerical model of the dual stage DR PSA cascade. Each of the four beds in the system was
+modelled using the so-called multi-bed approach [39] to account for the different bed sizes. A first
+order upwind differencing scheme was employed to discretise the governing partial differential
+equations with 80 nodes per bed, which has proven to be sufficiently accurate [40]. The simulation
+reached cyclic steady state (CSS) when the relative changes of both solid temperature and loading
+across two consecutive cycles were ≤10-7 and the mass balance closure was >99.9 % for each
+
+=== Page 11 ===
+11
+
+component. The beds were initialized with the concentration of the feed gas, ambient temperature,
+and the operating pressures for the first run and subsequently, the final conditions of the previous run
+were used for initialisation. Approximately 500 to 5000 cycles were required to reach CSS, depending
+on the composition of the feed. Especially for low helium feed concentrations, i.e. 0.01 mol%, the
+computational time increased drastically from approximately 24 to 72 h using a multi-core computer
+with an Intel i9 chip running at 3.7 GHz with 64 GB RAM.
+4. Experimental
+4.1.
+Isotherm measurements
+A binderfree zeolite 13X (Köstrolith® NaMSXK/13XBFK) adsorbent from CWK (Germany) was used in
+this work. The diameter of the spheroid particles ranged from 1.6 to 2.5 mm. For the measurement of
+low-pressure isotherms ranging from 0.05 to 120 kPa, a volumetric adsorption apparatus
+(Micromeritics ASAP 2020, USA) was used, whilst for pressures up to 1000 kPa, a gravimetric sorption
+analyser (Rubotherm, Germany) was employed. Prior to measuring the adsorption isotherms for pure
+gases, the material was activated for 24 h at 623 K in vacuum (0.2 Pa). Methane gas was supplied by
+Coregas with a stated purity of ≥99.995 mol%, whilst the helium and the nitrogen were sourced from
+BOC Australia with a stated purity of 99.999 mol%.
+4.2.
+DR PSA Experiments
+The experimental rig used in this work has been reported previously [31, 35, 36] and a schematic
+illustration of the apparatus is shown in Figure 3. The apparatus consisted of two beds and was used
+to perform single-stage DR PSA experiments. Each column was packed with 620 g adsorbent, which
+was degassed at 623 K and 2 Pa for 12 h. Water guard beds “WG” filled with zeolite 3A were used in
+the feed lines to prevent any moisture entering the columns. The feed gas mixture “F” entered the
+high-pressure bed through one of the seven solenoid feed valves spaced evenly along each of the
+columns (normalised axial positions from the bottom of the bed: 0.12, 0.24, 0.37, 0.50, 0.63, 0.76, and
+
+=== Page 12 ===
+12
+
+0.88). Mass flow controllers “MFC” were used to set the feed flow of CH4, N2 and He and therefore
+the feed composition, as well as to control the heavy product and light reflux flow rates. The pressure
+in the high-pressure bed was controlled by a back-pressure regulator “BPR”, whilst the pressure in the
+low-pressure column was a result of the suction capacity of the compressor “C” and the light reflux
+flow rate injected into the low-pressure bed. During all experiments, the high-pressure was set to
+5.0 bar and the low-pressure varied between 1.6 and 1.9 bar. Two hold-up vessels “VL” and “VH”
+located at the top and bottom reflux/product lines accounted for fluctuations in both pressure and
+composition. Mass flow meters “MFM” were employed to record the flow rates of the light product
+and the heavy reflux. Both heavy “H” and light “L” product compositions were measured by two QMS-
+100 series mass spectrometers from Stanford Research Systems (USA), which were calibrated showing
+a root mean square deviation (RMSD) between the reference and measured compositions of
+0.4 mol%. Temperature sensors “T” were used to measure the temperature of the feed gas, the bed
+temperature at various locations, and the outlet temperature of the compressor. The columns were
+not insulated, which meant that the temperature at their exterior fluctuated with the room
+temperature of 295 ± 3 K over several months, which had a negligible impact based on previous
+observations [35].
+The beds were initialised with nitrogen at pressures corresponding to those of the feed step (see Table
+2) to assist with the start-up of the very first experiment. Subsequent experiments used the final state
+of the previous run as a starting point. The experiments took approximately 300 to 500 cycles (18 to
+39 hours) to reach cyclic steady state, which was deemed achieved when the product compositions
+reached a constant plateau (within 0.01 mol%) over the last five consecutive cycles. An example of the
+transient composition is provided in the Supplementary Information (Figure S1). Product
+compositions, flow rates and bed pressures were averaged over the final five consecutive cycles at
+CSS for comparisons with predictions of the numerical model.
+
+=== Page 13 ===
+13
+
+
+Figure 3: P&ID of the experimental single stage DR PSA apparatus during feed/purge step. The
+component elements are: water guard beds “WG”, mass flow controllers “MFC”, pressure sensors
+“P”, temperature sensors “T”, mass flow meters “MFM”, back pressure regulators “BPR”,
+compressor “C”, hold-up vessels “VH” and “VL”, as well as composition measurement “X”. The buffer
+vessels effectively averaged both the product and reflux stream compositions and also ensured
+sufficient gas could be drawn or refluxed. For the light product, a needle valve was employed
+downstream of the BPR to avoid discontinuous product flows, which is essential when attempting to
+accurately monitor helium recovery at small light product flow rates. An example of the light product
+flow rate can be found in the Supplementary Information, Figure S2.
+5. Results and Discussion
+5.1.
+Adsorption isotherms
+The adsorption capacity of methane and nitrogen on binderfree zeolite 13X was measured for three
+different temperatures at pressures up to 10 bar. The adsorption of helium was assumed to be
+negligible at the experiment and simulation conditions. The experimental data for both methane and
+nitrogen are shown in Figure 4 for 303 K. The complete data sets can be found in Tables S2 and S3 in
+the Supplementary Information. These data were fitted to the Langmuir adsorption isotherm model:
+𝑄𝑖= 𝑄𝑚𝑎𝑥,𝑖∙
+𝑏𝑖∙𝑝𝑖
+1+𝑏𝑖∙𝑝𝑖
+
+
+
+
+Eqn. (1)
+
+=== Page 14 ===
+14
+
+𝑏𝑖= 𝑏0,𝑖∙𝑒
+−𝛥𝐻𝑖
+𝑅∙𝑇
+
+
+
+
+Eqn. (2)
+Here, pi is the partial pressure of component i, R is the universal gas constant, T is the absolute
+temperature, and Qi is the adsorption capacity of species i. The best fit values of the three regression
+parameters, Qmax,i, b0,i and ΔHi are listed in Table 3, as well as the associated statistical uncertainties,
+together with the RMSD of the fits for nitrogen and methane.
+Table 3: Regressed Langmuir isotherm (Eqns. (1) and (2)) parameters for N2, and CH4 on binderfree
+zeolite 13X and root mean square deviation (RMSD) of the experimental data and model fit.
+
+Langmuir parameters
+
+Qmax,i [mol∙kg-1]
+b0,i [kPa-1]
+-ΔHi [kJ∙mol-1]
+RMSD [mol∙kg-1]
+N2
+4.63 ± 0.03
+(4.85 ± 0.24) x 10-7
+18.6 ± 0.2
+0.010
+CH4
+5.61 ± 0.04
+(8.16± 0.57) x 10-7
+18.6 ± 0.3
+0.022
+
+
+Figure 4: Experimental adsorption capacity data for N2 and CH4 at 303 K on binderfree zeolite 13X
+and the regressed Langmuir model.
+
+=== Page 15 ===
+15
+
+5.2.
+DR PSA Experiments and Comparison with Simulations
+The numerical model of the DR PSA apparatus has been validated for CH4 + N2 and N2 + He binary
+mixtures previously [31, 33, 34, 36]. In this work, we further validated the model with 10 experimental
+DR PSA runs using CH4 + N2 + He ternary mixtures. The operating parameters and results are
+summarised in Table 4. For these experiments, the feed flow rate (F), location (zF), step time (tF), as
+well as the feed composition yF were varied. Further, the effects of the heavy product to feed flow
+ratio (H/F) and the light reflux flow rate (RL) on the product purities and the helium recovery were
+studied. The adsorption pressure (pH) was kept constant, whilst the desorption pressure (pL) was
+manipulated by varying RL. The averaged absolute mass balance error of the experimental runs was
+1.0% and the CH4, N2 and He component balances each had errors lower than 3%.
+Key parameters in terms of experimental uncertainty are the helium feed concentration, purity and
+recovery. Product purities were directly measured, as described in Section 4.2, with an uncertainty of
+0.4 mol% after calibration within the relevant composition range. The uncertainty of the three mass
+flow controllers, used to set the feed concentration yF, is especially important for the runs with helium
+concentrations as low as 1 mol%. The uncertainty of the helium feed concentration was estimated
+using the approach shown in the Supplementary Information (Table S4, Eqns. S1 to S4). The results of
+this uncertainty analysis are reported in Table 4 together with the experimental results. For the lowest
+helium feed concentrations of 1 mol%, the light product flow rate was small and could not be
+accurately monitored by the mass flow meter, which impacts the measurement of the helium
+recovery. In those cases, the feed flow was increased to approximately 3 SLPM, which effectively
+reduced experimental uncertainty. Even though the product purity and the flow rates were accurately
+measured (0.4 mol% He purity and 0.005 SLPM flow rate), the combination of these led to confidence
+intervals ranging from 1 to 10% for the helium recovery (i.e., where runs with lower helium feed
+concentrations being more strongly affected even with the increased feed flow rate).
+
+=== Page 16 ===
+16
+
+The methane and helium mole fractions measured for both the heavy (yH (CH4), yH (He)) and light
+products (yL (CH4), yL (He)), were compared with the values predicted using the numerical model and
+the deviations are shown in Figure 5. The deviations between the measured and predicted helium
+recoveries achieved in each run are also shown. Overall, the average absolute deviation was 0.7 mol%
+for the product purities and 0.7% for the helium recovery. The maximum deviation was ±2.0 mol% for
+the methane and helium purities, and ±2.5% for helium recovery. A comparison of simulated and
+experimental transients is shown in the Supplementary Information (Figure S2). This demonstrates
+that the numerical model is capable of reliably predicting the DR PSA cycle performance for ternary
+mixtures containing CH4, N2 and He for various combinations of the process parameters, with no
+adjustments to the simulation required.
+
+Figure 5: Deviations between experimental and model results in terms of heavy product methane
+(yH (CH4)) and helium (yH (He)) purity, light product methane (yL (CH4)) and helium (yL (He)) purity, as
+well as helium recovery (He-rec).
+
+=== Page 17 ===
+17
+
+Table 4: Operating conditions and results of DR PSA experimental runs using zeolite 13X for CH4 + N2 + He separation.
+Run
+F
+zF
+tF
+yF (CH4)
+yF (He)
+H/F
+RL
+pL
+pH
+yL (CH4)
+yL (He)
+yH (CH4)
+yH (He)
+He-rec
+#
+[SLPM]
+[-]
+[s]
+[mol%]
+[mol%]
+[-]
+[SLPM]
+[bar]
+[bar]
+[mol%]
+[mol%]
+[mol%]
+[mol%]
+[%]
+1
+2.98
+0.12
+30
+84.31
+1.06 ± 0.01
+0.84
+1.00
+1.64
+5.06
+57.15
+6.73
+89.01
+0.06
+98.6 ± 9.3
+2
+2.85
+0.12
+30
+84.22
+1.07 ± 0.01
+0.91
+1.00
+1.66
+5.06
+42.43
+11.50
+88.18
+0.13
+97.2 ± 9.0
+3
+2.94
+0.12
+30
+84.94
+1.05 ± 0.01
+0.95
+0.76
+1.69
+5.06
+33.46
+20.09
+86.84
+0.26
+95.0 ± 10.4
+4
+0.98
+0.12
+60
+49.44
+10.15 ± 0.03
+0.96
+0.50
+1.69
+5.07
+0.01
+99.69
+52.91
+6.19
+43.2 ± 1.0
+5
+0.99
+0.50
+60
+49.90
+10.05 ± 0.03
+0.95
+0.50
+1.68
+5.07
+0.01
+99.67
+54.50
+5.60
+54.0 ± 1.2
+6
+0.99
+0.88
+60
+49.69
+10.11 ± 0.03
+0.96
+0.50
+1.63
+5.08
+0.03
+99.58
+52.42
+7.21
+40.4 ± 1.0
+7
+0.98
+0.50
+30
+27.03
+19.36 ± 0.03
+0.83
+0.25
+1.65
+5.08
+0.03
+96.60
+32.37
+3.04
+89.4 ± 0.9
+8
+0.98
+0.50
+30
+26.93
+19.35 ± 0.03
+0.83
+0.50
+1.74
+5.09
+0.01
+98.94
+30.83
+4.24
+87.1 ± 0.9
+9
+0.98
+0.50
+30
+26.52
+19.35 ± 0.03
+0.86
+0.99
+1.93
+5.09
+0.01
+99.27
+31.37
+4.68
+71.3 ± 0.8
+10
+2.58
+0.12
+30
+49.97
+9.66 ± 0.01
+0.95
+0.93
+1.82
+5.09
+0.03
+98.46
+54.26
+4.42
+52.8 ± 0.7
+
+=== Page 18 ===
+18
+
+5.3.
+Simulation of DR PSA cascade
+5.3.1. Axial composition profiles
+The separation performance of the DR PSA cascade is characterised by the helium product purity and
+the helium recovery, which are defined by Eqns. (3) and (4), respectively.
+𝐻𝑒 𝑝𝑢𝑟𝑖𝑡𝑦=
+𝑀𝑜𝑙𝑒𝑠 𝑜𝑓 𝐻𝑒 𝑖𝑛 𝒍𝒊𝒈𝒉𝒕 𝒑𝒓𝒐𝒅𝒖𝒄𝒕
+𝑀𝑜𝑙𝑒𝑠 𝑜𝑓 𝑎𝑙𝑙 𝑔𝑎𝑠𝑒𝑠 𝑖𝑛 𝒍𝒊𝒈𝒉𝒕 𝒑𝒓𝒐𝒅𝒖𝒄𝒕× 100%
+Eqn. (3)
+𝐻𝑒 𝑟𝑒𝑐𝑜𝑣𝑒𝑟𝑦=
+𝑀𝑜𝑙𝑒𝑠 𝑜𝑓 𝐻𝑒 𝑖𝑛 𝒍𝒊𝒈𝒉𝒕 𝒑𝒓𝒐𝒅𝒖𝒄𝒕
+𝑀𝑜𝑙𝑒𝑠 𝑜𝑓 𝐻𝑒 𝑖𝑛 𝒇𝒆𝒆𝒅
+× 100%
+
+Eqn. (4)
+A range of process parameters, i.e. tF, RL, zF, H/F, and the inter-stage recycle flow rate Ψ were varied
+to improve the separation performance. The pressures pH and pL in each stage and the feed flow rate
+to the 1st stage were kept constant. Each of the mentioned process parameters has a specific effect
+on the separation performance and, based on the results of a parametric study recently published for
+the separation of N2 + He [34], the following considerations apply for their selection:
+-
+tF: feed time relates to bed’s adsorption capacity and breakthrough. A lower value favours
+higher product purity but at the cost of productivity and vice versa.
+-
+RL: amount of reflux improves product purity until a certain threshold, whereafter it overloads
+the bed’s adsorption capacity and causes a decrease in separation performance.
+-
+zF: feed location should be selected to match the feed composition with the concentration
+profile within bed to avoid inefficient mixing and reduced helium purity and recovery.
+-
+H/F: this value must be ≥0.99 to ensure a light product purity of 100 mol% He is consistent
+with material balance constraints. Higher values of this ratio lead to higher purities, but
+reduced helium recovery.
+-
+Ψ: a minimum recycle flow rate is required to meet the 2nd stage’s minimum flow ratio, based
+on mass balance limitations (similar to H/F).
+The optimum parameter combination of our previous study for a binary mixture of N2 + He [34] was
+used as a starting point. Subsequently, the parameters were iteratively varied, as suggested by May
+
+=== Page 19 ===
+19
+
+et al. [31], with the goal of reaching >99 mol% He product purity and maximising recovery. Axial
+composition profiles within the beds, accessible through the numerical model, were obtained to
+analyse the impact of the above process parameters on the concentrations of each gas within the
+columns as a function of time and, hence, on the achievable purity and recovery of helium.
+Figure 6(a) to (c) show the axial CH4, N2 and He composition profiles at the end of each step of the 1st
+DR PSA stage for Bed B1 in Figure 1. The combined feed + recycle stream from the 2nd stage were
+injected into the 1st stage at an axial location of zF = 0.1 (where 0 corresponds to the bottom and 1
+corresponds to the top end of the bed). This feed location was chosen to increase the residence time,
+allowing the gas to adsorb on the zeolite before leaving the bed as light product. Additionally, this zF
+allowed the feed gas to be injected into a location in the bed where the composition profile was
+similar, reducing disturbances associated with mixing which have been identified previously as
+detrimental for separation performance [22, 30, 41]. Figure 6(a) shows that, at steady state, the gas
+phase methane concentration was relatively uniform throughout the bottom 80 % of the bed during
+all four cycle steps. However in the uppermost 20 % of the bed, the methane fraction decreased from
+0.75, particularly during PU and EQ+PR as the light reflux enters the bed from the top and remains
+there during these steps. During EQ+PR step, where heavy gas is injected via the bottom end, the light
+components (nitrogen and helium) are pushed towards the top leading to a further reduction of the
+methane concentration. As a consequence, nitrogen accumulated in the bed at an axial location of
+z > 0.9 during the EQ+PR step, as shown in Figure 6(b), whereas all the helium, that was injected during
+the PU step as light reflux, was concentrated at the very top end (z > 0.98), which can be seen in Figure
+6(c).
+Figure 6(c) also shows that the magnitude of the RL used in this cycle caused some helium to propagate
+down to an axial location of 0.4 but not appreciably further. This avoided helium loss into the heavy
+product and hence assisted with achieving a high helium recovery. The accumulation of helium at the
+top end was then expelled during the FE step to deliver a light product with a helium purity of 9 mol%.
+
+=== Page 20 ===
+20
+
+The lower part of the bed had a maximum helium concentration of 1.3 mol% around the feed location,
+which resulted from the mixing of the feed with the recycle stream.
+
+Figure 6: Axial composition profiles of 1st DR PSA stage from bottom (0) to top (1) of Bed B1 for (a)
+CH4, (b) N2 and (c) He. The profiles were taken at the end of each step. Process parameters for this
+cascade were F = 18 SLPM, H/F = 0.9902, Ψ = 2.5 SLPM; with the parameters of this stage being
+RL/F = 0.25, tF = 30 s, zF = 0.1.
+
+=== Page 21 ===
+21
+
+The axial CH4, N2 and He composition profiles at the end of each step in the 2nd DR PSA stage for Bed
+B3 are shown in Figure 7(a) to (c). For methane, the composition front decreased gradually from the
+bottom to the top end of the bed during all steps, revealing why the methane concentration in the
+light product approached zero. As for the 1st DR PSA stage, the feed location was chosen in the lower
+section of the bed (zF = 0.10) to improve separation performance; only small mixing disturbances can
+be observed for each component during the FE step. With methane occupying the bottom section of
+the bed, nitrogen accumulated in the axial range from 0.6 to 0.9, as shown in Figure 7(b). A sharp
+nitrogen front can be observed at the end of the FE step, indicating that the chosen feed step time tF
+avoided its breakthrough into the light product. The nitrogen front was then pushed back during the
+regeneration steps before restarting the cycle. Helium accumulated in the top section of the bed as
+the lightest of the components and was enriched from approximately 9 mol% to over 99 mol% during
+the FE step, as shown in Figure 7(c). During the EQ+BD step, the sharp helium front became slightly
+dispersed as the flow direction changed towards the bottom of the column. This effect occurred even
+more strongly during the PU step as to the helium-rich light reflux flow promoted the desorption of
+both nitrogen and methane. The resulting heavy product produced by the 2nd DR PSA stage contained
+a significant amount of helium (3 mol%) making its recycle to the 1st DR PSA stage essential if the
+overall separation performance was to reach a helium recovery of 98%. In the subsequent (increasing)
+EQ+PR step, the pressurisation with heavy gas through the bottom end of the bed produced an
+accumulation of helium in the top section (z > 0.8) leading to the formation of a sharp mass transfer
+front prior to the re-start of the cycle, which assisted with the separation performance achieved.
+
+=== Page 22 ===
+22
+
+
+
+
+Figure 7: Axial composition profiles of 2nd DR PSA stage from bottom (0) to top (1) of Bed B3 for (a)
+CH4, (b) N2 and (c) He. The profiles were taken at the end of each step. Process parameters for this
+cascade were F = 18 SLPM, H/F = 0.9902, Ψ = 2.5 SLPM; with the parameters of this stage being
+RL/F = 0.25, tF = 30 s, zF = 0.1.
+
+=== Page 23 ===
+23
+
+5.3.2. Effect of methane feed concentration
+Figure 8 shows the influence of the methane concentration in the feed on the intermediate and light
+product helium purity as well as the recovery. The helium feed concentration of 1 mol% was kept
+constant with the balance being nitrogen. Other process parameters, such as tF, zF, RL/F and H/F were
+also kept constant. Reducing methane in the feed from 85 to 15 mol% led to a slight decrease of the
+intermediate helium purity, which in turn caused a lower purity in the light product and thus recovery.
+This is attributed to the lower adsorption capacity of 13X for nitrogen in comparison to methane, as
+shown in Figure 4. Nevertheless, the separation target of producing a >99 mol% He product was
+achieved by the DR PSA cascade in all cases with a recovery of approximately 97 to 98 %, whilst the
+methane was entirely recovered independent of its feed concentration. Tuning the process
+parameters, such as tF or RL/F, may offset the slight performance decrease at lower methane feed
+concentrations. This should enable the DR PSA cascade to be adapted for various gas source
+compositions and still produce a high purity helium product at high recovery.
+
+Figure 8: Separation performance at varying methane feed concentration at 1 mol% He balanced by
+nitrogen at constant zF = 0.1, tF = 30 s, RL/F = 0.25 for both stages and H/F = 0.9902.
+
+5.3.3. Effect of helium feed concentration
+Helium sources often contain less than the 1 mol% He analysed here and are still considered
+economically viable [4, 5]. Hence, the numerical model was used to study the impact of reducing the
+
+=== Page 24 ===
+24
+
+helium feed concentration below 1 mol%, which was experimentally inaccessible, on the intermediate
+and light product purities, as well as on the overall recovery, as shown in Figure 9. The methane
+content in the feed was kept constant at 85 mol% balanced with nitrogen. To reach over 99 mol% He
+purity, the H/F ratio was adjusted accordingly, whilst the other process parameters were kept
+constant. The results show that the intermediate stream’s helium fraction dropped from 9.2 to 5.7 to
+2.7 mol% as the helium feed content decreased from 1.0 to 0.5 to 0.1 mol%, respectively. This led to
+a decrease in helium recovery from 98 to 96.5 to 90% for the respective feed content, whilst meeting
+the purity target.
+
+Figure 9: Separation performance at varying helium feed concentration at 85 mol% CH4 balanced by
+nitrogen at constant zF = 0.1, tF = 30 s, RL/F = 0.25 for both stages and H/F = 0.9902, 0.9952, 0.9991
+for 1.0, 0.5 and 0.1 mol% He feed concentration, respectively.
+
+5.4.
+Comparison to other helium recovery processes
+The comparison of different helium recovery technologies is difficult due to the variations in scale,
+process conditions, and feed sources. A techno-economic analysis of various processes under
+optimised conditions for specific feed sources would be required to rank the alternative processes in
+each case. As this exceeds the scope of the present work, we focused on the comparison of the
+separation performances in terms of helium product purity and recovery at varying feed
+concentrations. Figure 10 shows a comparison of published helium recovery processes, which were
+
+=== Page 25 ===
+25
+
+discussed in the introduction, and the proposed two-stage DR PSA cascade. The mathematical product
+of the helium purity and recovery was chosen as a separation performance metric to help account for
+the trade-off between these two quantities and because they both depend on the helium feed
+concentration. Systems that only employing PSA or membranes are generally limited by either low
+helium recovery or purity. Combinations of different processes can achieve better results leading to a
+higher performance factor. However, the proposed DR PSA cascade is able to achieve both a high
+helium purity (>99 mol%) and recovery (>90 %) for a wide range of helium feed concentrations.
+Further, the energy consumption of the DR PSA cascade cycle is comparable to other small-scale
+systems, as detailed in our previous work [34].
+
+Figure 10: Comparison of various helium recovery technologies found in the literature, using the
+mathematical product of purity and recovery as comparison metric. Processes indicated with
+abbreviations PSA (adsorption), ME (membrane) and CRYO (cryogenic). Details sourced from
+Knoblauch et al. [18], D’Amico et al. [15], Allie et al. [14], Sanderson et al. [42] (also provided the
+data for the typical commercial system), Alders et al. [7], Hamedi et al. [10, 11], Scholes [8], Quader
+et al. [9], Das et al. [19], and Jahromi et al. [16].
+
+=== Page 26 ===
+26
+
+6. Conclusions
+A two-stage DR PSA cascade process was developed for the direct recovery and purification of helium
+from natural gas sources. A non-isothermal numerical model, validated against single-stage DR PSA
+experiments with ternary mixtures of CH4 + N2 + He, was extended to simulate the cascade process.
+Binderfree zeolite 13X was used as the adsorbent, and the methane adsorption isotherms required
+for the simulations were measured in this work. Axial composition profiles produced by the numerical
+model were analysed to study the impact of the process parameters, such as feed step time, feed
+location, light reflux and recycle flow rate, on the concentration front within the bed and hence the
+separation performance. The cascade DR PSA process achieved the product purity target of 99 mol%
+He with 98% helium recovery for a feed mixture of 85 mol% CH4 + 14 mol% N2 + 1 mol% He. The
+process is adaptable to various natural gas sources with different methane concentrations, whilst still
+meeting the separation target with similar recovery. Furthermore, the impact of the helium feed
+concentration was investigated showing that 0.1 mol% He can still be efficiently upgraded to
+>99 mol% purity with 90% recovery. The promising separation performance of the DR PSA cascade
+was compared to other technologies based on membranes, cryogenics, PSA, and combinations
+thereof, and was found to achieve higher combinations of helium purity and recovery for a range of
+helium feed concentrations.
+Acknowledgements
+We thank CWK for providing the binderless zeolite 13X. RW received an Australian Government
+Research Training Program Scholarship at The University of Western Australia. This research was
+supported by the Australian Research Council through IC150100019 and DP190100983, and the
+Future Energy Exports (FEnEx) CRC whose activities are funded by the Australian Government’s
+Cooperative Research Centre Program. This is FEnEx CRC Document 2022/RP1-FNX-005.
+
+=== Page 27 ===
+27
+
+References
+[1]
+B. A. Glowacki, W. J. Nuttall, and R. H. Clarke, “Beyond the helium conundrum,” Ieee
+Transactions on Applied Superconductivity, vol. 23, no. 3, 2013.
+[2]
+C. J. Boreham, D. S. Edwards, R. J. Poreda, T. H. Darrah, R. Zhu, E. Grosjean, P. Main, K.
+Waltenberg, and P. A. Henson, “Helium in the Australian liquefied natural gas economy,” The
+APPEA Journal, vol. 58, no. 1, pp. 209-237, 2018.
+[3]
+M. Al-Harbi, "Helium 2 - A New Dimension to Energy Resources," International Petroleum
+Technology Conference.
+[4]
+T. E. Rufford, K. I. Chan, S. H. Huang, and E. F. May, “A review of conventional and emerging
+process technologies for the recovery of helium from natural gas,” Adsorption Science &
+Technology, vol. 32, no. 1, pp. 49-72, 2014.
+[5]
+S. Mokhatab, and W. A. Poe, Handbook of natural gas transmission and processing, Saint
+Louis: Elsevier Science, 2014.
+[6]
+E. Grynia, and P. J. Griffin, “Helium in natural gas - occurrence and production,” The Journal
+of Natural Gas Engineering, vol. 1, no. 2, pp. 163-215, 2016.
+[7]
+M. Alders, D. Winterhalder, and M. Wessling, “Helium recovery using membrane processes,”
+Separation and Purification Technology, vol. 189, pp. 433-440, 2017.
+[8]
+C. A. Scholes, “Helium recovery through inorganic membranes incorporated with a nitrogen
+rejection unit,” Industrial & Engineering Chemistry Research, vol. 57, no. 10, pp. 3792-3799,
+2018.
+[9]
+M. A. Quader, T. E. Rufford, and S. Smart, “Modeling and cost analysis of helium recovery
+using combined-membrane process configurations,” Separation and Purification Technology,
+vol. 236, pp. 116269, 2020.
+[10]
+H. Hamedi, I. A. Karimi, and T. Gundersen, “A novel cost-effective silica membrane-based
+process for helium extraction from natural gas,” Computers & Chemical Engineering, vol.
+121, pp. 633-638, 2019.
+[11]
+H. Hamedi, I. A. Karimi, and T. Gundersen, “Optimization of helium extraction processes
+integrated with nitrogen removal units: A comparative study,” Computers & Chemical
+Engineering, vol. 121, pp. 354-366, 2019.
+[12]
+D. M. Ruthven, Principles of adsorption and adsorption processes, New York: Wiley, 1984.
+[13]
+C. A. Grande, “Advances in pressure swing adsorption for gas separation,” ISRN Chemical
+Engineering, vol. 2012, pp. 982934, 2012.
+[14]
+M. S. Allie, Method and system for helium recovery, USA US8268047B2, 2012.
+[15]
+J. S. D'Amico, H. E. Reinhold, and K. S. Knaebel, Helium recovery, USA 5542966, 1996.
+[16]
+P. E. Jahromi, S. Fatemi, and A. Vatani, “Effective design of a vacuum pressure swing
+adsorption process to recover dilute helium from a natural gas source in a methane-rich
+mixture with nitrogen,” Industrial & Engineering Chemistry Research, vol. 57, no. 38, pp.
+12895-12908, 2018.
+[17]
+P. E. Jahromi, S. Fatemi, A. Vatani, J. A. Ritter, and A. D. Ebner, “Purification of helium from a
+cryogenic natural gas nitrogen rejection unit by pressure swing adsorption,” Separation and
+Purification Technology, vol. 193, pp. 91-102, 2018.
+[18]
+K. Knoblauch, E. Pilarczyk, K. Glessler, H. Bukowski, J. S. D'Amico, and H. E. Reinhold, Process
+for helium recovery, USA 5,080,694, 1992.
+[19]
+N. K. Das, H. Chaudhuri, R. K. Bhandari, D. Ghose, P. Sen, and B. Sinha, “Purification of
+helium from natural gas by pressure swing adsorption,” Current Science, vol. 95, no. 12, pp.
+1684-1687, 2008.
+[20]
+D. Diagne, M. Goto, and T. Hirose, “New PSA process with intermediate feed inlet position
+operated with dual refluxes: application to carbon dioxide removal and enrichment,” Journal
+of Chemical Engineering of Japan, vol. 27, no. 1, pp. 85-89, 1994.
+
+=== Page 28 ===
+28
+
+[21]
+D. Diagne, M. Goto, and T. Hirose, “Experimental study of simultaneous removal and
+concentration of CO2 by an improved pressure swing adsorption process,” Energy Conversion
+and Management, vol. 36, no. 6-9, pp. 431-434, 1995.
+[22]
+D. Diagne, M. Goto, and T. Hirose, “Parametric studies on CO2 separation and recovery by a
+dual reflux PSA process consisting of both rectifying and stripping sections,” Industrial &
+engineering chemistry research, vol. 34, no. 9, pp. 3083-3089, 1995.
+[23]
+D. T. Kearns, and P. A. Webley, “Modelling and evaluation of dual-reflux pressure swing
+adsorption cycles: Part I. Mathematical models,” Chemical Engineering Science, vol. 61, no.
+22, pp. 7223-7233, 2006.
+[24]
+D. T. Kearns, and P. A. Webley, “Modelling and evaluation of dual reflux pressure swing
+adsorption cycles: Part II. Productivity and energy consumption,” Chemical Engineering
+Science, vol. 61, no. 22, pp. 7234-7239, 2006.
+[25]
+Y. Wang, Y. An, Z. Ding, Y. Shen, Z. Tang, and D. Zhang, “Integrated VPSA processes for air
+separation based on dual reflux configuration,” Industrial & Engineering Chemistry Research,
+vol. 58, no. 16, pp. 6562-6575, 2019.
+[26]
+D. Li, Y. Zhou, Y. Shen, W. Sun, Q. Fu, H. Yan, and D. Zhang, “Experiment and simulation for
+separating CO2/N2 by dual-reflux pressure swing adsorption process,” Chemical Engineering
+Journal, vol. 297, pp. 315-324, 2016.
+[27]
+Y. Shen, Y. Zhou, D. Li, Q. Fu, D. Zhang, and P. Na, “Dual-reflux pressure swing adsorption
+process for carbon dioxide capture from dry flue gas,” International Journal of Greenhouse
+Gas Control, vol. 65, pp. 55-64, 2017.
+[28]
+C. Tian, Q. Fu, Z. Ding, Z. Han, and D. Zhang, “Experiment and simulation study of a dual-
+reflux pressure swing adsorption process for separating N2/O2,” Separation and Purification
+Technology, vol. 189, pp. 54-65, 2017.
+[29]
+T. S. Bhatt, A. Sliepcevich, G. Storti, and R. Rota, “Experimental and modeling analysis of
+dual-reflux pressure swing adsorption process,” Industrial & Engineering Chemistry
+Research, vol. 53, no. 34, pp. 13448-13458, 2014.
+[30]
+Y. Guo, G. Hu, K. Chen, J. Guo, P. A. Webley, and G. K. Li, “Capture of dilute methane with a
+novel dynamic-feed dual-reflux pressure swing adsorption process,” AIChE Journal, 2021.
+[31]
+E. F. May, Y. Zhang, T. L. H. Saleman, G. Xiao, G. Li, and B. R. Young, “Demonstration and
+optimisation of the four dual-reflux pressure swing adsorption configurations,” Separation
+and Purification Technology, vol. 177, pp. 161-175, 2017.
+[32]
+R. Weh, G. Xiao, M. A. Islam, and E. F. May, “Upgrading sub-quality natural gas by dual
+reflux-pressure swing adsorption using activated carbon and ionic liquidic zeolite,” Chemical
+Engineering Journal, vol. 392, 2020.
+[33]
+G. Xiao, T. L. Saleman, Y. Zou, G. Li, and E. F. May, “Nitrogen rejection from methane using
+dual-reflux pressure swing adsorption with a kinetically-selective adsorbent,” Chemical
+Engineering Journal, vol. 372, pp. 1038-1046, 2019.
+[34]
+R. Weh, G. Xiao, E. Sadeghi Pouya, and E. F. May, “Helium recovery and purification by dual
+reflux pressure swing adsorption,” Separation and Purification Technology, pp. 120603,
+2022.
+[35]
+T. L. Saleman, G. Li, T. E. Rufford, P. L. Stanwix, K. I. Chan, S. H. Huang, and E. F. May,
+“Capture of low grade methane from nitrogen gas using dual-reflux pressure swing
+adsorption,” Chemical Engineering Journal, vol. 281, pp. 739-748, 2015.
+[36]
+Y. Zhang, T. L. Saleman, G. Li, G. Xiao, B. R. Young, and E. F. May, “Non-isothermal numerical
+simulations of dual reflux pressure swing adsorption cycles for separating N2 + CH4,”
+Chemical Engineering Journal, vol. 292, pp. 366-381, 2016.
+[37]
+A. Arami-Niya, T. E. Rufford, G. Dresp, S. Al Ghafri, F. Jiao, and E. F. May, “Measurements of
+helium adsorption on natural clinoptilolite at temperatures from (123.15 to 423.15) K and
+pressures up to 35 MPa,” Separation and Purification Technology, vol. 223, pp. 1-9, 2019.
+
+=== Page 29 ===
+29
+
+[38]
+G. Xiao, Z. Li, T. L. Saleman, and E. F. May, “Adsorption equilibria and kinetics of CH4 and N2
+on commercial zeolites and carbons,” Adsorption, vol. 23, no. 1, pp. 131-147, 2017.
+[39]
+Aspentech, "Aspen Adsorption V12.1," 2022.
+[40]
+R. Weh, G. Xiao, M. A. Islam, and E. F. May, “Nitrogen rejection by dual reflux pressure swing
+adsorption using Engelhard Titanosilicate Type 4,” Industrial & Engineering Chemistry
+Research, vol. 59, no. 52, pp. 22573-22581, 2020.
+[41]
+J. A. McIntyre, A. D. Ebner, and J. A. Ritter, “Experimental study of a dual reflux enriching
+pressure swing adsorption process for concentrating dilute feed streams,” Industrial &
+Engineering Chemistry Research, vol. 49, no. 4, pp. 1848-1858, 2010.
+[42]
+C. E. Sanderson, J. M. Ploeger, J. Cao, R. D. Whitley, and S. J. Bhadra, Separation process and
+apparatus for light noble gas, USA US10843121B2, 2020.

@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .line { fill: none; stroke: #222; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { fill: none; stroke: #222; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+      .feed { stroke: #222; }
+      .product { stroke: #222; }
+      .purge { stroke: #222; }
+      .waste { stroke: #222; }
+      .tower { fill: url(#towerGrad); stroke: #222; stroke-width: 2.5; }
+      .cap { fill: url(#capGrad); stroke: #222; stroke-width: 2; }
+      .valve { fill: #f6f6f6; stroke: #222; stroke-width: 2; }
+      .junction { fill: url(#nodeGrad); stroke: #222; stroke-width: 1.5; }
+      .txt { font-family: Arial, "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #111; }
+      .label { font-size: 36px; font-weight: 500; }
+      .small { font-size: 30px; font-weight: 500; }
+      .tiny { font-size: 22px; font-weight: 500; }
+      .title { font-size: 34px; font-weight: 700; }
+      .box { fill: #fff; stroke: #222; stroke-width: 2; }
+    </style>
+    <linearGradient id="towerGrad" x1="0" x2="1">
+      <stop offset="0" stop-color="#6d6d6d"/>
+      <stop offset="0.18" stop-color="#f0f0df"/>
+      <stop offset="0.50" stop-color="#ffffff"/>
+      <stop offset="0.82" stop-color="#cfcfc0"/>
+      <stop offset="1" stop-color="#494949"/>
+    </linearGradient>
+    <radialGradient id="capGrad" cx="50%" cy="20%" r="72%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#e8e8d3"/>
+      <stop offset="0.75" stop-color="#82836f"/>
+      <stop offset="1" stop-color="#3c3c3c"/>
+    </radialGradient>
+    <radialGradient id="nodeGrad" cx="35%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#e5e5cd"/>
+      <stop offset="1" stop-color="#3d3d3d"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0057ff"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ff001e"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#00bd26"/>
+    </marker>
+    <marker id="arrowMagenta" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#e000ff"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1500" height="980"/>
+  <text x="70" y="70" class="txt title">Two-bed Six-step PSA Model for He Enrichment</text>
+  <text x="70" y="108" class="txt tiny">Feed: CH4/N2/He = 90/9/1 mol%, pH = 5.1 bar abs, pL = 1.6 bar abs, 293-300 K; Adsorbent: Zeolite 13X</text>
+
+  <!-- Cycle organizer, Aspen-like visual cue -->
+  <g transform="translate(90 400)">
+    <path d="M80,0 A80,80 0 0 1 155,52" class="thin" stroke="#0057ff" marker-end="url(#arrowBlue)"/>
+    <path d="M155,52 A80,80 0 0 1 95,156" class="thin" stroke="#00bd26" marker-end="url(#arrowGreen)"/>
+    <path d="M95,156 A80,80 0 0 1 8,92" class="thin" stroke="#e000ff" marker-end="url(#arrowMagenta)"/>
+    <path d="M8,92 A80,80 0 0 1 80,0" class="thin" stroke="#ff001e" marker-end="url(#arrowRed)"/>
+    <rect x="58" y="45" width="44" height="84" rx="20" class="box"/>
+    <line x1="80" y1="52" x2="80" y2="122" class="thin"/>
+    <line x1="62" y1="64" x2="98" y2="110" class="thin"/>
+    <line x1="98" y1="64" x2="62" y2="110" class="thin"/>
+    <text x="-16" y="205" class="txt small">Cycle_Organizer</text>
+    <text x="18" y="238" class="txt tiny">6-step schedule</text>
+  </g>
+
+  <!-- Main coordinates:
+       Left tower center x=615, right tower center x=985,
+       tower top y=300, bottom y=640.
+  -->
+
+  <!-- Feed train -->
+  <text x="115" y="820" class="txt small">FEED</text>
+  <path d="M210 810 L365 810" class="line feed" marker-end="url(#arrow)"/>
+  <polygon points="366,790 407,810 366,830" class="valve"/>
+  <text x="368" y="852" class="txt small">VF</text>
+  <path d="M407 810 L510 810" class="line feed" marker-end="url(#arrow)"/>
+  <circle cx="535" cy="810" r="23" class="junction"/>
+  <text x="515" y="858" class="txt small">T1</text>
+
+  <!-- Feed split to towers -->
+  <path d="M535 810 L535 700 L615 700 L615 665" class="line feed" marker-end="url(#arrow)"/>
+  <path d="M535 810 L535 700 L985 700 L985 665" class="line feed" marker-end="url(#arrow)"/>
+  <polygon points="594,706 615,665 636,706" class="valve"/>
+  <text x="552" y="704" class="txt small">VF1</text>
+  <polygon points="964,706 985,665 1006,706" class="valve"/>
+  <text x="1008" y="704" class="txt small">VF2</text>
+
+  <!-- Bottom nodes and blowdown valves -->
+  <ellipse cx="615" cy="640" rx="48" ry="24" class="cap"/>
+  <text x="555" y="692" class="txt small">TB1</text>
+  <ellipse cx="985" cy="640" rx="48" ry="24" class="cap"/>
+  <text x="995" y="692" class="txt small">TB2</text>
+
+  <path d="M615 640 L615 735 L710 735" class="line waste" marker-end="url(#arrow)"/>
+  <polygon points="708,714 750,735 708,756" class="valve"/>
+  <text x="705" y="780" class="txt small">VW1</text>
+  <path d="M750 735 L805 735" class="line waste" marker-end="url(#arrow)"/>
+  <circle cx="830" cy="735" r="23" class="junction"/>
+  <text x="808" y="780" class="txt small">T2</text>
+  <path d="M830 735 L830 855 L1130 855" class="line waste" marker-end="url(#arrow)"/>
+  <text x="1145" y="866" class="txt small">Waste / Blowdown</text>
+
+  <path d="M985 640 L985 735 L910 735" class="line waste" marker-end="url(#arrow)"/>
+  <polygon points="912,714 870,735 912,756" class="valve"/>
+  <text x="884" y="780" class="txt small">VW2</text>
+  <path d="M870 735 L830 735" class="line waste" marker-end="url(#arrow)"/>
+
+  <!-- Left adsorber -->
+  <rect x="565" y="350" width="100" height="240" class="tower"/>
+  <line x1="565" y1="350" x2="665" y2="590" class="thin"/>
+  <line x1="665" y1="350" x2="565" y2="590" class="thin"/>
+  <text x="510" y="475" class="txt small">Adsorber-A</text>
+  <text x="552" y="320" class="txt small">TD1</text>
+  <ellipse cx="615" cy="320" rx="48" ry="24" class="cap"/>
+  <path d="M615 640 L615 590" class="line" marker-end="url(#arrow)"/>
+  <path d="M615 350 L615 320" class="line" marker-end="url(#arrow)"/>
+
+  <!-- Right adsorber -->
+  <rect x="935" y="350" width="100" height="240" class="tower"/>
+  <line x1="935" y1="350" x2="1035" y2="590" class="thin"/>
+  <line x1="1035" y1="350" x2="935" y2="590" class="thin"/>
+  <text x="1060" y="475" class="txt small">Adsorber-B</text>
+  <text x="1015" y="320" class="txt small">TD2</text>
+  <ellipse cx="985" cy="320" rx="48" ry="24" class="cap"/>
+  <path d="M985 640 L985 590" class="line" marker-end="url(#arrow)"/>
+  <path d="M985 350 L985 320" class="line" marker-end="url(#arrow)"/>
+
+  <!-- Top product manifold -->
+  <path d="M615 320 L615 210 L800 210" class="line product" marker-end="url(#arrow)"/>
+  <polygon points="595,230 615,190 635,230" class="valve"/>
+  <text x="637" y="233" class="txt small">VP1</text>
+  <path d="M985 320 L985 210 L800 210" class="line product" marker-end="url(#arrow)"/>
+  <polygon points="965,230 985,190 1005,230" class="valve"/>
+  <text x="1008" y="233" class="txt small">VP2</text>
+  <circle cx="800" cy="210" r="23" class="junction"/>
+  <text x="773" y="256" class="txt small">T3</text>
+
+  <path d="M800 210 L800 105 L930 105" class="line product" marker-end="url(#arrow)"/>
+  <polygon points="929,84 970,105 929,126" class="valve"/>
+  <text x="912" y="82" class="txt small">VP</text>
+  <path d="M970 105 L1105 105" class="line product" marker-end="url(#arrow)"/>
+  <text x="1120" y="118" class="txt label">Product</text>
+
+  <!-- Equalization / purge top connection -->
+  <path d="M615 320 L615 460 L760 460" class="line purge" marker-end="url(#arrow)"/>
+  <polygon points="759,439 800,460 759,481" class="valve"/>
+  <text x="730" y="506" class="txt small">VPurge</text>
+  <path d="M800 460 L985 460 L985 320" class="line purge" marker-end="url(#arrow)"/>
+  <text x="680" y="435" class="txt tiny">product purge / top equalization line</text>
+
+  <!-- Operating notes -->
+  <rect x="1045" y="545" width="360" height="220" rx="8" class="box"/>
+  <text x="1070" y="582" class="txt tiny">Cycle valve logic:</text>
+  <text x="1070" y="618" class="txt tiny">1  A Ads, B Purge</text>
+  <text x="1070" y="650" class="txt tiny">2  A→B pressure equalization</text>
+  <text x="1070" y="682" class="txt tiny">3  A Blowdown, B Repress.</text>
+  <text x="1070" y="714" class="txt tiny">4  B Ads, A Purge</text>
+  <text x="1070" y="746" class="txt tiny">5  B→A pressure equalization</text>
+  <text x="1070" y="778" class="txt tiny">6  B Blowdown, A Repress.</text>
+
+  <rect x="70" y="145" width="390" height="160" rx="8" class="box"/>
+  <text x="95" y="182" class="txt tiny">Main parameters:</text>
+  <text x="95" y="216" class="txt tiny">Column: L = 1.80 m, ID = 0.065 m</text>
+  <text x="95" y="248" class="txt tiny">Adsorbent: 13X, 4.024 kg per bed</text>
+  <text x="95" y="280" class="txt tiny">P_high = 5.1 bar abs, P_low = 1.6 bar abs, T = 293-300 K</text>
+
+  <!-- Small labels for streams -->
+  <text x="230" y="790" class="txt tiny">feed manifold</text>
+  <text x="832" y="185" class="txt tiny">product manifold</text>
+  <text x="860" y="835" class="txt tiny">tail gas manifold</text>
+</svg>

@@ -1,0 +1,22 @@
+23
+
+5.3.2. Effect of methane feed concentration
+Figure 8 shows the influence of the methane concentration in the feed on the intermediate and light
+product helium purity as well as the recovery. The helium feed concentration of 1 mol% was kept
+constant with the balance being nitrogen. Other process parameters, such as tF, zF, RL/F and H/F were
+also kept constant. Reducing methane in the feed from 85 to 15 mol% led to a slight decrease of the
+intermediate helium purity, which in turn caused a lower purity in the light product and thus recovery.
+This is attributed to the lower adsorption capacity of 13X for nitrogen in comparison to methane, as
+shown in Figure 4. Nevertheless, the separation target of producing a >99 mol% He product was
+achieved by the DR PSA cascade in all cases with a recovery of approximately 97 to 98 %, whilst the
+methane was entirely recovered independent of its feed concentration. Tuning the process
+parameters, such as tF or RL/F, may offset the slight performance decrease at lower methane feed
+concentrations. This should enable the DR PSA cascade to be adapted for various gas source
+compositions and still produce a high purity helium product at high recovery.
+
+Figure 8: Separation performance at varying methane feed concentration at 1 mol% He balanced by
+nitrogen at constant zF = 0.1, tF = 30 s, RL/F = 0.25 for both stages and H/F = 0.9902.
+
+5.3.3. Effect of helium feed concentration
+Helium sources often contain less than the 1 mol% He analysed here and are still considered
+economically viable [4, 5]. Hence, the numerical model was used to study the impact of reducing the

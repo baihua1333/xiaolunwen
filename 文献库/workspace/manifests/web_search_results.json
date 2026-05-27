@@ -1,0 +1,122 @@
+{
+  "query": "Separation and Purification Technology VPSA pressure swing adsorption carbon dioxide methane separation",
+  "direction": "变压吸附",
+  "dry_run": false,
+  "notices": [],
+  "created": [
+    {
+      "title": "Mixed‐cation LiCa‐LSX zeolite with minimum lithium for air separation",
+      "path": "paper/web_search/变压吸附/openalex/2017-epiepang-mixed-cation-lica-lsx-zeolite-with-minimum-lithium.md",
+      "identity": "doi:10.1002/aic.16032",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Adsorption for efficient low carbon hydrogen production: part 1—adsorption equilibrium and breakthrough studies for H2/CO2/CH4 on zeolite 13X",
+      "path": "paper/web_search/变压吸附/openalex/2021-streb-adsorption-efficient-low-carbon-hydrogen-production-part-1.md",
+      "identity": "doi:10.1007/s10450-021-00306-y",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Review of the Pressure Swing Adsorption Process for the Production of Biofuels and Medical Oxygen: Separation and Purification Technology",
+      "path": "paper/web_search/变压吸附/openalex/2022-morales-review-pressure-swing-adsorption-process-production-biofuels-medical.md",
+      "identity": "doi:10.1155/2022/3030519",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Separation of methane and nitrogen using ionic liquidic zeolites by pressure vacuum swing adsorption",
+      "path": "paper/web_search/变压吸附/openalex/2022-hu-separation-methane-nitrogen-using-ionic-liquidic-zeolites-by.md",
+      "identity": "doi:10.1002/aic.17668",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Monolithic Adsorbent-Based Rapid-Cycle Vacuum Pressure Swing Adsorption Process for Carbon Capture from Small-Scale Steam Methane Reforming",
+      "path": "paper/web_search/变压吸附/openalex/2020-sharma-monolithic-adsorbent-based-rapid-cycle-vacuum-pressure-swing.md",
+      "identity": "doi:10.1021/acs.iecr.9b05337",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Adsorption for efficient low carbon hydrogen production: part 2—Cyclic experiments and model predictions",
+      "path": "paper/web_search/变压吸附/openalex/2021-streb-adsorption-efficient-low-carbon-hydrogen-production-part-2.md",
+      "identity": "doi:10.1007/s10450-021-00308-w",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Separation of Methane and Nitrogen Using Heavy Reflux Pressure Swing Adsorption: Experiments and Modeling",
+      "path": "paper/web_search/变压吸附/openalex/2023-hu-separation-methane-nitrogen-using-heavy-reflux-pressure-swing.md",
+      "identity": "doi:10.1021/acs.iecr.3c00094",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Influence of SO2 on CO2 capture by adsorption on activated carbon: Individual pore performance via multiscale simulation",
+      "path": "paper/web_search/变压吸附/openalex/2024-moreira-influence-so2-co2-capture-by-adsorption-activated-carbon.md",
+      "identity": "doi:10.1016/j.seppur.2023.126219",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Capture of dilute methane with a novel dynamic‐feed dual‐reflux pressure swing adsorption process",
+      "path": "paper/web_search/变压吸附/openalex/2021-guo-capture-dilute-methane-with-novel-dynamic-feed-dual.md",
+      "identity": "doi:10.1002/aic.17390",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Progress in high performance membrane materials and processes for biogas production, upgrading and conversion",
+      "path": "paper/web_search/变压吸附/openalex/2023-hosseini-progress-high-performance-membrane-materials-processes-biogas-production.md",
+      "identity": "doi:10.1016/j.seppur.2023.123139",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "Methane upgrading on pelletised Maxsorb activated carbon by gas-phase simulated moving bed",
+      "path": "paper/web_search/变压吸附/openalex/2024-dias-methane-upgrading-pelletised-maxsorb-activated-carbon-by-gas.md",
+      "identity": "doi:10.1007/s10450-024-00563-7",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    },
+    {
+      "title": "A critical review of porous adsorbents for air separation: From fundamental insights to rational adsorbent design",
+      "path": "paper/web_search/变压吸附/openalex/2025-wang-critical-review-porous-adsorbents-air-separation-from-fundamental.md",
+      "identity": "doi:10.1002/aic.70203",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "created"
+    }
+  ],
+  "skipped_existing": [
+    {
+      "title": "Direct helium recovery from natural gas by dual reflux pressure swing adsorption cascade",
+      "identity": "doi:10.1016/j.cej.2022.137894",
+      "status": "skipped_existing"
+    },
+    {
+      "title": "Spanning the molecular to industrial scale of the adsorption-based separation of CO2/CH4 by MIL-160(Al)",
+      "path": "paper/web_search/变压吸附/openalex/2025-bordonhos-spanning-molecular-to-industrial-scale-adsorption-based-separation.md",
+      "identity": "doi:10.1016/j.cej.2025.169276",
+      "web_source": "openalex",
+      "storage_layer": "web_search",
+      "status": "skipped_existing"
+    }
+  ],
+  "failed": [],
+  "filtered_out": [],
+  "report": "library/reports/web/2026-05-27-变压吸附-find-report-102027.md"
+}

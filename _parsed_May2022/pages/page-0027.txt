@@ -1,0 +1,71 @@
+27
+
+References
+[1]
+B. A. Glowacki, W. J. Nuttall, and R. H. Clarke, “Beyond the helium conundrum,” Ieee
+Transactions on Applied Superconductivity, vol. 23, no. 3, 2013.
+[2]
+C. J. Boreham, D. S. Edwards, R. J. Poreda, T. H. Darrah, R. Zhu, E. Grosjean, P. Main, K.
+Waltenberg, and P. A. Henson, “Helium in the Australian liquefied natural gas economy,” The
+APPEA Journal, vol. 58, no. 1, pp. 209-237, 2018.
+[3]
+M. Al-Harbi, "Helium 2 - A New Dimension to Energy Resources," International Petroleum
+Technology Conference.
+[4]
+T. E. Rufford, K. I. Chan, S. H. Huang, and E. F. May, “A review of conventional and emerging
+process technologies for the recovery of helium from natural gas,” Adsorption Science &
+Technology, vol. 32, no. 1, pp. 49-72, 2014.
+[5]
+S. Mokhatab, and W. A. Poe, Handbook of natural gas transmission and processing, Saint
+Louis: Elsevier Science, 2014.
+[6]
+E. Grynia, and P. J. Griffin, “Helium in natural gas - occurrence and production,” The Journal
+of Natural Gas Engineering, vol. 1, no. 2, pp. 163-215, 2016.
+[7]
+M. Alders, D. Winterhalder, and M. Wessling, “Helium recovery using membrane processes,”
+Separation and Purification Technology, vol. 189, pp. 433-440, 2017.
+[8]
+C. A. Scholes, “Helium recovery through inorganic membranes incorporated with a nitrogen
+rejection unit,” Industrial & Engineering Chemistry Research, vol. 57, no. 10, pp. 3792-3799,
+2018.
+[9]
+M. A. Quader, T. E. Rufford, and S. Smart, “Modeling and cost analysis of helium recovery
+using combined-membrane process configurations,” Separation and Purification Technology,
+vol. 236, pp. 116269, 2020.
+[10]
+H. Hamedi, I. A. Karimi, and T. Gundersen, “A novel cost-effective silica membrane-based
+process for helium extraction from natural gas,” Computers & Chemical Engineering, vol.
+121, pp. 633-638, 2019.
+[11]
+H. Hamedi, I. A. Karimi, and T. Gundersen, “Optimization of helium extraction processes
+integrated with nitrogen removal units: A comparative study,” Computers & Chemical
+Engineering, vol. 121, pp. 354-366, 2019.
+[12]
+D. M. Ruthven, Principles of adsorption and adsorption processes, New York: Wiley, 1984.
+[13]
+C. A. Grande, “Advances in pressure swing adsorption for gas separation,” ISRN Chemical
+Engineering, vol. 2012, pp. 982934, 2012.
+[14]
+M. S. Allie, Method and system for helium recovery, USA US8268047B2, 2012.
+[15]
+J. S. D'Amico, H. E. Reinhold, and K. S. Knaebel, Helium recovery, USA 5542966, 1996.
+[16]
+P. E. Jahromi, S. Fatemi, and A. Vatani, “Effective design of a vacuum pressure swing
+adsorption process to recover dilute helium from a natural gas source in a methane-rich
+mixture with nitrogen,” Industrial & Engineering Chemistry Research, vol. 57, no. 38, pp.
+12895-12908, 2018.
+[17]
+P. E. Jahromi, S. Fatemi, A. Vatani, J. A. Ritter, and A. D. Ebner, “Purification of helium from a
+cryogenic natural gas nitrogen rejection unit by pressure swing adsorption,” Separation and
+Purification Technology, vol. 193, pp. 91-102, 2018.
+[18]
+K. Knoblauch, E. Pilarczyk, K. Glessler, H. Bukowski, J. S. D'Amico, and H. E. Reinhold, Process
+for helium recovery, USA 5,080,694, 1992.
+[19]
+N. K. Das, H. Chaudhuri, R. K. Bhandari, D. Ghose, P. Sen, and B. Sinha, “Purification of
+helium from natural gas by pressure swing adsorption,” Current Science, vol. 95, no. 12, pp.
+1684-1687, 2008.
+[20]
+D. Diagne, M. Goto, and T. Hirose, “New PSA process with intermediate feed inlet position
+operated with dual refluxes: application to carbon dioxide removal and enrichment,” Journal
+of Chemical Engineering of Japan, vol. 27, no. 1, pp. 85-89, 1994.

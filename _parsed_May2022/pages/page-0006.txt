@@ -1,0 +1,25 @@
+6
+
+concentrations influence the separation performance and compare the results of the DR PSA cascade
+with other helium-recovery processes detailed in the literature.
+2. Process Description
+The DR PSA cascade is an integrated configuration of two DR PSA stages [34] and its schematic
+illustration is shown in Figure 1. The two-stage DR PSA system allows a high-purity helium product to
+be produced from a very dilute source with high recovery, which could not be achieved by a single-
+stage process. The 1st stage rejects the more strongly adsorbed methane and nitrogen via the “Heavy
+Product” stream and recovers and concentrates the non-adsorbing helium in the “Intermediate
+Product” that is fed into the 2nd stage. The 2nd stage produces high-purity helium as the “Light Product”
+and recycles the other product stream of the 2nd stage to the inlet of the 1st stage. In both stages, the
+feed gas was injected into the high-pressure adsorption bed and heavy gas was used to swing the bed
+pressures from low to high (“PH-A” configuration). The 1st stage operates at a slightly higher (feed)
+pressure than the 2nd stage, so that no compression is required to use the “Intermediate Product”
+stream as the feed to the 2nd stage. Meanwhile, the “Recycle” stream from the 2nd stage does not
+require additional compression, given that it is taken from the compressor “C_H2” that provides that
+stage’s heavy refluxy. Detailed pressure specifications of the process are displayed on Figure 1.
+Product buffer vessels (“T_H1”, “T_H2”, “T_L1” and “T_L2”) are used to smooth out the fluctuation in
+composition and pressure, and to serve as hold-up vessels to provide gas for reflux and recycle. The
+heavy product of the 1st stage, light reflux of the 1st and 2nd stage, as well as the waste recycle flow
+rate are specified by mass flow controllers “MFC”. The dimensions of the 2nd stage are the same as
+the experimental DR PSA rig developed by May and co-workers [31, 35] and the 1st stage was scaled
+up relative to the 2nd stage based on the flow ratios needed to achieve a high purity helium product.
+Details of the column dimensions used for the two stages are listed in Table 2.

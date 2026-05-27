@@ -1,0 +1,18 @@
+25
+
+discussed in the introduction, and the proposed two-stage DR PSA cascade. The mathematical product
+of the helium purity and recovery was chosen as a separation performance metric to help account for
+the trade-off between these two quantities and because they both depend on the helium feed
+concentration. Systems that only employing PSA or membranes are generally limited by either low
+helium recovery or purity. Combinations of different processes can achieve better results leading to a
+higher performance factor. However, the proposed DR PSA cascade is able to achieve both a high
+helium purity (>99 mol%) and recovery (>90 %) for a wide range of helium feed concentrations.
+Further, the energy consumption of the DR PSA cascade cycle is comparable to other small-scale
+systems, as detailed in our previous work [34].
+
+Figure 10: Comparison of various helium recovery technologies found in the literature, using the
+mathematical product of purity and recovery as comparison metric. Processes indicated with
+abbreviations PSA (adsorption), ME (membrane) and CRYO (cryogenic). Details sourced from
+Knoblauch et al. [18], D’Amico et al. [15], Allie et al. [14], Sanderson et al. [42] (also provided the
+data for the typical commercial system), Alders et al. [7], Hamedi et al. [10, 11], Scholes [8], Quader
+et al. [9], Das et al. [19], and Jahromi et al. [16].

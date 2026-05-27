@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>双塔六步 PSA 提氦流程图</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+      background: #f7f7f4;
+      color: #1f2933;
+    }
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 24px 40px;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+    p {
+      margin: 8px 0 18px;
+      line-height: 1.7;
+    }
+    .diagram {
+      overflow-x: auto;
+      background: #ffffff;
+      border: 1px solid #d6d9de;
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .note {
+      margin-top: 18px;
+      background: #ffffff;
+      border-left: 4px solid #2f855a;
+      padding: 14px 16px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>双塔六步 PSA 天然气提氦流程图</h1>
+    <p>原料气组成为 CH4 90%、N2 9%、He 1%。13X 分子筛优先吸附 CH4 和 N2，He 作为弱吸附轻组分从塔顶富集流出。</p>
+    <div class="diagram">
+      <pre class="mermaid">
+flowchart LR
+    Feed["原料气<br/>CH4 90%, N2 9%, He 1%<br/>8 bar, 300 K"] --> VFA["A塔进料阀"]
+    Feed --> VFB["B塔进料阀"]
+    VFA --> BA["A吸附塔<br/>13X分子筛"]
+    VFB --> BB["B吸附塔<br/>13X分子筛"]
+    BA --> PA["A塔产品阀"]
+    BB --> PB["B塔产品阀"]
+    PA --> Product["富氦产品气"]
+    PB --> Product
+    Product --> PurgeSplit["产品气分流<br/>一部分用于吹扫"]
+    PurgeSplit --> VPA["A塔吹扫阀"]
+    PurgeSplit --> VPB["B塔吹扫阀"]
+    VPA --> BA
+    VPB --> BB
+    BA <--> EQ["塔顶-塔顶<br/>压力均衡"]
+    EQ <--> BB
+    BA --> WA["A塔放空/尾气阀"]
+    BB --> WB["B塔放空/尾气阀"]
+    WA --> Waste["CH4/N2富集尾气"]
+    WB --> Waste
+      </pre>
+    </div>
+    <div class="note">
+      吸附时：原料气从塔底进入，塔顶产富氦气。再生时：塔底放空，塔顶用一部分富氦产品气反向吹扫。压力均衡用于回收塔顶富氦气，提升氦回收率。
+    </div>
+  </main>
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs";
+    mermaid.initialize({ startOnLoad: true, theme: "default" });
+  </script>
+</body>
+</html>

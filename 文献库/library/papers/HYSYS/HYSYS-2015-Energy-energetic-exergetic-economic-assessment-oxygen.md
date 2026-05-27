@@ -1,0 +1,82 @@
+---
+id: HYSYS-2015-Energy-energetic-exergetic-economic-assessment-oxygen
+title: "Energetic, exergetic and economic assessment of oxygen production from two columns cryogenic air separation unit"
+direction: HYSYS
+source_path: "paper/HYSYS/ebrahimi2015.md"
+source_checksum: 3042f4d7ac7a4f02ae8df01a287a3cee599b3af0078247eb45cdecd8adb2c2cf
+
+journal: "Energy"
+journal_abbr: "Energy"
+published_date: "2015"
+published_year: 2015
+doi: "10.1016/j.energy.2015.06.083"
+url: ""
+
+tags_task:
+  - "air separation"
+tags_method: []
+tags_dataset: []
+tags_domain: []
+tags_signal: []
+tags_application: []
+tags_metric: []
+tags_custom: []
+analysis_types:
+  - "过程模拟类"
+  - "经济性分析类"
+method_tags:
+  - "参数敏感性分析"
+  - "技术经济评价"
+  - "混合分离流程设计"
+  - "Aspen/HYSYS流程模拟"
+highlight_tags:
+  - "工业场景明确"
+  - "性能指标完整"
+  - "工程经济可行性"
+
+status: "unread"
+reading_priority: "medium"
+updated_at: 2026-05-27T10:49:32
+---
+
+# Energetic, exergetic and economic assessment of oxygen production from two columns cryogenic air separation unit
+
+## Source
+
+- **Journal**: Energy (Energy)
+- **Year**: 2015
+- **DOI**: [10.1016/j.energy.2015.06.083](https://doi.org/10.1016/j.energy.2015.06.083)
+- **URL**: N/A
+
+## Abstract
+
+Oxygen is one of the important industrial gases indubitably. Industrial operations take advantage of the reactive properties of oxygen in order to manufacture products as efﬁcient and cost-effective as possible. Oxygen is involved in most industrial processes in which combustion or chemical reactions play a role (from steelmaking to water treatment). Distillation of air (air separation) is currently the most commonly used technique for production of pure oxygen and nitrogen on an industrial scale. In this article, energetic, exergetic and economic assessments of two columns cryogenic air separation are considered. For this purpose, a two columns cryogenic air separation unit is simulated. Then using simulation data, energetic and exergetic and economic analyses are performed. Annualized cost of system is chosen as an economic approach. Sensitivity analyses of economic parameters against utility prices and cost of product in the market are investigated. Results of exergy analysis show that the compression and distillation units with 34.48 and 52.89 percent of total exergy destruction are the main exergy destructive components respectively. It also shows that in the current economic condition, the suggested system is economically feasible in the size of 9 kg/sec O2 and more than it. © 2015 Elsevier Ltd. All rights reserved.
+
+## Keywords
+
+- Two columns cryogenic air separation unit
+- Energy analysis
+- Exergy analysis
+- Annualized cost of system
+
+## Use Type Analysis
+
+- 过程模拟类
+- 经济性分析类
+
+## Method Analysis
+
+- 参数敏感性分析
+- 技术经济评价
+- 混合分离流程设计
+- Aspen/HYSYS流程模拟
+
+## Acceptance Highlights
+
+- 工业场景明确
+- 性能指标完整
+- 工程经济可行性
+
+## User Notes
+
+<!-- User-maintained section. Scripts and workflows must NEVER overwrite this section. -->

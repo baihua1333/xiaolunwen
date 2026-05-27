@@ -1,0 +1,40 @@
+18
+
+5.3.
+Simulation of DR PSA cascade
+5.3.1. Axial composition profiles
+The separation performance of the DR PSA cascade is characterised by the helium product purity and
+the helium recovery, which are defined by Eqns. (3) and (4), respectively.
+𝐻𝑒 𝑝𝑢𝑟𝑖𝑡𝑦=
+𝑀𝑜𝑙𝑒𝑠 𝑜𝑓 𝐻𝑒 𝑖𝑛 𝒍𝒊𝒈𝒉𝒕 𝒑𝒓𝒐𝒅𝒖𝒄𝒕
+𝑀𝑜𝑙𝑒𝑠 𝑜𝑓 𝑎𝑙𝑙 𝑔𝑎𝑠𝑒𝑠 𝑖𝑛 𝒍𝒊𝒈𝒉𝒕 𝒑𝒓𝒐𝒅𝒖𝒄𝒕× 100%
+Eqn. (3)
+𝐻𝑒 𝑟𝑒𝑐𝑜𝑣𝑒𝑟𝑦=
+𝑀𝑜𝑙𝑒𝑠 𝑜𝑓 𝐻𝑒 𝑖𝑛 𝒍𝒊𝒈𝒉𝒕 𝒑𝒓𝒐𝒅𝒖𝒄𝒕
+𝑀𝑜𝑙𝑒𝑠 𝑜𝑓 𝐻𝑒 𝑖𝑛 𝒇𝒆𝒆𝒅
+× 100%
+
+Eqn. (4)
+A range of process parameters, i.e. tF, RL, zF, H/F, and the inter-stage recycle flow rate Ψ were varied
+to improve the separation performance. The pressures pH and pL in each stage and the feed flow rate
+to the 1st stage were kept constant. Each of the mentioned process parameters has a specific effect
+on the separation performance and, based on the results of a parametric study recently published for
+the separation of N2 + He [34], the following considerations apply for their selection:
+-
+tF: feed time relates to bed’s adsorption capacity and breakthrough. A lower value favours
+higher product purity but at the cost of productivity and vice versa.
+-
+RL: amount of reflux improves product purity until a certain threshold, whereafter it overloads
+the bed’s adsorption capacity and causes a decrease in separation performance.
+-
+zF: feed location should be selected to match the feed composition with the concentration
+profile within bed to avoid inefficient mixing and reduced helium purity and recovery.
+-
+H/F: this value must be ≥0.99 to ensure a light product purity of 100 mol% He is consistent
+with material balance constraints. Higher values of this ratio lead to higher purities, but
+reduced helium recovery.
+-
+Ψ: a minimum recycle flow rate is required to meet the 2nd stage’s minimum flow ratio, based
+on mass balance limitations (similar to H/F).
+The optimum parameter combination of our previous study for a binary mixture of N2 + He [34] was
+used as a starting point. Subsequently, the parameters were iteratively varied, as suggested by May

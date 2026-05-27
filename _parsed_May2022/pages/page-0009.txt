@@ -1,0 +1,19 @@
+9
+
+The model assumptions for the non-isothermal simulations are summarized below. Further details
+and governing equations can be found in the work of Zhang et al. [36].
+•
+Momentum and material balance: convection in gas phase assuming plug flow, with gas phase
+accumulation in the inter-particle void space and flux between the gas and adsorbed phases;
+ideal gas law; pressure drop described by Ergun equation.
+•
+Kinetics: linear driving force model using constant mass transfer coefficients (MTC).
+•
+Energy balance: gas-phase and solid-phase convection with rigorous wall model.
+•
+Extended Langmuir isotherms to account for competitive adsorption.
+Table 2 shows a summary of the parameters used for the numerical simulations for each DR PSA stage,
+where the adsorption isotherm parameters were experimentally determined and are listed in Table 4,
+while the adsorption of helium was assumed to be zero, which is a reasonable assumption at the
+simulated conditions [37]. The MTC of helium was needed to run the simulation but is arbitrary and
+hence was left at the simulator’s default value, as it does not impact the results.

@@ -1,0 +1,27 @@
+4
+
+glassy membranes producing either a 99 or 90 mol% He purity product at 82 and 95% recovery,
+respectively, from NRU off-gas. Hamedi et al. [10] reported a novel membrane process that improved
+both membrane selectivity and permeance by using sweep gas and compression heat. This allowed
+for the elimination of costly interstage compression for the recovery of a 2 to 5 mol% He NG feed
+source achieving 90 mol% He purity and 90% recovery. The same authors [11] tested the integration
+of cryogenic separation and membrane technology for a range of conditions, and found it to be
+attractive in certain scenarios. This survey suggests that membrane processes show great potential
+for the bulk separation of helium from N2 and/or CH4 but achieving both high recovery and high purity
+appears elusive.
+Pressure swing adsorption is a cyclic process that exploits the different interactions of fluid
+components with the surface of a solid adsorbent [12]. The process is well-established and has been
+widely applied for industrial separation processes, such as air separation, drying, and hydrogen
+purification. Progress in terms of material development and cycle design have led to major
+improvements as well as new applications, such as the upgrading of biogas and natural gas [13]. The
+PSA process is commonly used as the final purification step in a helium recovery plant to produce
+ultrahigh grade (>99.995 mol%) purity and has been suggested for bulk gas separations to recover
+helium [14-18]. The advantages of PSA include (i) operation at mild conditions, (ii) no requirement for
+intensive process integration, and (iii) economically viable at small-scale.
+Das et al. [19] demonstrated the recovery and purification of a 0.06 mol% He feed gas to a 99.0 mol%
+product at 61% recovery in a four-stage PSA pilot plant. Three adsorption beds were required for each
+stage packed with either silica gel, activated carbon or zeolite 13X. Jahromi et al. [16] reported a
+slightly higher helium recovery of 70% at 99.9 mol% purity from a 1.5 mol% He feed source by a
+pressure vacuum swing adsorption (PVSA) process. In addition to that, several helium recovery and
+upgrading processes based on PVSA cascading can be found in the patent literature [14, 15, 18]
+achieving up to 99.999 mol% He purity at recoveries ranging from 90 to 95% for feed sources

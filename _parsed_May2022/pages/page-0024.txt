@@ -1,0 +1,23 @@
+24
+
+helium feed concentration below 1 mol%, which was experimentally inaccessible, on the intermediate
+and light product purities, as well as on the overall recovery, as shown in Figure 9. The methane
+content in the feed was kept constant at 85 mol% balanced with nitrogen. To reach over 99 mol% He
+purity, the H/F ratio was adjusted accordingly, whilst the other process parameters were kept
+constant. The results show that the intermediate stream’s helium fraction dropped from 9.2 to 5.7 to
+2.7 mol% as the helium feed content decreased from 1.0 to 0.5 to 0.1 mol%, respectively. This led to
+a decrease in helium recovery from 98 to 96.5 to 90% for the respective feed content, whilst meeting
+the purity target.
+
+Figure 9: Separation performance at varying helium feed concentration at 85 mol% CH4 balanced by
+nitrogen at constant zF = 0.1, tF = 30 s, RL/F = 0.25 for both stages and H/F = 0.9902, 0.9952, 0.9991
+for 1.0, 0.5 and 0.1 mol% He feed concentration, respectively.
+
+5.4.
+Comparison to other helium recovery processes
+The comparison of different helium recovery technologies is difficult due to the variations in scale,
+process conditions, and feed sources. A techno-economic analysis of various processes under
+optimised conditions for specific feed sources would be required to rank the alternative processes in
+each case. As this exceeds the scope of the present work, we focused on the comparison of the
+separation performances in terms of helium product purity and recovery at varying feed
+concentrations. Figure 10 shows a comparison of published helium recovery processes, which were

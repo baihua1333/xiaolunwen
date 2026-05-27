@@ -1,0 +1,28 @@
+13
+
+
+Figure 3: P&ID of the experimental single stage DR PSA apparatus during feed/purge step. The
+component elements are: water guard beds “WG”, mass flow controllers “MFC”, pressure sensors
+“P”, temperature sensors “T”, mass flow meters “MFM”, back pressure regulators “BPR”,
+compressor “C”, hold-up vessels “VH” and “VL”, as well as composition measurement “X”. The buffer
+vessels effectively averaged both the product and reflux stream compositions and also ensured
+sufficient gas could be drawn or refluxed. For the light product, a needle valve was employed
+downstream of the BPR to avoid discontinuous product flows, which is essential when attempting to
+accurately monitor helium recovery at small light product flow rates. An example of the light product
+flow rate can be found in the Supplementary Information, Figure S2.
+5. Results and Discussion
+5.1.
+Adsorption isotherms
+The adsorption capacity of methane and nitrogen on binderfree zeolite 13X was measured for three
+different temperatures at pressures up to 10 bar. The adsorption of helium was assumed to be
+negligible at the experiment and simulation conditions. The experimental data for both methane and
+nitrogen are shown in Figure 4 for 303 K. The complete data sets can be found in Tables S2 and S3 in
+the Supplementary Information. These data were fitted to the Langmuir adsorption isotherm model:
+𝑄𝑖= 𝑄𝑚𝑎𝑥,𝑖∙
+𝑏𝑖∙𝑝𝑖
+1+𝑏𝑖∙𝑝𝑖
+
+
+
+
+Eqn. (1)

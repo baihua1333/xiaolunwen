@@ -1,0 +1,37 @@
+14
+
+𝑏𝑖= 𝑏0,𝑖∙𝑒
+−𝛥𝐻𝑖
+𝑅∙𝑇
+
+
+
+
+Eqn. (2)
+Here, pi is the partial pressure of component i, R is the universal gas constant, T is the absolute
+temperature, and Qi is the adsorption capacity of species i. The best fit values of the three regression
+parameters, Qmax,i, b0,i and ΔHi are listed in Table 3, as well as the associated statistical uncertainties,
+together with the RMSD of the fits for nitrogen and methane.
+Table 3: Regressed Langmuir isotherm (Eqns. (1) and (2)) parameters for N2, and CH4 on binderfree
+zeolite 13X and root mean square deviation (RMSD) of the experimental data and model fit.
+
+Langmuir parameters
+
+Qmax,i [mol∙kg-1]
+b0,i [kPa-1]
+-ΔHi [kJ∙mol-1]
+RMSD [mol∙kg-1]
+N2
+4.63 ± 0.03
+(4.85 ± 0.24) x 10-7
+18.6 ± 0.2
+0.010
+CH4
+5.61 ± 0.04
+(8.16± 0.57) x 10-7
+18.6 ± 0.3
+0.022
+
+
+Figure 4: Experimental adsorption capacity data for N2 and CH4 at 303 K on binderfree zeolite 13X
+and the regressed Langmuir model.

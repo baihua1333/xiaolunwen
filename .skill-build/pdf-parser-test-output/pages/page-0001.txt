@@ -1,0 +1,2 @@
+Hello PDF Parser Skill
+Page one text for extraction.

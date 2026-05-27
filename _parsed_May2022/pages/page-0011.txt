@@ -1,0 +1,28 @@
+11
+
+component. The beds were initialized with the concentration of the feed gas, ambient temperature,
+and the operating pressures for the first run and subsequently, the final conditions of the previous run
+were used for initialisation. Approximately 500 to 5000 cycles were required to reach CSS, depending
+on the composition of the feed. Especially for low helium feed concentrations, i.e. 0.01 mol%, the
+computational time increased drastically from approximately 24 to 72 h using a multi-core computer
+with an Intel i9 chip running at 3.7 GHz with 64 GB RAM.
+4. Experimental
+4.1.
+Isotherm measurements
+A binderfree zeolite 13X (Köstrolith® NaMSXK/13XBFK) adsorbent from CWK (Germany) was used in
+this work. The diameter of the spheroid particles ranged from 1.6 to 2.5 mm. For the measurement of
+low-pressure isotherms ranging from 0.05 to 120 kPa, a volumetric adsorption apparatus
+(Micromeritics ASAP 2020, USA) was used, whilst for pressures up to 1000 kPa, a gravimetric sorption
+analyser (Rubotherm, Germany) was employed. Prior to measuring the adsorption isotherms for pure
+gases, the material was activated for 24 h at 623 K in vacuum (0.2 Pa). Methane gas was supplied by
+Coregas with a stated purity of ≥99.995 mol%, whilst the helium and the nitrogen were sourced from
+BOC Australia with a stated purity of 99.999 mol%.
+4.2.
+DR PSA Experiments
+The experimental rig used in this work has been reported previously [31, 35, 36] and a schematic
+illustration of the apparatus is shown in Figure 3. The apparatus consisted of two beds and was used
+to perform single-stage DR PSA experiments. Each column was packed with 620 g adsorbent, which
+was degassed at 623 K and 2 Pa for 12 h. Water guard beds “WG” filled with zeolite 3A were used in
+the feed lines to prevent any moisture entering the columns. The feed gas mixture “F” entered the
+high-pressure bed through one of the seven solenoid feed valves spaced evenly along each of the
+columns (normalised axial positions from the bottom of the bed: 0.12, 0.24, 0.37, 0.50, 0.63, 0.76, and

@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 1600 1020">
+  <defs>
+    <style>
+      .bg { fill: #f7fafc; }
+      .panel { fill: #ffffff; stroke: #d7dee8; stroke-width: 2; rx: 14; }
+      .title { font: 700 34px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #152238; }
+      .subtitle { font: 500 18px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #53627a; }
+      .label { font: 600 18px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #1b2b44; }
+      .small { font: 500 15px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #2f3f56; }
+      .tiny { font: 500 13px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #4b5a70; }
+      .tag { font: 700 14px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #ffffff; }
+      .tower { fill: #e7f0ff; stroke: #245b9e; stroke-width: 3; }
+      .bed { fill: #b7d3f6; stroke: #245b9e; stroke-width: 1.5; }
+      .vessel { fill: #edf2f7; stroke: #59677a; stroke-width: 2; }
+      .pipe { fill: none; stroke: #344258; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-thin { fill: none; stroke: #58677d; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+      .feed { stroke: #2374ab; }
+      .prod { stroke: #1f9d70; }
+      .waste { stroke: #b85c38; }
+      .eq { stroke: #7653c6; }
+      .purge { stroke: #d29422; stroke-dasharray: 10 8; }
+      .instr { fill: #fff7e6; stroke: #b87d1b; stroke-width: 2; }
+      .valve { fill: #ffffff; stroke: #29384d; stroke-width: 2; }
+      .open { fill: #1f9d70; stroke: #126346; }
+      .closed { fill: #e05252; stroke: #9c2c2c; }
+      .note { fill: #f1f5f9; stroke: #ccd6e2; stroke-width: 1.5; rx: 10; }
+      .stepHead { font: 700 15px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #ffffff; }
+      .stepText { font: 600 13px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #1d2d44; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#344258"/>
+    </marker>
+    <marker id="arrowFeed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2374ab"/>
+    </marker>
+    <marker id="arrowProd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f9d70"/>
+    </marker>
+    <marker id="arrowWaste" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b85c38"/>
+    </marker>
+    <marker id="arrowEq" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7653c6"/>
+    </marker>
+    <marker id="arrowPurge" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d29422"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1020"/>
+  <text class="title" x="70" y="66">双塔六步骤 PSA 提氦模型示意图</text>
+  <text class="subtitle" x="70" y="98">基准体系：CH4/N2/He = 90/9/1 mol%，13X 分子筛，8 bar 吸附，1 bar 再生，300 K</text>
+
+  <rect class="panel" x="50" y="130" width="1050" height="650"/>
+  <rect class="panel" x="1130" y="130" width="420" height="650"/>
+  <rect class="panel" x="50" y="810" width="1500" height="160"/>
+
+  <!-- Feed train -->
+  <rect class="vessel" x="95" y="405" width="145" height="80" rx="16"/>
+  <text class="label" x="120" y="436">原料缓冲罐</text>
+  <text class="tiny" x="115" y="462">V-101, 8 bar</text>
+
+  <circle class="vessel" cx="315" cy="445" r="42"/>
+  <path class="pipe-thin feed" d="M293 445 L337 445" marker-end="url(#arrowFeed)"/>
+  <text class="label" x="277" y="515">C-101</text>
+  <text class="tiny" x="256" y="537">压缩/稳压</text>
+
+  <rect class="vessel" x="390" y="405" width="120" height="80" rx="12"/>
+  <text class="label" x="416" y="437">冷却器</text>
+  <text class="tiny" x="415" y="462">E-101</text>
+
+  <path class="pipe feed" d="M40 445 L95 445" marker-end="url(#arrowFeed)"/>
+  <text class="small" x="62" y="425">进料</text>
+  <path class="pipe feed" d="M240 445 L273 445" marker-end="url(#arrowFeed)"/>
+  <path class="pipe feed" d="M357 445 L390 445" marker-end="url(#arrowFeed)"/>
+  <path class="pipe feed" d="M510 445 L555 445"/>
+  <path class="pipe feed" d="M555 445 L555 610 L675 610" marker-end="url(#arrowFeed)"/>
+  <path class="pipe feed" d="M555 445 L555 280 L675 280" marker-end="url(#arrowFeed)"/>
+
+  <!-- Adsorption towers -->
+  <rect class="tower" x="675" y="205" width="120" height="315" rx="54"/>
+  <rect class="bed" x="690" y="260" width="90" height="205" rx="18"/>
+  <text class="label" x="693" y="190">T-101A</text>
+  <text class="small" x="689" y="238">吸附塔 A</text>
+  <text class="tiny" x="699" y="495">13X, 4.02 kg</text>
+
+  <rect class="tower" x="675" y="535" width="120" height="315" rx="54"/>
+  <rect class="bed" x="690" y="590" width="90" height="205" rx="18"/>
+  <text class="label" x="693" y="875">T-101B</text>
+  <text class="small" x="689" y="568">吸附塔 B</text>
+  <text class="tiny" x="699" y="825">13X, 4.02 kg</text>
+
+  <!-- Valves feed -->
+  <path class="valve" d="M640 265 L675 280 L640 295 Z"/>
+  <path class="valve" d="M640 595 L675 610 L640 625 Z"/>
+  <text class="tiny" x="600" y="260">FV-A</text>
+  <text class="tiny" x="600" y="590">FV-B</text>
+
+  <!-- Product lines -->
+  <path class="pipe prod" d="M795 240 L900 240 L900 365 L1045 365" marker-end="url(#arrowProd)"/>
+  <path class="pipe prod" d="M795 570 L900 570 L900 365" marker-end="url(#arrowProd)"/>
+  <path class="valve" d="M815 224 L850 240 L815 256 Z"/>
+  <path class="valve" d="M815 554 L850 570 L815 586 Z"/>
+  <text class="tiny" x="812" y="216">PV-A</text>
+  <text class="tiny" x="812" y="548">PV-B</text>
+
+  <rect class="vessel" x="1045" y="325" width="125" height="80" rx="15"/>
+  <text class="label" x="1067" y="357">产品罐</text>
+  <text class="tiny" x="1063" y="382">V-201, 7.8 bar</text>
+  <path class="pipe prod" d="M1170 365 L1255 365" marker-end="url(#arrowProd)"/>
+  <text class="small" x="1190" y="342">富 He 产品</text>
+
+  <!-- Purge branch -->
+  <path class="pipe-thin purge" d="M1048 405 L1005 485 L830 485 L795 485" marker-end="url(#arrowPurge)"/>
+  <path class="pipe-thin purge" d="M1048 405 L1005 650 L830 650 L795 650" marker-end="url(#arrowPurge)"/>
+  <path class="valve" d="M840 469 L875 485 L840 501 Z"/>
+  <path class="valve" d="M840 634 L875 650 L840 666 Z"/>
+  <text class="tiny" x="880" y="486">PG-A</text>
+  <text class="tiny" x="880" y="650">PG-B</text>
+  <text class="small" x="1010" y="455">产品气吹扫支路</text>
+  <text class="tiny" x="1020" y="478">初值：8% 产品气</text>
+
+  <!-- Waste lines -->
+  <path class="pipe waste" d="M675 505 L605 505 L605 735 L490 735" marker-end="url(#arrowWaste)"/>
+  <path class="pipe waste" d="M675 835 L605 835 L605 735" marker-end="url(#arrowWaste)"/>
+  <path class="valve" d="M640 489 L675 505 L640 521 Z"/>
+  <path class="valve" d="M640 819 L675 835 L640 851 Z"/>
+  <text class="tiny" x="612" y="486">WV-A</text>
+  <text class="tiny" x="612" y="816">WV-B</text>
+  <rect class="vessel" x="350" y="695" width="140" height="80" rx="14"/>
+  <text class="label" x="377" y="727">尾气罐</text>
+  <text class="tiny" x="370" y="752">V-301, 1 bar</text>
+  <path class="pipe waste" d="M350 735 L275 735" marker-end="url(#arrowWaste)"/>
+  <text class="small" x="130" y="728">CH4/N2 富集尾气</text>
+
+  <!-- Equalization -->
+  <path class="pipe eq" d="M735 205 L735 150 L930 150 L930 535 L795 535" marker-end="url(#arrowEq)"/>
+  <path class="pipe eq" d="M795 205 L930 205 L930 535" marker-end="url(#arrowEq)"/>
+  <rect class="instr" x="910" y="310" width="112" height="58" rx="10"/>
+  <text class="label" x="928" y="335">EQV</text>
+  <text class="tiny" x="927" y="356">塔顶均压阀</text>
+  <text class="small" x="930" y="132">塔顶-塔顶压力均衡</text>
+
+  <!-- Instrumentation -->
+  <circle class="instr" cx="735" cy="238" r="24"/>
+  <text class="tiny" x="719" y="243">PT</text>
+  <circle class="instr" cx="735" cy="568" r="24"/>
+  <text class="tiny" x="719" y="573">PT</text>
+  <circle class="instr" cx="795" cy="365" r="24"/>
+  <text class="tiny" x="779" y="370">FT</text>
+  <circle class="instr" cx="900" cy="405" r="24"/>
+  <text class="tiny" x="884" y="410">GC</text>
+  <text class="tiny" x="832" y="438">在线组分分析</text>
+
+  <!-- Legend -->
+  <rect class="note" x="80" y="155" width="455" height="145"/>
+  <text class="label" x="105" y="187">颜色与物流</text>
+  <line class="pipe-thin feed" x1="105" y1="218" x2="165" y2="218" marker-end="url(#arrowFeed)"/>
+  <text class="small" x="180" y="224">进料/升压：CH4/N2/He 原料气</text>
+  <line class="pipe-thin prod" x1="105" y1="248" x2="165" y2="248" marker-end="url(#arrowProd)"/>
+  <text class="small" x="180" y="254">产品：弱吸附组分 He 富集气</text>
+  <line class="pipe-thin waste" x1="105" y1="278" x2="165" y2="278" marker-end="url(#arrowWaste)"/>
+  <text class="small" x="180" y="284">尾气：CH4/N2 解吸气</text>
+
+  <!-- Right parameter card -->
+  <text class="label" x="1160" y="172">基准操作参数</text>
+  <rect class="note" x="1160" y="195" width="355" height="250"/>
+  <text class="small" x="1185" y="225">进料压力：8.0 bar</text>
+  <text class="small" x="1185" y="255">产品压力：7.8 bar</text>
+  <text class="small" x="1185" y="285">再生/尾气压力：1.0 bar</text>
+  <text class="small" x="1185" y="315">温度：300 K</text>
+  <text class="small" x="1185" y="345">进料流量：1.0 mol/min/系统</text>
+  <text class="small" x="1185" y="375">均压目标：约 4.0 bar</text>
+  <text class="small" x="1185" y="405">产品吹扫比：0.08</text>
+
+  <text class="label" x="1160" y="490">单塔结构参数</text>
+  <rect class="note" x="1160" y="513" width="355" height="220"/>
+  <text class="small" x="1185" y="543">塔长 L：1.80 m</text>
+  <text class="small" x="1185" y="573">内径 D：0.065 m</text>
+  <text class="small" x="1185" y="603">床层空隙率 εb：0.382</text>
+  <text class="small" x="1185" y="633">颗粒半径 rp：1.2 mm</text>
+  <text class="small" x="1185" y="663">床层堆密度：673.65 kg/m3</text>
+  <text class="small" x="1185" y="693">吸附剂质量：4.024 kg/塔</text>
+
+  <!-- Cycle schedule -->
+  <text class="label" x="85" y="850">六步骤循环时序，单周期 330 s</text>
+  <g transform="translate(85,875)">
+    <rect x="0" y="0" width="220" height="60" rx="10" fill="#2374ab"/>
+    <text class="stepHead" x="18" y="25">1  0-120 s</text>
+    <text class="stepHead" x="18" y="47">A吸附 / B吹扫</text>
+    <rect x="235" y="0" width="170" height="60" rx="10" fill="#7653c6"/>
+    <text class="stepHead" x="252" y="25">2  120-135 s</text>
+    <text class="stepHead" x="252" y="47">A→B 均压</text>
+    <rect x="420" y="0" width="190" height="60" rx="10" fill="#b85c38"/>
+    <text class="stepHead" x="438" y="25">3  135-165 s</text>
+    <text class="stepHead" x="438" y="47">A放空 / B升压</text>
+    <rect x="625" y="0" width="220" height="60" rx="10" fill="#2374ab"/>
+    <text class="stepHead" x="643" y="25">4  165-285 s</text>
+    <text class="stepHead" x="643" y="47">B吸附 / A吹扫</text>
+    <rect x="860" y="0" width="170" height="60" rx="10" fill="#7653c6"/>
+    <text class="stepHead" x="877" y="25">5  285-300 s</text>
+    <text class="stepHead" x="877" y="47">B→A 均压</text>
+    <rect x="1045" y="0" width="190" height="60" rx="10" fill="#b85c38"/>
+    <text class="stepHead" x="1063" y="25">6  300-330 s</text>
+    <text class="stepHead" x="1063" y="47">B放空 / A升压</text>
+  </g>
+
+  <text class="tiny" x="85" y="948">阀门说明：FV 进料阀，PV 产品阀，WV 放空/尾气阀，PG 产品气吹扫阀，EQV 塔顶均压阀；PT/FT/GC 分别为压力、流量和在线组分分析仪。</text>
+</svg>

@@ -1,0 +1,69 @@
+28
+
+[21]
+D. Diagne, M. Goto, and T. Hirose, “Experimental study of simultaneous removal and
+concentration of CO2 by an improved pressure swing adsorption process,” Energy Conversion
+and Management, vol. 36, no. 6-9, pp. 431-434, 1995.
+[22]
+D. Diagne, M. Goto, and T. Hirose, “Parametric studies on CO2 separation and recovery by a
+dual reflux PSA process consisting of both rectifying and stripping sections,” Industrial &
+engineering chemistry research, vol. 34, no. 9, pp. 3083-3089, 1995.
+[23]
+D. T. Kearns, and P. A. Webley, “Modelling and evaluation of dual-reflux pressure swing
+adsorption cycles: Part I. Mathematical models,” Chemical Engineering Science, vol. 61, no.
+22, pp. 7223-7233, 2006.
+[24]
+D. T. Kearns, and P. A. Webley, “Modelling and evaluation of dual reflux pressure swing
+adsorption cycles: Part II. Productivity and energy consumption,” Chemical Engineering
+Science, vol. 61, no. 22, pp. 7234-7239, 2006.
+[25]
+Y. Wang, Y. An, Z. Ding, Y. Shen, Z. Tang, and D. Zhang, “Integrated VPSA processes for air
+separation based on dual reflux configuration,” Industrial & Engineering Chemistry Research,
+vol. 58, no. 16, pp. 6562-6575, 2019.
+[26]
+D. Li, Y. Zhou, Y. Shen, W. Sun, Q. Fu, H. Yan, and D. Zhang, “Experiment and simulation for
+separating CO2/N2 by dual-reflux pressure swing adsorption process,” Chemical Engineering
+Journal, vol. 297, pp. 315-324, 2016.
+[27]
+Y. Shen, Y. Zhou, D. Li, Q. Fu, D. Zhang, and P. Na, “Dual-reflux pressure swing adsorption
+process for carbon dioxide capture from dry flue gas,” International Journal of Greenhouse
+Gas Control, vol. 65, pp. 55-64, 2017.
+[28]
+C. Tian, Q. Fu, Z. Ding, Z. Han, and D. Zhang, “Experiment and simulation study of a dual-
+reflux pressure swing adsorption process for separating N2/O2,” Separation and Purification
+Technology, vol. 189, pp. 54-65, 2017.
+[29]
+T. S. Bhatt, A. Sliepcevich, G. Storti, and R. Rota, “Experimental and modeling analysis of
+dual-reflux pressure swing adsorption process,” Industrial & Engineering Chemistry
+Research, vol. 53, no. 34, pp. 13448-13458, 2014.
+[30]
+Y. Guo, G. Hu, K. Chen, J. Guo, P. A. Webley, and G. K. Li, “Capture of dilute methane with a
+novel dynamic-feed dual-reflux pressure swing adsorption process,” AIChE Journal, 2021.
+[31]
+E. F. May, Y. Zhang, T. L. H. Saleman, G. Xiao, G. Li, and B. R. Young, “Demonstration and
+optimisation of the four dual-reflux pressure swing adsorption configurations,” Separation
+and Purification Technology, vol. 177, pp. 161-175, 2017.
+[32]
+R. Weh, G. Xiao, M. A. Islam, and E. F. May, “Upgrading sub-quality natural gas by dual
+reflux-pressure swing adsorption using activated carbon and ionic liquidic zeolite,” Chemical
+Engineering Journal, vol. 392, 2020.
+[33]
+G. Xiao, T. L. Saleman, Y. Zou, G. Li, and E. F. May, “Nitrogen rejection from methane using
+dual-reflux pressure swing adsorption with a kinetically-selective adsorbent,” Chemical
+Engineering Journal, vol. 372, pp. 1038-1046, 2019.
+[34]
+R. Weh, G. Xiao, E. Sadeghi Pouya, and E. F. May, “Helium recovery and purification by dual
+reflux pressure swing adsorption,” Separation and Purification Technology, pp. 120603,
+2022.
+[35]
+T. L. Saleman, G. Li, T. E. Rufford, P. L. Stanwix, K. I. Chan, S. H. Huang, and E. F. May,
+“Capture of low grade methane from nitrogen gas using dual-reflux pressure swing
+adsorption,” Chemical Engineering Journal, vol. 281, pp. 739-748, 2015.
+[36]
+Y. Zhang, T. L. Saleman, G. Li, G. Xiao, B. R. Young, and E. F. May, “Non-isothermal numerical
+simulations of dual reflux pressure swing adsorption cycles for separating N2 + CH4,”
+Chemical Engineering Journal, vol. 292, pp. 366-381, 2016.
+[37]
+A. Arami-Niya, T. E. Rufford, G. Dresp, S. Al Ghafri, F. Jiao, and E. F. May, “Measurements of
+helium adsorption on natural clinoptilolite at temperatures from (123.15 to 423.15) K and
+pressures up to 35 MPa,” Separation and Purification Technology, vol. 223, pp. 1-9, 2019.

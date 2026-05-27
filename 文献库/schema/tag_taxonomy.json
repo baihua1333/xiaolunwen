@@ -1,0 +1,102 @@
+{
+  "dimensions": {
+    "task": {
+      "label": "Task",
+      "description": "The research problem or process target",
+      "abbr_map": {
+        "PSA": "pressure swing adsorption",
+        "VPSA": "vacuum pressure swing adsorption",
+        "VSA": "vacuum swing adsorption"
+      }
+    },
+    "method": {
+      "label": "Method",
+      "description": "Process, model, experiment, or optimization method",
+      "abbr_map": {}
+    },
+    "dataset": {
+      "label": "Dataset",
+      "description": "Dataset, benchmark, simulation case, or experimental condition set",
+      "abbr_map": {}
+    },
+    "domain": {
+      "label": "Domain",
+      "description": "Adsorbent, gas mixture, or application domain",
+      "abbr_map": {
+        "MOF": "metal-organic framework",
+        "CMS": "carbon molecular sieve"
+      }
+    },
+    "signal": {
+      "label": "Signal",
+      "description": "Input signals, measured variables, or operating variables",
+      "abbr_map": {}
+    },
+    "application": {
+      "label": "Application",
+      "description": "Industrial or environmental application scenario",
+      "abbr_map": {}
+    },
+    "metric": {
+      "label": "Metric",
+      "description": "Evaluation metric or process performance indicator",
+      "abbr_map": {}
+    },
+    "journal": {
+      "label": "Journal",
+      "description": "Publication venue (auto-populated)",
+      "abbr_map": {}
+    },
+    "custom": {
+      "label": "Custom",
+      "description": "User-defined tags",
+      "abbr_map": {}
+    }
+  },
+  "tags": {
+    "task": [
+      "CO2 capture",
+      "hydrogen purification",
+      "air separation",
+      "cycle design",
+      "process optimization"
+    ],
+    "method": [
+      "pressure swing adsorption",
+      "vacuum pressure swing adsorption",
+      "temperature swing adsorption",
+      "breakthrough/fixed-bed experiment",
+      "dynamic simulation"
+    ],
+    "dataset": [],
+    "domain": [
+      "zeolite",
+      "carbon adsorbent",
+      "MOF adsorbent",
+      "adsorption equilibrium"
+    ],
+    "signal": [
+      "pressure",
+      "temperature",
+      "flow rate",
+      "feed composition",
+      "breakthrough curve"
+    ],
+    "application": [
+      "methane/biogas upgrading",
+      "post-combustion capture",
+      "hydrogen recovery",
+      "oxygen enrichment"
+    ],
+    "metric": [
+      "purity",
+      "recovery",
+      "productivity",
+      "energy consumption",
+      "selectivity",
+      "adsorption capacity"
+    ],
+    "journal": [],
+    "custom": []
+  }
+}

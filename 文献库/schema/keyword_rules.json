@@ -1,0 +1,75 @@
+{
+  "_comment": "Keyword rules for automatic tag assignment. Pattern is a case-insensitive regex matched against title, abstract, and keywords.",
+  "rules": [
+    {
+      "pattern": "pressure swing adsorption|\\bPSA\\b",
+      "tag": "pressure swing adsorption",
+      "dimension": "method"
+    },
+    {
+      "pattern": "vacuum pressure swing adsorption|\\bVPSA\\b|vacuum swing adsorption|\\bVSA\\b",
+      "tag": "vacuum pressure swing adsorption",
+      "dimension": "method"
+    },
+    {
+      "pattern": "temperature swing adsorption|\\bTSA\\b",
+      "tag": "temperature swing adsorption",
+      "dimension": "method"
+    },
+    {
+      "pattern": "breakthrough|break-through|fixed bed|packed bed",
+      "tag": "breakthrough/fixed-bed experiment",
+      "dimension": "method"
+    },
+    {
+      "pattern": "cyclic adsorption|cycle design|cycle scheduling|step time|Skars?tr[oö]m",
+      "tag": "cycle design",
+      "dimension": "task"
+    },
+    {
+      "pattern": "CO2 capture|carbon capture|carbon dioxide capture|post-combustion",
+      "tag": "CO2 capture",
+      "dimension": "task"
+    },
+    {
+      "pattern": "hydrogen purification|H2 purification|hydrogen recovery|steam methane reforming|SMR offgas|refinery offgas",
+      "tag": "hydrogen purification",
+      "dimension": "task"
+    },
+    {
+      "pattern": "oxygen production|O2 production|air separation|nitrogen rejection",
+      "tag": "air separation",
+      "dimension": "task"
+    },
+    {
+      "pattern": "CH4|methane|biogas|natural gas upgrading|CO2\\/CH4",
+      "tag": "methane/biogas upgrading",
+      "dimension": "application"
+    },
+    {
+      "pattern": "zeolite|13X|5A|LiX|NaX",
+      "tag": "zeolite",
+      "dimension": "domain"
+    },
+    {
+      "pattern": "activated carbon|carbon molecular sieve|CMS",
+      "tag": "carbon adsorbent",
+      "dimension": "domain"
+    },
+    {
+      "pattern": "metal-organic framework|\\bMOF\\b|ZIF",
+      "tag": "MOF adsorbent",
+      "dimension": "domain"
+    },
+    {
+      "pattern": "purity|recovery|productivity|specific energy|energy consumption",
+      "tag": "process performance",
+      "dimension": "metric"
+    },
+    {
+      "pattern": "selectivity|adsorption capacity|isotherm|Langmuir|Toth|Sips",
+      "tag": "adsorption equilibrium",
+      "dimension": "metric"
+    }
+  ]
+}

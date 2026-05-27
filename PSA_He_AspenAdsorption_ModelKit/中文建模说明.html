@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>天然气 PSA 提氦 Aspen Adsorption 中文建模说明</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f6f7f5;
+      color: #20242a;
+      font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 32px 24px 56px;
+    }
+    h1 {
+      font-size: 30px;
+      margin: 0 0 12px;
+    }
+    h2 {
+      font-size: 22px;
+      margin: 30px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #d8ddd7;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      margin: 12px 0 18px;
+    }
+    th, td {
+      border: 1px solid #d9ded8;
+      padding: 9px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #eef2ee;
+    }
+    code, pre {
+      font-family: Consolas, "Courier New", monospace;
+    }
+    pre {
+      background: #ffffff;
+      border: 1px solid #d9ded8;
+      border-radius: 8px;
+      padding: 12px 14px;
+      overflow-x: auto;
+    }
+    .tip {
+      background: #ffffff;
+      border-left: 4px solid #2f855a;
+      padding: 12px 16px;
+      margin: 16px 0;
+    }
+    a {
+      color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>天然气 PSA 提氦 Aspen Adsorption 中文建模说明</h1>
+  <p>这个说明对应当前建模包：CH4 90%、N2 9%、He 1%，双塔六步 PSA，吸附剂采用 13X 分子筛。</p>
+
+  <div class="tip">
+    如果你只是想看流程图，直接打开同文件夹下的 <strong>process_flow_中文.html</strong>。如果你要在 Aspen Adsorption 里建模，按本文从上往下录入参数。
+  </div>
+
+  <h2>1. 这个 PSA 提氦模型在做什么</h2>
+  <p>高压吸附时，甲烷和氮气比氦气更容易被 13X 分子筛吸附，所以氦气作为弱吸附组分从吸附塔顶部流出并富集。再生时，通过降压、放空和产品气吹扫，把吸附在床层里的甲烷和氮气脱附出去。</p>
+
+  <table>
+    <tr><th>组分</th><th>进料摩尔分数</th><th>在模型中的角色</th></tr>
+    <tr><td>CH4</td><td>90%</td><td>主要重组分，优先被吸附</td></tr>
+    <tr><td>N2</td><td>9%</td><td>杂质组分，也会被吸附</td></tr>
+    <tr><td>He</td><td>1%</td><td>目标轻组分，几乎不被吸附</td></tr>
+  </table>
+
+  <h2>2. 双塔六步循环</h2>
+  <pre>ADS -> EQ_D -> BD -> PG -> EQ_R -> RP</pre>
+  <table>
+    <tr><th>缩写</th><th>中文名称</th><th>作用</th></tr>
+    <tr><td>ADS</td><td>吸附产气</td><td>高压进料，塔顶产出富氦气</td></tr>
+    <tr><td>EQ_D</td><td>压力均衡降压</td><td>把塔顶富氦气送到另一塔，提高氦回收率</td></tr>
+    <tr><td>BD</td><td>逆流放空</td><td>从床层底部放空，脱附 CH4/N2</td></tr>
+    <tr><td>PG</td><td>产品气吹扫</td><td>用一部分富氦产品气从顶部反向吹扫</td></tr>
+    <tr><td>EQ_R</td><td>压力均衡升压</td><td>接收另一塔的富氦气进行预升压</td></tr>
+    <tr><td>RP</td><td>最终升压</td><td>用原料气升到吸附压力</td></tr>
+  </table>
+
+  <h2>3. Aspen Adsorption 里怎么搭</h2>
+  <ol>
+    <li>新建组分：METHANE、NITROGEN、HELIUM。</li>
+    <li>新建一个一维动态固定床，先按等温模型设置。</li>
+    <li>吸附平衡选择 Extended Langmuir。</li>
+    <li>传质模型选择 LDF。</li>
+    <li>输入床层参数，见 bed_parameters.csv。</li>
+    <li>输入等温线参数，见 isotherm_parameters_extended_langmuir.csv。</li>
+    <li>复制吸附床，得到 Bed A 和 Bed B。</li>
+    <li>按 valve_state_matrix.csv 设置每一步阀门开关。</li>
+    <li>运行多个循环，直到 He 纯度和回收率基本稳定。</li>
+  </ol>
+
+  <h2>4. 先看哪些文件</h2>
+  <table>
+    <tr><th>文件</th><th>用途</th></tr>
+    <tr><td>process_flow_中文.html</td><td>浏览器直接查看流程图</td></tr>
+    <tr><td>Aspen_Adsorption_中文搭建指南.md</td><td>详细中文建模步骤</td></tr>
+    <tr><td>参数说明_中文.md</td><td>解释每个 CSV 参数表</td></tr>
+    <tr><td>Aspen_PSA_He_Model_Input.xlsx</td><td>Excel 参数总表</td></tr>
+    <tr><td>cycle_schedule.csv</td><td>六步循环时间安排</td></tr>
+    <tr><td>valve_state_matrix.csv</td><td>每一步阀门开关，1 表示开，0 表示关</td></tr>
+  </table>
+
+  <h2>5. 结果怎么看</h2>
+  <p>主要看三个指标：</p>
+  <table>
+    <tr><th>指标</th><th>解释</th></tr>
+    <tr><td>He 纯度</td><td>产品气中 He 的摩尔分数</td></tr>
+    <tr><td>He 回收率</td><td>产品中回收的 He 占进料 He 的比例</td></tr>
+    <tr><td>循环稳态</td><td>连续几个循环中，He 纯度和回收率变化很小</td></tr>
+  </table>
+
+  <h2>6. 如果模型不好收敛</h2>
+  <p>先降低模型复杂度：把轴向节点数改成 20，先做等温，不开复杂热效应；先用固定吹扫气，再改成产品气分流吹扫。模型跑通以后再逐步提高精度。</p>
+</main>
+</body>
+</html>

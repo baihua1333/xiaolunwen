@@ -1,0 +1,4 @@
+component,qsat_mol_per_kg,b0_1_per_kPa,heat_of_adsorption_kJ_per_mol,b_at_300K_1_per_bar,temperature_basis_K,notes
+CH4,5.61,8.16e-7,18.6,0.14137,300,13X Langmuir value from May et al.; b_at_300K calculated from b=b0*exp(Q/RT)
+N2,4.63,4.85e-7,18.6,0.08402,300,13X Langmuir value from May et al.; b_at_300K calculated from b=b0*exp(Q/RT)
+He,0,0,0,0,300,Reference model treats helium adsorption as zero; use tiny nonzero values only if Aspen needs numerical regularization

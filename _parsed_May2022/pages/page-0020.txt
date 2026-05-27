@@ -1,0 +1,9 @@
+20
+
+The lower part of the bed had a maximum helium concentration of 1.3 mol% around the feed location,
+which resulted from the mixing of the feed with the recycle stream.
+
+Figure 6: Axial composition profiles of 1st DR PSA stage from bottom (0) to top (1) of Bed B1 for (a)
+CH4, (b) N2 and (c) He. The profiles were taken at the end of each step. Process parameters for this
+cascade were F = 18 SLPM, H/F = 0.9902, Ψ = 2.5 SLPM; with the parameters of this stage being
+RL/F = 0.25, tF = 30 s, zF = 0.1.

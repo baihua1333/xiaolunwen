@@ -1,0 +1,7 @@
+2
+
+respectively. The separation performance was compared to other helium recovery processes based
+on cryogenic distillation, membranes, pressure swing adsorption, and combinations thereof.
+Compared to these other systems, the DR PSA cascade process delivered a 99 mol% purity product
+from a 0.1 mol% helium in natural gas feed with 8% higher helium recovery.
+Keywords: helium upgrading, zeolite 13X, DR PSA, pressure swing adsorption, cascade

@@ -1,0 +1,25 @@
+26
+
+6. Conclusions
+A two-stage DR PSA cascade process was developed for the direct recovery and purification of helium
+from natural gas sources. A non-isothermal numerical model, validated against single-stage DR PSA
+experiments with ternary mixtures of CH4 + N2 + He, was extended to simulate the cascade process.
+Binderfree zeolite 13X was used as the adsorbent, and the methane adsorption isotherms required
+for the simulations were measured in this work. Axial composition profiles produced by the numerical
+model were analysed to study the impact of the process parameters, such as feed step time, feed
+location, light reflux and recycle flow rate, on the concentration front within the bed and hence the
+separation performance. The cascade DR PSA process achieved the product purity target of 99 mol%
+He with 98% helium recovery for a feed mixture of 85 mol% CH4 + 14 mol% N2 + 1 mol% He. The
+process is adaptable to various natural gas sources with different methane concentrations, whilst still
+meeting the separation target with similar recovery. Furthermore, the impact of the helium feed
+concentration was investigated showing that 0.1 mol% He can still be efficiently upgraded to
+>99 mol% purity with 90% recovery. The promising separation performance of the DR PSA cascade
+was compared to other technologies based on membranes, cryogenics, PSA, and combinations
+thereof, and was found to achieve higher combinations of helium purity and recovery for a range of
+helium feed concentrations.
+Acknowledgements
+We thank CWK for providing the binderless zeolite 13X. RW received an Australian Government
+Research Training Program Scholarship at The University of Western Australia. This research was
+supported by the Australian Research Council through IC150100019 and DP190100983, and the
+Future Energy Exports (FEnEx) CRC whose activities are funded by the Australian Government’s
+Cooperative Research Centre Program. This is FEnEx CRC Document 2022/RP1-FNX-005.

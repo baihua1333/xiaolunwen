@@ -1,0 +1,49 @@
+8
+
+3) Purge step (PU): The low-pressure column (initially “Bed 2”) receives light reflux which serves
+as a purge gas to desorb the heavy component from the adsorbent, producing a heavy product
+enriched with the highly adsorbed components.
+4) Equalisation and pressurisation step (EQ+PR): both columns are again connected allowing the
+pressure to equalise via the bottom outlets of the beds, with the pressure in “Bed 1”
+increasing. The compressor then transfers additional gas from “Bed 2” to “Bed 1” so that the
+cycle can restart.
+Bed 1
+Bed 2
+Feed
+Light Product
+Heavy Product
+FE/PU
+EQ+PR/BD
+Bed 1
+Bed 2
+pH
+pL
+pL
+pH
+
+
+Figure 2: Half-cycle of the DR PSA process using “PH-A” configuration (feed gas to high-pressure bed,
+pressure reversal with heavy gas). FE/PU denotes the feed/purge step, EQ+PR/BD denotes the
+equalisation and pressurisation/blowdown step. High- and low-pressure are denoted as pH and pL,
+respectively.
+3. Numerical Model
+A fully integrated non-isothermal numerical model was constructed for the DR PSA cascade, and the
+pressure-flow network used in the simulation is shown in Figure 1. The specifications of boundary
+streams “Feed”, “Heavy Product” and “Light Product” are summarized in Table 1.
+Table 1: Details of boundary streams of the dual stage DR PSA cascade.
+Boundary
+Temperature [K]
+Pressure [bar]
+Flow calculation
+Feed
+293.15
+5.50
+Specified constant molar flow
+Heavy Product
+293.15
+1.01
+Specified constant molar flow
+Light Product
+293.15
+1.01
+Calculated (linear valve coefficient)

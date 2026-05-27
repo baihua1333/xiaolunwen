@@ -1,0 +1,27 @@
+3
+
+1. Introduction
+Helium is required for a wide range of applications due to its unique properties, such as low boiling
+point, high thermal conductivity or inertness [1]. However, its production is challenging due to its
+scarcity and the only commercially viable helium source are certain natural gas fields, where it still
+occurs in very low concentrations. For example, the Australian helium plant in Darwin processes
+natural gas containing 0.1 mol% He from the Bayu-Undan accumulation in the Bonaparte Basin [2].
+Other examples are the North Field gas in Qatar and the Hugoton gas field in Kansas (USA) containing
+0.049 and 0.6 mol% He, respectively [3].
+Helium is conventionally recovered from the off-gas of nitrogen rejection units (NRU) in large-scale
+LNG plants. Conventional NRUs use cryogenic methods to remove the nitrogen from the LNG,
+producing an off-gas containing mainly N2 with 1 to 3 mol% He depending on the amount of helium in
+the natural gas feed [4]. The helium can then be recovered and purified to specification by further
+processing steps including cryogenic fractioning, catalytic oxidation, and pressure swing adsorption
+(PSA) [4, 5]. Cryogenic methods require sophisticated process integration and are dependent on the
+economies of large-scale production. Alternative technologies for (i) retrofitting existing plants
+without a helium recovery stage and (ii) direct helium recovery from small-scale natural gas reservoirs
+[4, 6] would be desirable.
+Membrane systems have been proposed as the basis of potentially cost-effective helium recovery
+processes due to the high permeability of helium compared to other species, with various examples
+of membrane processes described in the open literature. Alders et al. [7] evaluated a range of
+processes to upgrade helium from natural gas, showing that membrane processes are economically
+competitive with cryogenic methods even at low concentrations. Scholes [8] compared two types of
+inorganic membranes for helium recovery and purification from NRU off-gas at low temperatures. A
+three-stage membrane process was needed to upgrade a 4 mol% He feed gas to 95 mol% purity at
+99% recovery. Quader et al. [9] reported a three-stage membrane cascade process using commercial
