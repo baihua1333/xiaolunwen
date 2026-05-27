@@ -1,2 +1,0 @@
-Second page table-like content
-A | B | C

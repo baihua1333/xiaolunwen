@@ -1,8 +1,0 @@
-interval,start_s,end_s,duration_s,bed_A_step,bed_B_step,open_connections,closed_connections,notes
-1,0,120,120,ADS,PG,"Feed->A_bottom; A_top->Product; ProductSlip->B_top; B_bottom->Waste","A_bottom->Waste; A_top<->B_top; Feed->B_bottom; B_top->Product","Bed A produces He-rich gas while Bed B is purged counter-currently"
-2,120,135,15,EQ_D,EQ_R,"A_top->B_top","Feed valves; Product valves; Waste valves; Purge valves","Pressure equalization, A donates He-rich top gas to B"
-3,135,165,30,BD,RP,"A_bottom->Waste; Feed->B_bottom","A_top->Product; B_top->Product; A_top<->B_top; Purge valves","A is counter-currently blown down; B is brought to high pressure"
-4,165,285,120,PG,ADS,"Feed->B_bottom; B_top->Product; ProductSlip->A_top; A_bottom->Waste","B_bottom->Waste; A_top<->B_top; Feed->A_bottom; A_top->Product","Bed B produces He-rich gas while Bed A is purged"
-5,285,300,15,EQ_R,EQ_D,"B_top->A_top","Feed valves; Product valves; Waste valves; Purge valves","Pressure equalization, B donates He-rich top gas to A"
-6,300,330,30,RP,BD,"Feed->A_bottom; B_bottom->Waste","B_top->Product; A_top->Product; A_top<->B_top; Purge valves","A is brought to high pressure; B is counter-currently blown down"
-

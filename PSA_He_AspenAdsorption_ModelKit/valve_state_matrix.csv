@@ -1,7 +1,0 @@
-interval,start_s,end_s,F_A_feed,F_B_feed,P_A_product,P_B_product,EQ_A_to_B,EQ_B_to_A,W_A_waste,W_B_waste,PG_A_purge,PG_B_purge,notes
-1,0,120,1,0,1,0,0,0,0,1,0,1,A adsorption; B low-pressure purge
-2,120,135,0,0,0,0,1,0,0,0,0,0,A equalization depressurization to B
-3,135,165,0,1,0,0,0,0,1,0,0,0,A blowdown; B repressurization
-4,165,285,0,1,0,1,0,0,1,0,1,0,B adsorption; A low-pressure purge
-5,285,300,0,0,0,0,0,1,0,0,0,0,B equalization depressurization to A
-6,300,330,1,0,0,0,0,0,0,1,0,0,A repressurization; B blowdown

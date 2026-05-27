@@ -1,5 +1,0 @@
-component,aspen_component_id,mole_fraction_feed,role,notes
-CH4,METHANE,0.90,strongly_adsorbed_heavy_component,Main natural gas component; preferentially adsorbed over helium
-N2,NITROGEN,0.09,moderately_adsorbed_impurity,Competes with CH4 and reduces He purity
-He,HELIUM,0.01,light_product_component,Weakly adsorbed; recovered from adsorption-bed top
-

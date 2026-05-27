@@ -20,3 +20,20 @@ Thumbs.db
 # 临时文件
 temp/
 *.tmp
+
+# PDF 文献（体积太大，不上传 GitHub）
+*.pdf
+参考/
+
+# 视频帧 / 渲染测试
+video_review_frames/
+LibreOffice_渲染测试_PDF/
+*_render_test_*/
+*_render_check_*/
+
+# 构建缓存
+.skill-build/
+
+# 大型数据文件（如需上传请单独处理）
+*.xlsx
+*.csv
